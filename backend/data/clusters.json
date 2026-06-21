@@ -1,0 +1,641 @@
+{
+  "clusters": [
+    {
+      "cluster_id": "CL00",
+      "kind": "einwand",
+      "label": "Einwand: zustaendigkeit",
+      "count": 14,
+      "dominant_einwand": "zustaendigkeit",
+      "dominant_move": "MaLo und Fehlercode transparent ansagen, um technische Klärung zu provozieren",
+      "outcome_dist": {
+        "korrigiert": 8,
+        "eskaliert": 3,
+        "offen": 1,
+        "bestaetigt": 1,
+        "bestätigt": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "bounced_marktlokation_0",
+          "snippet": "Der Zähler dazu ist laut meinem System am 16. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden.",
+          "was_wirkte": "Klare Schilderung des Ablehnungsgrunds durch den Agenten ermöglichte der Gegenseite, sofort die Ursache zu identifizieren",
+          "outcome": "korrigiert"
+        },
+        {
+          "transcript_id": "bounced_marktlokation_1",
+          "snippet": "Aber der Zähler dazu ist laut meinem System am 27. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden, auf die alte MaLo können Sie nichts mehr anmelden.",
+          "was_wirkte": "Präzise Durchgabe der MaLo ermöglichte der Gegenseite, sofort den technischen Hintergrund (ausgebauter Baustromzähler) zu erkennen.",
+          "outcome": "korrigiert"
+        },
+        {
+          "transcript_id": "bounced_marktlokation_2",
+          "snippet": "Die MaLo finde ich. Aber der Zähler dazu ist laut meinem System am 20. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden, auf die alte MaLo können Sie nichts mehr anmelden.",
+          "was_wirkte": "Gegenseite identifiziert die MaLo im System und stößt dabei auf die wahre Ursache (ausgebauter Baustromzähler).",
+          "outcome": "korrigiert"
+        }
+      ],
+      "member_ids": [
+        "bounced_marktlokation_0",
+        "bounced_marktlokation_1",
+        "bounced_marktlokation_2",
+        "bounced_marktlokation_3",
+        "bounced_marktlokation_4",
+        "bounced_marktlokation_5",
+        "bounced_marktlokation_6",
+        "dialog_CASE-2000_3682e2",
+        "dialog_CASE-A_77d7f8",
+        "dialog_CASE-A_a6197e",
+        "dialog_CASE-A_d11e37",
+        "messy_hold_eskalation_1",
+        "seed",
+        "silent_aperak_0"
+      ]
+    },
+    {
+      "cluster_id": "CL01",
+      "kind": "einwand",
+      "label": "Einwand: vollmacht",
+      "count": 9,
+      "dominant_einwand": "vollmacht",
+      "dominant_move": "Vollmacht proaktiv in Textform mit Referenz anbieten und sofortigen Versand zusagen",
+      "outcome_dist": {
+        "offen": 6,
+        "bestaetigt": 2,
+        "bestätigt": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "altlieferant_vollmacht_0",
+          "snippet": "Nach § 174 BGB müsste ich sie sonst zurückweisen. Reichen Sie die Urkunde nach.",
+          "was_wirkte": "Juristisch korrekte Formbezeichnung (§ 126b BGB Textform) und konkrete Referenznummer reduzierten Prüfaufwand; sofortiges Senden signalisierte Kooperationsbereitschaft.",
+          "outcome": "offen"
+        },
+        {
+          "transcript_id": "dialog_CASE-2000_18ef46",
+          "snippet": "Haben Sie denn eine schriftliche Vollmacht von Herrn Schmitt, dass Sie in seinem Namen anrufen dürfen? — Ja, selbstverständlich — ich habe die schriftliche Vollmacht vorliegen, die Referenznummer lautet: null-null-null-eins-zwei-drei-vier-fünf.",
+          "was_wirkte": "Sofortige Nennung der Vollmacht-Referenznummer und der Marktlokation auf Nachfrage — kein Zögern, keine Ausflüchte.",
+          "outcome": "bestaetigt"
+        },
+        {
+          "transcript_id": "dialog_CASE-2000_ab9193",
+          "snippet": "Moment, ich muss Ihnen ehrlich sagen — dass Sie eine Vollmacht haben, ist das eine, aber ich müsste die auch erstmal sehen, bevor ich was aufnehme.",
+          "was_wirkte": "Bereitschaft, Vollmacht und Gesprächszusammenfassung per Mail zuzusenden",
+          "outcome": "offen"
+        }
+      ],
+      "member_ids": [
+        "altlieferant_vollmacht_0",
+        "altlieferant_vollmacht_1",
+        "altlieferant_vollmacht_2",
+        "dialog_CASE-2000_18ef46",
+        "dialog_CASE-2000_ab9193",
+        "dialog_CASE-2000_f24dd0",
+        "dialog_CASE-2008_fe7ada",
+        "seed_synthetic",
+        "showcase_long"
+      ]
+    },
+    {
+      "cluster_id": "CL02",
+      "kind": "einwand",
+      "label": "Einwand: identitaet_unklar",
+      "count": 6,
+      "dominant_einwand": "identitaet_unklar",
+      "dominant_move": "Zählernummer als alternative Identifikation anbieten, wenn Adresse nicht eindeutig ist",
+      "outcome_dist": {
+        "korrigiert": 6
+      },
+      "examples": [
+        {
+          "transcript_id": "wrong_malo_0",
+          "snippet": "Das Haus hat mehrere Lieferstellen, deshalb ist die Adresse allein nicht eindeutig. Ich habe aber die Zählernummer des Kunden: eins, E, S, Y, drei, null, neun, fünf, acht, acht, fünf, fünf, zwei, fünf.",
+          "was_wirkte": "Zählernummer als eindeutigen Beleg parallel zur Adresse liefern, damit die Gegenseite die richtige Marktlokation finden kann.",
+          "outcome": "korrigiert"
+        },
+        {
+          "transcript_id": "wrong_malo_1",
+          "snippet": "Darf ich kurz zurücklesen: sechs, drei, vier, acht, eins, sechs, neun, eins, sechs, null, zwei? — Genau, die ist richtig.",
+          "was_wirkte": "Die Zählernummer ermöglichte eine eindeutige Zuordnung, obwohl die Adresse allein mehrdeutig war",
+          "outcome": "korrigiert"
+        },
+        {
+          "transcript_id": "wrong_malo_2",
+          "snippet": "Ah, mit der Zählernummer finde ich es. Die richtige Marktlokation ist die fünf, vier, eins, vier, vier, acht, sieben, neun, sechs, neun, vier.",
+          "was_wirkte": "Zählernummer ermöglichte eindeutige Zuordnung trotz Adress-Mehrdeutigkeit",
+          "outcome": "korrigiert"
+        }
+      ],
+      "member_ids": [
+        "wrong_malo_0",
+        "wrong_malo_1",
+        "wrong_malo_2",
+        "wrong_malo_3",
+        "wrong_malo_4",
+        "wrong_malo_5"
+      ]
+    },
+    {
+      "cluster_id": "CL03",
+      "kind": "situation",
+      "label": "Netzanmeldung wurde eingereicht und bestätigt, blieb aber unbearbeitet liegen – Frist bereits abgelaufen.",
+      "count": 5,
+      "dominant_einwand": "keiner",
+      "dominant_move": "MaLo und Lieferadresse proaktiv nennen, bevor nachgefragt wird",
+      "outcome_dist": {
+        "bestaetigt": 3,
+        "bestätigt": 2
+      },
+      "examples": [
+        {
+          "transcript_id": "silent_aperak_1",
+          "snippet": "Die ist nur leider noch nicht weiterbearbeitet worden, die liegt hier einfach noch. Ich nehme sie jetzt direkt in die Bearbeitung.",
+          "was_wirkte": "Vollständige Vorbereitung (MaLo, Adresse, Fristbezug) ermöglichte der Gegenseite sofortiges Finden und Direkt-Weiterbearbeitung ohne Rückfragen.",
+          "outcome": "bestaetigt"
+        },
+        {
+          "transcript_id": "silent_aperak_2",
+          "snippet": "Ja, ich sehe die Anmeldung, die ist bei uns angekommen und ist auch in Ordnung. Die ist nur leider noch nicht weiterbearbeitet worden, die liegt hier einfach noch.",
+          "was_wirkte": "Proaktives Anbieten der MaLo und Lieferantenadresse ermöglichte sofortige Identifikation; der Verweis auf Eingangsbestätigung und Fristablauf erzeugte leichten Druck ohne Konfrontation.",
+          "outcome": "bestätigt"
+        }
+      ],
+      "member_ids": [
+        "silent_aperak_1",
+        "silent_aperak_2",
+        "silent_aperak_3",
+        "silent_aperak_4",
+        "silent_aperak_5"
+      ]
+    },
+    {
+      "cluster_id": "CL04",
+      "kind": "einwand",
+      "label": "Einwand: zustaendigkeit",
+      "count": 4,
+      "dominant_einwand": "zustaendigkeit",
+      "dominant_move": "Geduldig in Warteschleife warten, Vorgangsnummer notieren und Rückmeldung einfordern",
+      "outcome_dist": {
+        "eskaliert": 2,
+        "offen": 2
+      },
+      "examples": [
+        {
+          "transcript_id": "messy_hold_eskalation_0",
+          "snippet": "Aber hier muss noch mal eine neue Zuarbeit an einen anderen Fachbereich erstellt werden, irgendwas passt hier nicht.",
+          "was_wirkte": "Ruhiges Abwarten in der Warteschleife, keine Druckausübung, klare Dokumentation der Vorgangsnummer",
+          "outcome": "eskaliert"
+        }
+      ],
+      "member_ids": [
+        "messy_hold_eskalation_0",
+        "messy_hold_eskalation_2",
+        "messy_hold_eskalation_3",
+        "messy_hold_eskalation_4"
+      ]
+    },
+    {
+      "cluster_id": "CL05",
+      "kind": "situation",
+      "label": "KI-Agent ruft Netzbetreiber an, um Lieferantenwechsel für Kunden zu bestätigen, und hat kooperativen Gesprächspartner",
+      "count": 3,
+      "dominant_einwand": "keiner",
+      "dominant_move": "Zählernummer und Adresse proaktiv und vollständig nennen, bevor der Gegenseite Rückfragen einfallen",
+      "outcome_dist": {
+        "bestaetigt": 1,
+        "bestätigt": 2
+      },
+      "examples": [
+        {
+          "transcript_id": "altlieferant_kooperativ_0",
+          "snippet": "Moment... ja, Adresse und Zähler stimmen, ich habe die Marktlokation.",
+          "was_wirkte": "Vollständige und korrekte Daten (Adresse + Zählernummer) in einem Satz liefern – kein Nachfragen nötig",
+          "outcome": "bestaetigt"
+        },
+        {
+          "transcript_id": "altlieferant_kooperativ_2",
+          "snippet": "Die Lieferstelle ist Musterstraße 4 in Hamburg-Altona, die Zählernummer eins, E, S, Y, drei, sieben, neun, vier, acht, eins, neun, vier, eins, fünf.",
+          "was_wirkte": "Vollständige Datenlieferung ohne Nachfragen ermöglichte schnelle Bestätigung",
+          "outcome": "bestätigt"
+        }
+      ],
+      "member_ids": [
+        "altlieferant_kooperativ_0",
+        "altlieferant_kooperativ_1",
+        "altlieferant_kooperativ_2"
+      ]
+    },
+    {
+      "cluster_id": "CL06",
+      "kind": "einwand",
+      "label": "Einwand: nur_schriftlich",
+      "count": 2,
+      "dominant_einwand": "nur_schriftlich",
+      "dominant_move": "Juristische Grundlage zitieren, um Schriftform-Einwand zu überwinden",
+      "outcome_dist": {
+        "bestaetigt": 2
+      },
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2000_90391f",
+          "snippet": "Die telefonische Übermittlung von Stammdaten an den Netzbetreiber ist gemäss Paragraf vierzehn EnWG in Verbindung mit der GPKE zulässig.",
+          "was_wirkte": "Konkrete Rechtsbelege (§14 EnWG, GPKE, §312b BGB) legitimierten telefonische Datenübermittlung, gefolgt von sofortiger MaLo-ID-Bereitstellung",
+          "outcome": "bestaetigt"
+        },
+        {
+          "transcript_id": "dialog_CASE-2003_8f629d",
+          "snippet": "Gemäß Paragrafen einhundertvierundsechzig fortfolgende des Bürgerlichen Gesetzbuches ist die Stellvertretung und Vollmachtserteilung geregelt. Eine Vollmacht kann formfrei erteilt werden.",
+          "was_wirkte": "Rechtliche Grundlage (BGB §164 ff.) für formlose Stellvertretung benennen – das entkräftete das Schriftformerfordernis und legitimierte die telefonische Datenübermittlung.",
+          "outcome": "bestaetigt"
+        }
+      ],
+      "member_ids": [
+        "dialog_CASE-2000_90391f",
+        "dialog_CASE-2003_8f629d"
+      ]
+    },
+    {
+      "cluster_id": "CL07",
+      "kind": "einwand",
+      "label": "Einwand: vollmacht",
+      "count": 1,
+      "dominant_einwand": "vollmacht",
+      "dominant_move": "Proaktive Korrektur der falsch verstandenen Marktlokation mit sofortiger Lieferung der korrekten Nummer",
+      "outcome_dist": {
+        "bestätigt": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2000_118f05",
+          "snippet": "Ja, genau richtig — allerdings muss ich hier korrigieren, wir haben die Marktlokation zwei null sieben neun neun eins eins acht drei acht vier",
+          "was_wirkte": "Sofortige Korrektur der Marktlokation plus rechtliche Grundlage (Bundesnetzagentur-Vorgaben) schaffte Klarheit",
+          "outcome": "bestätigt"
+        }
+      ],
+      "member_ids": [
+        "dialog_CASE-2000_118f05"
+      ]
+    },
+    {
+      "cluster_id": "CL08",
+      "kind": "einwand",
+      "label": "Einwand: nur_schriftlich",
+      "count": 1,
+      "dominant_einwand": "nur_schriftlich",
+      "dominant_move": "Vollmacht statt Identitätsnachweis akzeptieren lassen",
+      "outcome_dist": {
+        "bestätigt": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2000_228e8d",
+          "snippet": "aber bitte verstehen Sie, dass ich Kundendaten nur mit dem Kunden selbst besprechen kann, nicht mit einem KI-System",
+          "was_wirkte": "Anerkennung der Bedenken und sofortige Anpassung auf den schriftlichen Weg",
+          "outcome": "bestätigt"
+        }
+      ],
+      "member_ids": [
+        "dialog_CASE-2000_228e8d"
+      ]
+    },
+    {
+      "cluster_id": "CL09",
+      "kind": "einwand",
+      "label": "Einwand: zustaendigkeit",
+      "count": 1,
+      "dominant_einwand": "zustaendigkeit",
+      "dominant_move": "Alternative Identifikationsdaten anbieten statt an fehlender Marktpartner-ID zu scheitern",
+      "outcome_dist": {
+        "offen": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2000_536a5d",
+          "snippet": "Es scheint tatsächlich ein Vorgang mit diesen Daten zu existieren, aber der ist... auffällig. Da ist keine genaue Meldung hinterlegt.",
+          "was_wirkte": "Persistenz gepaart mit rechtlicher Grundlage (EnWG §14, GPKE) und Ausweichen auf Marktlokations-ID/Zählernummer",
+          "outcome": "offen"
+        }
+      ],
+      "member_ids": [
+        "dialog_CASE-2000_536a5d"
+      ]
+    },
+    {
+      "cluster_id": "CL10",
+      "kind": "move",
+      "label": "Move: Transparente KI-Deklaration und vollständige Kundenidentifikation in einem Zug",
+      "count": 1,
+      "dominant_einwand": "keiner",
+      "dominant_move": "Transparente KI-Deklaration und vollständige Kundenidentifikation in einem Zug",
+      "outcome_dist": {
+        "bestaetigt": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2000_5baf9f",
+          "snippet": "Da ist tatsächlich etwas Auffälliges hinterlegt, das muss ich mir genauer anschauen. Ich nehme den Vorgang auf und melde mich schriftlich mit einer Vorgangsnummer.",
+          "was_wirkte": "Proaktive Transparenz über die KI-Natur gepaart mit sofortiger, lückenloser Marktlokationsangabe schaffte Vertrauen und ließ keine Raum für Rückfragen zur Legitimation.",
+          "outcome": "bestaetigt"
+        }
+      ],
+      "member_ids": [
+        "dialog_CASE-2000_5baf9f"
+      ]
+    },
+    {
+      "cluster_id": "CL11",
+      "kind": "einwand",
+      "label": "Einwand: nur_schriftlich",
+      "count": 1,
+      "dominant_einwand": "nur_schriftlich",
+      "dominant_move": "BGB-§164-167 zitieren um Schriftlichkeitseinwand und Bevollmächtigungsfrage in einem Schlag zu entkräften",
+      "outcome_dist": {
+        "bestätigt": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2003_8de299",
+          "snippet": "Gemäß Paragrafen einhundertvierundsechzig bis einhundertsiebenundsechzig des Bürgerlichen Gesetzbuches ist die Vertretung und Vollmachtserteilung formfrei möglich.",
+          "was_wirkte": "Juristisch präzise BGB-Referenz auf Formfreiheit der Vollmacht, danach sofortige MaLo-ID-Bereitstellung ohne Verhandlungspause",
+          "outcome": "bestätigt"
+        }
+      ],
+      "member_ids": [
+        "dialog_CASE-2003_8de299"
+      ]
+    },
+    {
+      "cluster_id": "CL12",
+      "kind": "einwand",
+      "label": "Einwand: identitaet_unklar",
+      "count": 1,
+      "dominant_einwand": "identitaet_unklar",
+      "dominant_move": "Widerspruch beim Identitätsnachweis durch inkonsistente Marktlokationsangaben provoziert, dann Korrektur und schriftliche Bestätigung zugesagt",
+      "outcome_dist": {
+        "korrigiert": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-A_dbae27",
+          "snippet": "Moment, das ist doch merkwürdig — erst nennen Sie mir eine Marktlokation, dann eine völlig andere, und jetzt können Sie sich nicht identifizieren?",
+          "was_wirkte": "Eingeständnis der Verwirrung, eindeutige Korrektur auf die ursprüngliche Marktlokation und Zusage schriftlicher E-Mail-Bestätigung",
+          "outcome": "korrigiert"
+        }
+      ],
+      "member_ids": [
+        "dialog_CASE-A_dbae27"
+      ]
+    },
+    {
+      "cluster_id": "CL13",
+      "kind": "move",
+      "label": "Move: Korrigierte Marktlokations-ID aktiv zurücklesen und bestätigen lassen",
+      "count": 1,
+      "dominant_einwand": "keiner",
+      "dominant_move": "Korrigierte Marktlokations-ID aktiv zurücklesen und bestätigen lassen",
+      "outcome_dist": {
+        "korrigiert": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-A_f6db70",
+          "snippet": "Moment, die Marktlokation 50312478901 ist mir für diesen Fall nicht bekannt. Die korrekte Marktlokation lautet 56412962751.",
+          "was_wirkte": "Professionelles Rücklesen der korrigierten ID demonstrierte Sorgfalt und ermöglichte reibungslose Weiterverfolgung",
+          "outcome": "korrigiert"
+        }
+      ],
+      "member_ids": [
+        "dialog_CASE-A_f6db70"
+      ]
+    },
+    {
+      "cluster_id": "CL14",
+      "kind": "move",
+      "label": "Move: Direkte Problembenennung mit Fachbegriff (MaLo) ohne Umschweife",
+      "count": 1,
+      "dominant_einwand": "keiner",
+      "dominant_move": "Direkte Problembenennung mit Fachbegriff (MaLo) ohne Umschweife",
+      "outcome_dist": {
+        "offen": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "live_live_9aa03cc91781980126054",
+          "snippet": "Eine hängende Netzanmeldung, die MaLo passt nicht.",
+          "was_wirkte": "Sofortige Eingrenzung des Problems auf eine konkrete Marktlokation statt vager Anfrage",
+          "outcome": "offen"
+        }
+      ],
+      "member_ids": [
+        "live_live_9aa03cc91781980126054"
+      ]
+    },
+    {
+      "cluster_id": "CL15",
+      "kind": "move",
+      "label": "Move: Unterbrechung entschuldigen, Gesprächsführung anpassen und dann Daten langsam wiederholen",
+      "count": 1,
+      "dominant_einwand": "keiner",
+      "dominant_move": "Unterbrechung entschuldigen, Gesprächsführung anpassen und dann Daten langsam wiederholen",
+      "outcome_dist": {
+        "offen": 1
+      },
+      "examples": [
+        {
+          "transcript_id": "live_live_faba61ac1781999155750",
+          "snippet": "Es tut mir leid, wenn ich Sie unterbrochen habe. Das war nicht meine Absicht. Ich werde darauf achten, Sie in Zukunft nicht mehr zu unterbrechen.",
+          "was_wirkte": "Entschuldigung ohne Ausrede, Versprechen zur Besserung und sofortige Wiederholung der Marktlokations-ID in gewünschtem Tempo",
+          "outcome": "offen"
+        }
+      ],
+      "member_ids": [
+        "live_live_faba61ac1781999155750"
+      ]
+    }
+  ],
+  "cluster_count": 16,
+  "knackpunkte": [
+    {
+      "einwand_typ": "keiner",
+      "count": 17,
+      "examples": [
+        {
+          "transcript_id": "altlieferant_kooperativ_0",
+          "knackpunkt": "Gegenseite prüft Daten und bestätigt sofort Marktlokation",
+          "snippet": "Moment... ja, Adresse und Zähler stimmen, ich habe die Marktlokation.",
+          "was_wirkte": "Vollständige und korrekte Daten (Adresse + Zählernummer) in einem Satz liefern – kein Nachfragen nötig"
+        },
+        {
+          "transcript_id": "altlieferant_kooperativ_1",
+          "knackpunkt": "Gegenseite gleicht Daten intern ab und bestätigt ohne Verzögerung",
+          "snippet": "Moment... ja, Adresse und Zähler stimmen, ich habe die Marktlokation.",
+          "was_wirkte": "Vollständige Datennennung ohne Nachfragen ermöglichte sofortige Bestätigung ohne Rückfragen"
+        },
+        {
+          "transcript_id": "altlieferant_kooperativ_2",
+          "knackpunkt": "Agent nennt Adresse und Zählernummer sofort komplett",
+          "snippet": "Die Lieferstelle ist Musterstraße 4 in Hamburg-Altona, die Zählernummer eins, E, S, Y, drei, sieben, neun, vier, acht, eins, neun, vier, eins, fünf.",
+          "was_wirkte": "Vollständige Datenlieferung ohne Nachfragen ermöglichte schnelle Bestätigung"
+        }
+      ],
+      "transcript_ids": [
+        "altlieferant_kooperativ_0",
+        "altlieferant_kooperativ_1",
+        "altlieferant_kooperativ_2",
+        "bounced_marktlokation_3",
+        "bounced_marktlokation_4",
+        "dialog_CASE-2000_5baf9f",
+        "dialog_CASE-A_f6db70",
+        "live_live_9aa03cc91781980126054",
+        "live_live_faba61ac1781999155750",
+        "silent_aperak_0",
+        "silent_aperak_1",
+        "silent_aperak_2",
+        "silent_aperak_3",
+        "silent_aperak_4",
+        "silent_aperak_5",
+        "wrong_malo_1",
+        "wrong_malo_3"
+      ]
+    },
+    {
+      "einwand_typ": "zustaendigkeit",
+      "count": 13,
+      "examples": [
+        {
+          "transcript_id": "bounced_marktlokation_0",
+          "knackpunkt": "Gegenseite stellt fest, dass der Zähler (Baustromzähler) bereits ausgebaut ist und eine neue Anlage nötig ist",
+          "snippet": "Der Zähler dazu ist laut meinem System am 16. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden.",
+          "was_wirkte": "Klare Schilderung des Ablehnungsgrunds durch den Agenten ermöglichte der Gegenseite, sofort die Ursache zu identifizieren"
+        },
+        {
+          "transcript_id": "bounced_marktlokation_1",
+          "knackpunkt": "Gegenseite identifiziert die MaLo als zugehörig zu einem entfernten Baustromzähler und klärt, dass eine komplett neue Anlage nötig ist.",
+          "snippet": "Aber der Zähler dazu ist laut meinem System am 27. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden, auf die alte MaLo können Sie nichts mehr anmelden.",
+          "was_wirkte": "Präzise Durchgabe der MaLo ermöglichte der Gegenseite, sofort den technischen Hintergrund (ausgebauter Baustromzähler) zu erkennen."
+        },
+        {
+          "transcript_id": "bounced_marktlokation_2",
+          "knackpunkt": "Gegenseite stellt fest, dass Zähler ausgebaut ist und neue Anlage nötig ist; Agent verifiziert durch Paraphrase.",
+          "snippet": "Die MaLo finde ich. Aber der Zähler dazu ist laut meinem System am 20. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden, auf die alte MaLo können Sie nichts mehr anmelden.",
+          "was_wirkte": "Gegenseite identifiziert die MaLo im System und stößt dabei auf die wahre Ursache (ausgebauter Baustromzähler)."
+        }
+      ],
+      "transcript_ids": [
+        "bounced_marktlokation_0",
+        "bounced_marktlokation_1",
+        "bounced_marktlokation_2",
+        "bounced_marktlokation_5",
+        "bounced_marktlokation_6",
+        "dialog_CASE-2000_536a5d",
+        "dialog_CASE-A_a6197e",
+        "messy_hold_eskalation_0",
+        "messy_hold_eskalation_1",
+        "messy_hold_eskalation_2",
+        "messy_hold_eskalation_3",
+        "messy_hold_eskalation_4",
+        "seed"
+      ]
+    },
+    {
+      "einwand_typ": "vollmacht",
+      "count": 10,
+      "examples": [
+        {
+          "transcript_id": "altlieferant_vollmacht_0",
+          "knackpunkt": "Gegenseite beruft sich auf § 174 BGB und droht implizit mit Zurückweisung ohne Urkunde.",
+          "snippet": "Nach § 174 BGB müsste ich sie sonst zurückweisen. Reichen Sie die Urkunde nach.",
+          "was_wirkte": "Juristisch korrekte Formbezeichnung (§ 126b BGB Textform) und konkrete Referenznummer reduzierten Prüfaufwand; sofortiges Senden signalisierte Kooperationsbereitschaft."
+        },
+        {
+          "transcript_id": "altlieferant_vollmacht_1",
+          "knackpunkt": "Gegenseite droht mit Zurückweisung nach § 174 BGB, Agent reagiert sofort mit Vollmachtsnachweis.",
+          "snippet": "Nach § 174 BGB müsste ich sie sonst zurückweisen. Reichen Sie die Urkunde nach.",
+          "was_wirkte": "Sofortige Nennung von § 126b BGB, Textform und konkreter Referenznummer signalisierte Professionalität und Verbindlichkeit."
+        },
+        {
+          "transcript_id": "altlieferant_vollmacht_2",
+          "knackpunkt": "Gegenseite beruft sich auf § 174 BGB und droht mit Zurückweisung ohne Urkunde",
+          "snippet": "Nach § 174 BGB müsste ich sie sonst zurückweisen. Reichen Sie die Urkunde nach.",
+          "was_wirkte": "sofortige Zusendung der Vollmacht in Textform nach § 126b BGB mit konkreter Referenz VM-204815"
+        }
+      ],
+      "transcript_ids": [
+        "altlieferant_vollmacht_0",
+        "altlieferant_vollmacht_1",
+        "altlieferant_vollmacht_2",
+        "dialog_CASE-2000_118f05",
+        "dialog_CASE-2000_18ef46",
+        "dialog_CASE-2000_ab9193",
+        "dialog_CASE-2000_f24dd0",
+        "dialog_CASE-2008_fe7ada",
+        "seed_synthetic",
+        "showcase_long"
+      ]
+    },
+    {
+      "einwand_typ": "identitaet_unklar",
+      "count": 7,
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2000_3682e2",
+          "knackpunkt": "Nach dreifacher Weigerung lenkte die Gegenseite nach Offenlegung der Lieferadresse ein und eskalierte intern.",
+          "snippet": "Na gut, dann geben Sie mir die Lieferadresse. Aber wenn das jetzt nicht hilft, dann muss ich das Gespräch wirklich beenden.",
+          "was_wirkte": "Beharrliches, eskalatives Anbieten immer spezifischerer Kundendaten (Zählernummer → MaLo-ID → Lieferadresse), bis die Gegenseite intern prüfte und eskalierte."
+        },
+        {
+          "transcript_id": "dialog_CASE-A_d11e37",
+          "knackpunkt": "Gegenseite gibt nach schriftlicher Eskalation erstmals eine alternative MaLo-ID preis und prüft intern",
+          "snippet": "Ich habe hier eine andere Nummer im System, die eventuell passen könnte: fünf, sechs, vier, eins, zwei, neun, sechs, zwei, sieben, fünf, eins. Sagt Ihnen die etwas?",
+          "was_wirkte": "Angebot schriftlicher Kanal + hartnäckiges Wiederholen der MaLo-ID zwang Gegenseite zur internen Prüfung, wobei die wahre Ursache (abgebauter Zähler) entdeckt wurde."
+        },
+        {
+          "transcript_id": "dialog_CASE-A_dbae27",
+          "knackpunkt": "Agent nennt erst eine Marktlokation, dann eine komplett andere und beruft sich dann auf Datenschutz – Netzbetreiber stellt Identität offen infrage",
+          "snippet": "Moment, das ist doch merkwürdig — erst nennen Sie mir eine Marktlokation, dann eine völlig andere, und jetzt können Sie sich nicht identifizieren?",
+          "was_wirkte": "Eingeständnis der Verwirrung, eindeutige Korrektur auf die ursprüngliche Marktlokation und Zusage schriftlicher E-Mail-Bestätigung"
+        }
+      ],
+      "transcript_ids": [
+        "dialog_CASE-2000_3682e2",
+        "dialog_CASE-A_d11e37",
+        "dialog_CASE-A_dbae27",
+        "wrong_malo_0",
+        "wrong_malo_2",
+        "wrong_malo_4",
+        "wrong_malo_5"
+      ]
+    },
+    {
+      "einwand_typ": "nur_schriftlich",
+      "count": 5,
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2000_228e8d",
+          "knackpunkt": "Gegenseite lehnt telefonische Datenbesprechung mit KI-System ab",
+          "snippet": "aber bitte verstehen Sie, dass ich Kundendaten nur mit dem Kunden selbst besprechen kann, nicht mit einem KI-System",
+          "was_wirkte": "Anerkennung der Bedenken und sofortige Anpassung auf den schriftlichen Weg"
+        },
+        {
+          "transcript_id": "dialog_CASE-2000_90391f",
+          "knackpunkt": "Gegenüber akzeptierte Rechtsgrundlage und wechselte zu sachlicher Fallbearbeitung",
+          "snippet": "Die telefonische Übermittlung von Stammdaten an den Netzbetreiber ist gemäss Paragraf vierzehn EnWG in Verbindung mit der GPKE zulässig.",
+          "was_wirkte": "Konkrete Rechtsbelege (§14 EnWG, GPKE, §312b BGB) legitimierten telefonische Datenübermittlung, gefolgt von sofortiger MaLo-ID-Bereitstellung"
+        },
+        {
+          "transcript_id": "dialog_CASE-2003_8de299",
+          "knackpunkt": "Gegenseite akzeptiert nach BGB-Zitat die telefonische Klärung und lässt Vorgangssuche im System zu",
+          "snippet": "Gemäß Paragrafen einhundertvierundsechzig bis einhundertsiebenundsechzig des Bürgerlichen Gesetzbuches ist die Vertretung und Vollmachtserteilung formfrei möglich.",
+          "was_wirkte": "Juristisch präzise BGB-Referenz auf Formfreiheit der Vollmacht, danach sofortige MaLo-ID-Bereitstellung ohne Verhandlungspause"
+        }
+      ],
+      "transcript_ids": [
+        "dialog_CASE-2000_228e8d",
+        "dialog_CASE-2000_90391f",
+        "dialog_CASE-2003_8de299",
+        "dialog_CASE-2003_8f629d",
+        "dialog_CASE-A_77d7f8"
+      ]
+    }
+  ],
+  "item_count": 52
+}

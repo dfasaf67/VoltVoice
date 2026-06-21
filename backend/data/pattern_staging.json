@@ -1,0 +1,195 @@
+{
+  "proposed_states": [
+    {
+      "cluster_id": "CL00",
+      "suggested_state_id": "MUSTER_ZUSTAENDIGKEIT",
+      "suggested_move": "MaLo und Fehlercode transparent ansagen, um technische Klärung zu provozieren",
+      "rationale": "Move 'MaLo und Fehlercode transparent ansagen, um technische Klärung zu provozieren' tritt in 14 Gespraechen auf, fehlt aber im Strategie-Graphen (Einwand: zustaendigkeit).",
+      "support": 14,
+      "examples": [
+        {
+          "transcript_id": "bounced_marktlokation_0",
+          "snippet": "Der Zähler dazu ist laut meinem System am 16. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden.",
+          "was_wirkte": "Klare Schilderung des Ablehnungsgrunds durch den Agenten ermöglichte der Gegenseite, sofort die Ursache zu identifizieren",
+          "outcome": "korrigiert"
+        },
+        {
+          "transcript_id": "bounced_marktlokation_1",
+          "snippet": "Aber der Zähler dazu ist laut meinem System am 27. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden, auf die alte MaLo können Sie nichts mehr anmelden.",
+          "was_wirkte": "Präzise Durchgabe der MaLo ermöglichte der Gegenseite, sofort den technischen Hintergrund (ausgebauter Baustromzähler) zu erkennen.",
+          "outcome": "korrigiert"
+        }
+      ],
+      "status": "staged"
+    },
+    {
+      "cluster_id": "CL01",
+      "suggested_state_id": "MUSTER_VOLLMACHT",
+      "suggested_move": "Vollmacht proaktiv in Textform mit Referenz anbieten und sofortigen Versand zusagen",
+      "rationale": "Move 'Vollmacht proaktiv in Textform mit Referenz anbieten und sofortigen Versand zusagen' tritt in 9 Gespraechen auf, fehlt aber im Strategie-Graphen (Einwand: vollmacht).",
+      "support": 9,
+      "examples": [
+        {
+          "transcript_id": "altlieferant_vollmacht_0",
+          "snippet": "Nach § 174 BGB müsste ich sie sonst zurückweisen. Reichen Sie die Urkunde nach.",
+          "was_wirkte": "Juristisch korrekte Formbezeichnung (§ 126b BGB Textform) und konkrete Referenznummer reduzierten Prüfaufwand; sofortiges Senden signalisierte Kooperationsbereitschaft.",
+          "outcome": "offen"
+        },
+        {
+          "transcript_id": "dialog_CASE-2000_18ef46",
+          "snippet": "Haben Sie denn eine schriftliche Vollmacht von Herrn Schmitt, dass Sie in seinem Namen anrufen dürfen? — Ja, selbstverständlich — ich habe die schriftliche Vollmacht vorliegen, die Referenznummer lautet: null-null-null-eins-zwei-drei-vier-fünf.",
+          "was_wirkte": "Sofortige Nennung der Vollmacht-Referenznummer und der Marktlokation auf Nachfrage — kein Zögern, keine Ausflüchte.",
+          "outcome": "bestaetigt"
+        }
+      ],
+      "status": "staged"
+    },
+    {
+      "cluster_id": "CL02",
+      "suggested_state_id": "MUSTER_IDENTITAET_UNKLAR",
+      "suggested_move": "Zählernummer als alternative Identifikation anbieten, wenn Adresse nicht eindeutig ist",
+      "rationale": "Move 'Zählernummer als alternative Identifikation anbieten, wenn Adresse nicht eindeutig ist' tritt in 6 Gespraechen auf, fehlt aber im Strategie-Graphen (Einwand: identitaet_unklar).",
+      "support": 6,
+      "examples": [
+        {
+          "transcript_id": "wrong_malo_0",
+          "snippet": "Das Haus hat mehrere Lieferstellen, deshalb ist die Adresse allein nicht eindeutig. Ich habe aber die Zählernummer des Kunden: eins, E, S, Y, drei, null, neun, fünf, acht, acht, fünf, fünf, zwei, fünf.",
+          "was_wirkte": "Zählernummer als eindeutigen Beleg parallel zur Adresse liefern, damit die Gegenseite die richtige Marktlokation finden kann.",
+          "outcome": "korrigiert"
+        },
+        {
+          "transcript_id": "wrong_malo_1",
+          "snippet": "Darf ich kurz zurücklesen: sechs, drei, vier, acht, eins, sechs, neun, eins, sechs, null, zwei? — Genau, die ist richtig.",
+          "was_wirkte": "Die Zählernummer ermöglichte eine eindeutige Zuordnung, obwohl die Adresse allein mehrdeutig war",
+          "outcome": "korrigiert"
+        }
+      ],
+      "status": "staged"
+    },
+    {
+      "cluster_id": "CL03",
+      "suggested_state_id": "MUSTER_MALO UND LIEFERADRESSE PROAKTIV NENNEN, BEVOR NACHGEFRAGT WIRD",
+      "suggested_move": "MaLo und Lieferadresse proaktiv nennen, bevor nachgefragt wird",
+      "rationale": "Move 'MaLo und Lieferadresse proaktiv nennen, bevor nachgefragt wird' tritt in 5 Gespraechen auf, fehlt aber im Strategie-Graphen (Einwand: keiner).",
+      "support": 5,
+      "examples": [
+        {
+          "transcript_id": "silent_aperak_1",
+          "snippet": "Die ist nur leider noch nicht weiterbearbeitet worden, die liegt hier einfach noch. Ich nehme sie jetzt direkt in die Bearbeitung.",
+          "was_wirkte": "Vollständige Vorbereitung (MaLo, Adresse, Fristbezug) ermöglichte der Gegenseite sofortiges Finden und Direkt-Weiterbearbeitung ohne Rückfragen.",
+          "outcome": "bestaetigt"
+        },
+        {
+          "transcript_id": "silent_aperak_2",
+          "snippet": "Ja, ich sehe die Anmeldung, die ist bei uns angekommen und ist auch in Ordnung. Die ist nur leider noch nicht weiterbearbeitet worden, die liegt hier einfach noch.",
+          "was_wirkte": "Proaktives Anbieten der MaLo und Lieferantenadresse ermöglichte sofortige Identifikation; der Verweis auf Eingangsbestätigung und Fristablauf erzeugte leichten Druck ohne Konfrontation.",
+          "outcome": "bestätigt"
+        }
+      ],
+      "status": "staged"
+    },
+    {
+      "cluster_id": "CL04",
+      "suggested_state_id": "MUSTER_ZUSTAENDIGKEIT",
+      "suggested_move": "Geduldig in Warteschleife warten, Vorgangsnummer notieren und Rückmeldung einfordern",
+      "rationale": "Move 'Geduldig in Warteschleife warten, Vorgangsnummer notieren und Rückmeldung einfordern' tritt in 4 Gespraechen auf, fehlt aber im Strategie-Graphen (Einwand: zustaendigkeit).",
+      "support": 4,
+      "examples": [
+        {
+          "transcript_id": "messy_hold_eskalation_0",
+          "snippet": "Aber hier muss noch mal eine neue Zuarbeit an einen anderen Fachbereich erstellt werden, irgendwas passt hier nicht.",
+          "was_wirkte": "Ruhiges Abwarten in der Warteschleife, keine Druckausübung, klare Dokumentation der Vorgangsnummer",
+          "outcome": "eskaliert"
+        }
+      ],
+      "status": "staged"
+    },
+    {
+      "cluster_id": "CL05",
+      "suggested_state_id": "MUSTER_ZÄHLERNUMMER UND ADRESSE PROAKTIV UND VOLLSTÄNDIG NENNEN, BEVOR DER GEGENSEITE RÜCKFRAGEN EINFALLEN",
+      "suggested_move": "Zählernummer und Adresse proaktiv und vollständig nennen, bevor der Gegenseite Rückfragen einfallen",
+      "rationale": "Move 'Zählernummer und Adresse proaktiv und vollständig nennen, bevor der Gegenseite Rückfragen einfallen' tritt in 3 Gespraechen auf, fehlt aber im Strategie-Graphen (Einwand: keiner).",
+      "support": 3,
+      "examples": [
+        {
+          "transcript_id": "altlieferant_kooperativ_0",
+          "snippet": "Moment... ja, Adresse und Zähler stimmen, ich habe die Marktlokation.",
+          "was_wirkte": "Vollständige und korrekte Daten (Adresse + Zählernummer) in einem Satz liefern – kein Nachfragen nötig",
+          "outcome": "bestaetigt"
+        },
+        {
+          "transcript_id": "altlieferant_kooperativ_2",
+          "snippet": "Die Lieferstelle ist Musterstraße 4 in Hamburg-Altona, die Zählernummer eins, E, S, Y, drei, sieben, neun, vier, acht, eins, neun, vier, eins, fünf.",
+          "was_wirkte": "Vollständige Datenlieferung ohne Nachfragen ermöglichte schnelle Bestätigung",
+          "outcome": "bestätigt"
+        }
+      ],
+      "status": "staged"
+    },
+    {
+      "cluster_id": "CL06",
+      "suggested_state_id": "MUSTER_NUR_SCHRIFTLICH",
+      "suggested_move": "Juristische Grundlage zitieren, um Schriftform-Einwand zu überwinden",
+      "rationale": "Move 'Juristische Grundlage zitieren, um Schriftform-Einwand zu überwinden' tritt in 2 Gespraechen auf, fehlt aber im Strategie-Graphen (Einwand: nur_schriftlich).",
+      "support": 2,
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2000_90391f",
+          "snippet": "Die telefonische Übermittlung von Stammdaten an den Netzbetreiber ist gemäss Paragraf vierzehn EnWG in Verbindung mit der GPKE zulässig.",
+          "was_wirkte": "Konkrete Rechtsbelege (§14 EnWG, GPKE, §312b BGB) legitimierten telefonische Datenübermittlung, gefolgt von sofortiger MaLo-ID-Bereitstellung",
+          "outcome": "bestaetigt"
+        },
+        {
+          "transcript_id": "dialog_CASE-2003_8f629d",
+          "snippet": "Gemäß Paragrafen einhundertvierundsechzig fortfolgende des Bürgerlichen Gesetzbuches ist die Stellvertretung und Vollmachtserteilung geregelt. Eine Vollmacht kann formfrei erteilt werden.",
+          "was_wirkte": "Rechtliche Grundlage (BGB §164 ff.) für formlose Stellvertretung benennen – das entkräftete das Schriftformerfordernis und legitimierte die telefonische Datenübermittlung.",
+          "outcome": "bestaetigt"
+        }
+      ],
+      "status": "staged"
+    }
+  ],
+  "knackpunkt_edges": [
+    {
+      "cluster_id": "CL00",
+      "einwand_typ": "zustaendigkeit",
+      "suggested_move": "MaLo und Fehlercode transparent ansagen, um technische Klärung zu provozieren",
+      "risk_ratio": 0.21,
+      "support": 14,
+      "rationale": "Bei Einwand 'zustaendigkeit' kippen 3/14 Gespraeche (Eskalation/Ablehnung) — Kante als Knackpunkt markiert.",
+      "examples": [
+        {
+          "transcript_id": "bounced_marktlokation_0",
+          "snippet": "Der Zähler dazu ist laut meinem System am 16. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden.",
+          "was_wirkte": "Klare Schilderung des Ablehnungsgrunds durch den Agenten ermöglichte der Gegenseite, sofort die Ursache zu identifizieren",
+          "outcome": "korrigiert"
+        },
+        {
+          "transcript_id": "bounced_marktlokation_1",
+          "snippet": "Aber der Zähler dazu ist laut meinem System am 27. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden, auf die alte MaLo können Sie nichts mehr anmelden.",
+          "was_wirkte": "Präzise Durchgabe der MaLo ermöglichte der Gegenseite, sofort den technischen Hintergrund (ausgebauter Baustromzähler) zu erkennen.",
+          "outcome": "korrigiert"
+        }
+      ],
+      "status": "flagged"
+    },
+    {
+      "cluster_id": "CL04",
+      "einwand_typ": "zustaendigkeit",
+      "suggested_move": "Geduldig in Warteschleife warten, Vorgangsnummer notieren und Rückmeldung einfordern",
+      "risk_ratio": 0.5,
+      "support": 4,
+      "rationale": "Bei Einwand 'zustaendigkeit' kippen 2/4 Gespraeche (Eskalation/Ablehnung) — Kante als Knackpunkt markiert.",
+      "examples": [
+        {
+          "transcript_id": "messy_hold_eskalation_0",
+          "snippet": "Aber hier muss noch mal eine neue Zuarbeit an einen anderen Fachbereich erstellt werden, irgendwas passt hier nicht.",
+          "was_wirkte": "Ruhiges Abwarten in der Warteschleife, keine Druckausübung, klare Dokumentation der Vorgangsnummer",
+          "outcome": "eskaliert"
+        }
+      ],
+      "status": "flagged"
+    }
+  ],
+  "note": "Staging — kein Auto-Write in strategy_graph.json. Annehmen/Verwerfen manuell."
+}

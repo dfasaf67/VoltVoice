@@ -1,0 +1,106 @@
+{
+  "transcript_id": "wrong_malo_2",
+  "case_id": null,
+  "scenario": "wrong_malo",
+  "turns": [
+    {
+      "role": "counterpart",
+      "text": "Willkommen bei der Rheinland Netz AG. Für Fragen zum Lieferantenwechsel drücken Sie die 1.",
+      "state_id": "IVR_MENU",
+      "move_type": null,
+      "ts": 0.0
+    },
+    {
+      "role": "agent",
+      "text": "[drückt die Taste 1 auf dem Tastenfeld]",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken",
+      "ts": 6.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag, Sie sprechen mit Katrin Sommer.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null,
+      "ts": 13.0
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Wir wollen einen Kunden bei Ihnen anmelden, aber die Marktlokation, die wir haben, passt nicht zur Adresse, und wir bekommen über die automatische Identifikation keine eindeutige zurück.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen",
+      "ts": 19.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Kein Problem, das klären wir kurz. Um welche Adresse geht es?",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null,
+      "ts": 26.0
+    },
+    {
+      "role": "agent",
+      "text": "Musterstraße 211, in Stuttgart-Bad Cannstatt. Das Haus hat mehrere Lieferstellen, deshalb ist die Adresse allein nicht eindeutig. Ich habe aber die Zählernummer des Kunden: eins, E, S, Y, eins, eins, acht, vier, acht, drei, zwei, fünf, null, fünf.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "fakten_anbieten",
+      "ts": 32.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich suche mit der Zählernummer.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null,
+      "ts": 39.0
+    },
+    {
+      "role": "agent",
+      "text": "Gerne, ich warte.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten",
+      "ts": 45.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Ah, mit der Zählernummer finde ich es. Die richtige Marktlokation ist die fünf, vier, eins, vier, vier, acht, sieben, neun, sechs, neun, vier.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 52.0
+    },
+    {
+      "role": "agent",
+      "text": "Darf ich kurz zurücklesen: fünf, vier, eins, vier, vier, acht, sieben, neun, sechs, neun, vier?",
+      "state_id": "NUMMER_RUECKLESEN",
+      "move_type": "ziffern_ruecklesen",
+      "ts": 58.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Genau, die ist richtig.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 65.0
+    },
+    {
+      "role": "agent",
+      "text": "Wunderbar, vielen Dank. Dann melden wir den Kunden mit dieser Marktlokation neu an. Schönen Tag noch, Tschüss!",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": "naechsten_schritt_vereinbaren",
+      "ts": 71.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Tschüss.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null,
+      "ts": 78.0
+    }
+  ],
+  "meta": {
+    "synthetic": true,
+    "derived_from": "nomos-recordings",
+    "expected_outcome": "malo_korrigiert",
+    "expected_next_action": "write_malo",
+    "generator": "template",
+    "demo_only": true
+  }
+}

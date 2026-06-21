@@ -1,0 +1,124 @@
+/* VoltVoice Slim-Shell — premium Politur über CC-Design-Tokens (themes.css/styles.css). */
+
+:root {
+  --vv-gap: 18px;
+  --vv-radius: 16px;
+  --vv-accent: var(--accent, #4aa3ff);
+  --vv-accent2: #8b5cf6;
+  --vv-bg: var(--bg, #070a10);
+  --vv-ink: var(--ink, #e9edf5);
+  --vv-line: var(--line, rgba(255, 255, 255, 0.09));
+  --vv-panel: var(--panel, rgba(255, 255, 255, 0.028));
+  --vv-elev: 0 1px 0 rgba(255,255,255,0.04) inset, 0 10px 30px -12px rgba(0,0,0,0.6);
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+
+body {
+  background:
+    radial-gradient(1200px 700px at 78% -8%, color-mix(in oklab, var(--vv-accent) 16%, transparent), transparent 60%),
+    radial-gradient(900px 600px at 8% 108%, color-mix(in oklab, var(--vv-accent2) 13%, transparent), transparent 55%),
+    var(--vv-bg);
+  color: var(--vv-ink);
+  font-family: var(--font, "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: 0.1px;
+}
+
+/* sanfte, schlanke Scrollbars */
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.10); border-radius: 8px; border: 2px solid transparent; background-clip: padding-box; }
+*::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.18); background-clip: padding-box; }
+
+.vv-shell { display: flex; flex-direction: column; min-height: 100%; }
+
+/* ── Topbar ─────────────────────────────────────────── */
+.vv-topbar {
+  display: flex; align-items: center; gap: 26px;
+  padding: 13px 26px;
+  border-bottom: 1px solid var(--vv-line);
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.015));
+  position: sticky; top: 0; z-index: 30;
+  backdrop-filter: blur(14px) saturate(1.2);
+}
+.vv-brand { display: flex; align-items: center; gap: 13px; min-width: 248px; }
+.vv-logo {
+  font-size: 22px; width: 42px; height: 42px;
+  display: grid; place-items: center; border-radius: 13px;
+  background: linear-gradient(135deg, var(--vv-accent), var(--vv-accent2));
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.12) inset, 0 0 28px color-mix(in oklab, var(--vv-accent) 55%, transparent);
+}
+.vv-title { font-weight: 750; font-size: 18px; letter-spacing: 0.2px; line-height: 1.05; }
+.vv-tagline { font-size: 12px; opacity: 0.58; margin-top: 2px; }
+
+.vv-tabs { display: flex; gap: 7px; flex: 1; }
+.vv-tab {
+  appearance: none; background: transparent; border: 1px solid transparent;
+  color: var(--vv-ink); opacity: 0.6;
+  padding: 9px 17px; border-radius: 11px; font-size: 14px; font-weight: 600;
+  cursor: pointer; transition: all 0.16s ease; white-space: nowrap;
+}
+.vv-tab:hover { opacity: 0.95; background: rgba(255,255,255,0.05); transform: translateY(-1px); }
+.vv-tab.is-active {
+  opacity: 1;
+  background: color-mix(in oklab, var(--vv-accent) 18%, transparent);
+  border-color: color-mix(in oklab, var(--vv-accent) 45%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--vv-accent) 22%, transparent), 0 6px 18px -10px var(--vv-accent);
+}
+.vv-status { display: flex; gap: 8px; }
+
+/* Status-Chips */
+.chip-ok {
+  background: color-mix(in oklab, #22c55e 22%, transparent) !important;
+  border-color: color-mix(in oklab, #22c55e 50%, transparent) !important;
+  color: #b9f6ca !important;
+}
+.chip-muted { opacity: 0.5; }
+
+/* ── Main ───────────────────────────────────────────── */
+.vv-main { flex: 1; padding: var(--vv-gap); min-height: 0; overflow: auto; }
+
+.vv-placeholder {
+  display: grid; place-items: center; height: 60vh; text-align: center;
+  opacity: 0.55; font-size: 15px; line-height: 1.7;
+}
+
+/* Panels / Hilfsklassen */
+.vv-panel {
+  background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.02));
+  border: 1px solid var(--vv-line);
+  border-radius: var(--vv-radius);
+  padding: 18px; box-shadow: var(--vv-elev);
+}
+.vv-grid { display: grid; gap: var(--vv-gap); }
+.vv-row { display: flex; gap: var(--vv-gap); align-items: flex-start; }
+.vv-muted { opacity: 0.6; }
+.vv-mono { font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace; font-size: 12.5px; letter-spacing: 0; }
+.vv-disclaimer { font-size: 11.5px; opacity: 0.5; margin-top: 8px; }
+
+/* Eyebrow-Label (WORKFLOW · …) etwas premiumer */
+.eyebrow, .vv-eyebrow {
+  text-transform: uppercase; letter-spacing: 0.18em; font-size: 11px;
+  font-weight: 700; opacity: 0.5;
+}
+
+/* ── Tasteful lifts für übernommene CC-Klassen ─────────── */
+.wb-card, .sw-card {
+  border-radius: 13px !important;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease !important;
+}
+.wb-card:hover, .sw-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -16px rgba(0,0,0,0.7);
+  border-color: color-mix(in oklab, var(--vv-accent) 30%, var(--vv-line)) !important;
+}
+.btn {
+  border-radius: 10px !important;
+  transition: transform 0.12s ease, filter 0.12s ease !important;
+}
+.btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+.chip { border-radius: 999px !important; }
+
+/* H1/H2 etwas straffer */
+h1 { letter-spacing: -0.5px; }

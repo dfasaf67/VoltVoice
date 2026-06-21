@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tmpl_standard",
+    "kind": "bestaetigung_erbitten",
+    "subject": "Bestätigung Lieferantenwechsel — MaLo {malo_id}",
+    "body": "Sehr geehrte Damen und Herren,\n\nim Anschluss an unser Telefonat vom {datum} bitten wir um schriftliche Bestätigung des Lieferantenwechsels für unseren Kunden {name} (Marktlokation {malo_id}).\n\nGrundlage ist § 20a EnWG (Bestätigungspflicht). Eine Textform-Vollmacht liegt vor und kann auf Wunsch übermittelt werden.\n\nBitte senden Sie die Bestätigung an diese Adresse zurück.\n\nMit freundlichen Grüßen\nVoltVoice — KI-Sachbearbeiter (automatisiert erstellt)\n\nHinweis: Diese Nachricht wurde von einem KI-Agenten erstellt (AI Act Art. 50)."
+  },
+  {
+    "id": "tmpl_vollmacht",
+    "kind": "bestaetigung_erbitten",
+    "subject": "Lieferantenwechsel {name} — Vollmacht & Bestätigung MaLo {malo_id}",
+    "body": "Sehr geehrte Damen und Herren,\n\nwie telefonisch am {datum} besprochen, übermitteln wir hiermit die Vollmacht in Textform (§ 126b BGB) für den Kunden {name}, Marktlokation {malo_id}.\n\nWir bitten um Bestätigung der Kündigung/des Wechsels nach § 312h BGB.\n\nMit freundlichen Grüßen\nVoltVoice — KI-Sachbearbeiter (automatisiert erstellt)\n\nHinweis: Demo-Inhalt, kein Rechtsrat. KI-erstellt (AI Act Art. 50)."
+  },
+  {
+    "id": "tmpl_kurz",
+    "kind": "bestaetigung_erbitten",
+    "subject": "Nachfass: Wechselbestätigung {malo_id}",
+    "body": "Guten Tag,\n\nwir bitten um kurze schriftliche Bestätigung des am {datum} besprochenen Lieferantenwechsels für {name} (MaLo {malo_id}).\n\nVielen Dank.\nVoltVoice (KI-Agent, automatisiert)"
+  },
+  {
+    "id": "kunde_kontaktieren_neue_anlage",
+    "kind": "kunde_kontaktieren",
+    "subject": "Ihre Stromanmeldung bei {lieferstelle} — kurze Rückfrage nötig",
+    "body": "Guten Tag {name},\n\nwir haben für Ihre Lieferstelle {lieferstelle} mit dem Netzbetreiber ({vnb_name}) telefonisch geklärt, warum die Anmeldung noch nicht funktioniert hat.\n\nErgebnis: {diagnosis}\n\nDas bedeutet, dass für Ihren Anschluss eine neue Anlage angelegt werden muss, bevor wir Sie als Stromlieferant anmelden können. Dafür benötigen wir kurz Ihre Mithilfe.\n\nNächster Schritt: {next_step}\n\nBitte antworten Sie kurz auf diese E-Mail oder rufen Sie uns an, dann bringen wir das gemeinsam ins Rollen.\n\nMit freundlichen Grüßen\nNomos — Kundenservice (über VoltVoice KI-Agent, automatisiert erstellt)\n\nHinweis: Diese Nachricht wurde von einem KI-Agenten erstellt (AI Act Art. 50)."
+  }
+]

@@ -1,0 +1,22 @@
+<!-- @dsCard group="Components" name="Chips & Status" -->
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<style>
+  :root{--bg:#070a10;--ink:#e9edf5;--accent:#4aa3ff;--line:rgba(255,255,255,.12);--ok:#22c55e;--warn:#f59e0b;--err:#ef4444}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif;padding:34px}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+  .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.16em;opacity:.45;margin-bottom:9px}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:12.5px;font-weight:600;background:rgba(255,255,255,.05)}
+  .ok{background:color-mix(in oklab,var(--ok) 22%,transparent);border-color:color-mix(in oklab,var(--ok) 50%,transparent);color:#b9f6ca}
+  .warn{background:color-mix(in oklab,var(--warn) 22%,transparent);border-color:color-mix(in oklab,var(--warn) 55%,transparent);color:#ffe1a8}
+  .err{background:color-mix(in oklab,var(--err) 22%,transparent);border-color:color-mix(in oklab,var(--err) 55%,transparent);color:#ffb4b4}
+  .acc{background:color-mix(in oklab,var(--accent) 20%,transparent);border-color:color-mix(in oklab,var(--accent) 45%,transparent);color:#cfe6ff}
+</style></head><body>
+  <div class="lbl">System-Status</div>
+  <div class="row"><span class="chip ok">Voice live</span><span class="chip ok">LLM live</span><span class="chip">sim</span></div>
+  <div class="lbl">Identifikations-Konfidenz</div>
+  <div class="row"><span class="chip ok">A · eindeutig</span><span class="chip warn">B · wahrscheinlich</span><span class="chip err">C · unsicher</span><span class="chip">REJECT</span></div>
+  <div class="lbl">Outcome</div>
+  <div class="row"><span class="chip ok">diagnose_neue_anlage</span><span class="chip ok">malo_korrigiert</span><span class="chip ok">in_bearbeitung</span><span class="chip warn">eskaliert_warten</span></div>
+  <div class="lbl">Autonomie &amp; Folgeaktion</div>
+  <div class="row"><span class="chip acc">Autonomie 2</span><span class="chip acc">write_malo</span><span class="chip acc">email_customer</span><span class="chip">log_and_wait</span></div>
+</body></html>

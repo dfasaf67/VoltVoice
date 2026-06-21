@@ -1,0 +1,140 @@
+{
+  "transcript_id": "dialog_CASE-2000_ab9193",
+  "case_id": "CASE-2000",
+  "scenario": "kundenidentifikation",
+  "turns": [
+    {
+      "role": "system",
+      "phase": "dialing",
+      "text": "Verbindung wird aufgebaut … es klingelt am anderen Ende …"
+    },
+    {
+      "role": "system",
+      "phase": "menu",
+      "text": "Willkommen bei dem Netzbetreiber. Für Marktpartner-Anliegen bleiben Sie bitte dran — Sie werden mit der nächsten freien Sachbearbeitung verbunden."
+    },
+    {
+      "role": "system",
+      "phase": "connect",
+      "text": "Sie werden jetzt verbunden …"
+    },
+    {
+      "role": "agent",
+      "text": "Ich drücke jetzt die Taste für Lieferantenwechsel, um Sie zu einem Sachbearbeiter zu verbinden.",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag, Netzbetreiber-Marktkommunikation, hier ist Schneider. Worum geht es denn?",
+      "state_id": "IVR_MENU",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag Herr Schneider, ich rufe im Auftrag unseres Kunden Jonas Schmitt an und habe eine Anfrage zu einem Lieferantenwechsel.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ah ja, Lieferantenwechsel — solche Anfragen nehmen wir eigentlich nur schriftlich entgegen. Aber moment, sind Sie überhaupt ein Mensch oder ein automatisiertes System?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, das ist richtig — ich bin ein KI-gestütztes System und rufe im Auftrag unseres Kunden Jonas Schmitt an, aber selbstverständlich können Sie gerne eine schriftliche Anfrage von uns bekommen.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, ja, KI — dann wissen Sie sicher auch, dass wir solche Änderungen dokumentieren müssen. Bevor wir weitermachen: Darf ich das Gespräch mitschneiden, damit wir hinterher einen sauberen Nachweis haben?",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, natürlich, Sie können das Gespräch gerne mitschneiden — unser Anliegen ist, dass es bei einem laufenden Lieferantenwechsel für die Marktlokation 1-0-0-0-1-2-3-4-5-6-7-8-9 zu Unstimmigkeiten gekommen ist, die wir gemeinsam klären möchten.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern"
+    },
+    {
+      "role": "counterpart",
+      "text": "Gut, das Gespräch wird dokumentiert. Moment, lassen Sie mich die Marktlokation nochmal überprüfen — Sie haben gesagt eins … null … null … null … eins … zwei … drei … vier … fünf … sechs … sieben … acht … neun, habe ich das richtig?",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, das stimmt — entschuldigung, das war eine alte Marktlokation, die korrekte Nummer für Jonas Schmitt lautet: zwei … null … sieben … neun … neun … eins … eins … acht … drei … acht … vier.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue mal im System nach... zwei null sieben neun neun eins eins acht drei acht vier — ja, die Marktlokation finde ich.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Die Kündigung ist nach den Standardmarktregeln wirksam, wenn eine Vollmacht in Textform vorliegt und der Kündigende eindeutig identifiziert ist — das sind die Anforderungen, die wir erfüllen müssen.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, ja, das ist mir bewusst — aber bevor wir hier weitermachen: Haben Sie denn eine schriftliche Vollmacht von Herrn Schmitt, dass Sie ihn vertreten dürfen?",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, die Vollmacht liegt uns vor — darf ich den Vorgang jetzt im System aufnehmen, prüfen und Ihnen das Ergebnis schriftlich mitteilen beziehungsweise eine Vorgangsnummer vergeben?",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "bestaetigung_bitten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich muss Ihnen ehrlich sagen — dass Sie eine Vollmacht haben, ist das eine, aber ich müsste die auch erstmal sehen, bevor ich was aufnehme. Können Sie mir die wenigstens per Mail schicken oder faxen?",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, sehr gerne — ich schicke Ihnen die Vollmacht zusammen mit einer schriftlichen Zusammenfassung unseres Gesprächs per Mail zu, damit Sie alles vor Augen haben.",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": "mail_zusagen"
+    }
+  ],
+  "meta": {
+    "generated": true,
+    "source": "core_engine",
+    "haerte": "mittel",
+    "dynamic_variables": {
+      "customer_name": "Jonas Schmitt",
+      "birthdate": "1979-04-09",
+      "malo_id": "20799118384",
+      "zaehlernummer": "1ESY16400524",
+      "contract_account": "VK35175183",
+      "lieferstelle": "Hauptstraße 116 70173 Stuttgart",
+      "vnb_name": "",
+      "vollmacht_ref": "VM-354033",
+      "anmeldung_datum": "",
+      "lieferbeginn": "",
+      "symptom": "",
+      "case_title": "kundenidentifikation",
+      "case_id": "CASE-2000",
+      "melo_id": "DE2513542784980841241182449353487",
+      "marktpartner_id": "9841928327648"
+    },
+    "truth": {
+      "diagnosis": "Der Vorgang ist auffällig; die genaue Ursache muss in der Sachbearbeitung geprüft werden.",
+      "next_step": "Vorgang aufnehmen, im System prüfen und das Ergebnis schriftlich mitteilen bzw. eine Vorgangsnummer vergeben.",
+      "corrected_malo": "",
+      "vorgangsnummer": ""
+    }
+  }
+}

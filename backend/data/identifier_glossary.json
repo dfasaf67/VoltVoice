@@ -1,0 +1,65 @@
+[
+  {
+    "id": "malo_id",
+    "label": "Marktlokation (MaLo)",
+    "was_es_ist": "Die Marktlokation bezeichnet den Ort, an dem Energie eingespeist oder entnommen wird, also den bilanziellen Verbrauchs- bzw. Lieferort eines Kunden.",
+    "identifiziert": "Verbrauchs-/Lieferort (Lieferstelle)",
+    "datenfeld": "malo_id",
+    "format": "11-stellige Ziffernfolge",
+    "laenge": 11
+  },
+  {
+    "id": "melo_id",
+    "label": "Messlokation (MeLo)",
+    "was_es_ist": "Die Messlokation bezeichnet die konkrete Messstelle, an der die Energiemenge gemessen wird; einer Marktlokation koennen eine oder mehrere Messlokationen zugeordnet sein.",
+    "identifiziert": "Messstelle",
+    "datenfeld": "melo_id",
+    "format": "33-stellige Kennung, beginnend mit Laenderkuerzel (z. B. DE...)",
+    "laenge": 33
+  },
+  {
+    "id": "marktpartner_id",
+    "label": "Marktpartner-ID (BDEW-Codenummer)",
+    "was_es_ist": "Die Marktpartner-ID (BDEW-Codenummer) identifiziert ein am Energiemarkt teilnehmendes Unternehmen wie einen Netzbetreiber oder Lieferanten, also den MARKTPARTNER und ausdruecklich NICHT den Lieferort oder die Messstelle.",
+    "identifiziert": "Marktpartner (Netzbetreiber/Lieferant), nicht der Ort",
+    "datenfeld": "marktpartner_id",
+    "format": "13-stellige Codenummer (BDEW/Marktpartner)",
+    "laenge": 13
+  },
+  {
+    "id": "zaehlernummer",
+    "label": "Zaehlernummer",
+    "was_es_ist": "Die Zaehlernummer bezeichnet das physische Zaehlergeraet, das an einer Messlokation verbaut ist; sie kann sich bei einem Geraetewechsel aendern, waehrend Marktlokation und Messlokation bestehen bleiben.",
+    "identifiziert": "physischer Zaehler (Geraet)",
+    "datenfeld": "zaehlernummer",
+    "format": "Alphanumerische Geraetekennung (herstellerabhaengig)",
+    "laenge": null
+  },
+  {
+    "id": "zaehlpunkt",
+    "label": "Zaehlpunkt / Zaehlpunktbezeichnung",
+    "was_es_ist": "Zaehlpunkt bzw. Zaehlpunktbezeichnung ist der Alt-/Sammelbegriff aus dem fruehen Marktkontext, der je nach Kontext entweder die Marktlokation oder die Messlokation meint; bei Unklarheit muss geklaert werden, ob Lieferort (MaLo) oder Messstelle (MeLo) gemeint ist.",
+    "identifiziert": "Lieferort ODER Messstelle (kontextabhaengig, MaLo/MeLo)",
+    "datenfeld": "malo_id",
+    "format": "kontextabhaengig wie MaLo oder MeLo",
+    "laenge": null
+  },
+  {
+    "id": "contract_account",
+    "label": "Vertragskonto",
+    "was_es_ist": "Das Vertragskonto ist die kaufmaennische Kontonummer, unter der der Liefervertrag des Kunden beim Lieferanten gefuehrt wird; es identifiziert die Vertragsbeziehung, nicht den physischen Ort.",
+    "identifiziert": "Vertragskonto/Kundenkonto",
+    "datenfeld": "contract_account",
+    "format": "Alphanumerische Kontokennung (lieferantenabhaengig)",
+    "laenge": null
+  },
+  {
+    "id": "vollmacht_ref",
+    "label": "Vollmachts-Referenz",
+    "was_es_ist": "Die Vollmachts-Referenz ist das Aktenzeichen der erteilten Kundenvollmacht, mit der der Lieferantenwechsel im Namen des Kunden veranlasst wird.",
+    "identifiziert": "Vollmacht (Aktenzeichen)",
+    "datenfeld": "vollmacht_ref",
+    "format": "Referenzkennung (z. B. VM-XXXXXX)",
+    "laenge": null
+  }
+]

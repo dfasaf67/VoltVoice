@@ -1,0 +1,562 @@
+[
+  {
+    "malo_id": "20799118384",
+    "melo_id": "DE2513542784980841241182449353487",
+    "address": {
+      "street": "Hauptstraße",
+      "house_no": "116",
+      "zip": "70173",
+      "city": "Stuttgart"
+    },
+    "meter_number": "1ESY16400524",
+    "name": "Jonas Schmitt",
+    "nb_code": "9813267736026",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "96801128059",
+    "melo_id": "DE8262045053315869232260256342160",
+    "address": {
+      "street": "Am Mühlbach",
+      "house_no": "29",
+      "zip": "04109",
+      "city": "Leipzig"
+    },
+    "meter_number": "1ESY75433036",
+    "name": "Lena Hoffmann",
+    "nb_code": "9957871331509",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "55868501429",
+    "melo_id": "DE4019655698169340608835615951484",
+    "address": {
+      "street": "Kirchgasse",
+      "house_no": "53a",
+      "zip": "90402",
+      "city": "Nürnberg"
+    },
+    "meter_number": "1ESY64823662",
+    "name": "Florian Braun",
+    "nb_code": "9806513338726",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "78044369957",
+    "melo_id": "DE7738721489513433200379176936763",
+    "address": {
+      "street": "Bahnhofstraße",
+      "house_no": "84",
+      "zip": "20095",
+      "city": "Hamburg"
+    },
+    "meter_number": "1ESY16328708",
+    "name": "Paul Fischer",
+    "nb_code": "9813267736026",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "37889579868",
+    "melo_id": "DE7277434873471434558122362316658",
+    "address": {
+      "street": "Am Mühlbach",
+      "house_no": "54",
+      "zip": "04109",
+      "city": "Leipzig"
+    },
+    "meter_number": "1ESY36690967",
+    "name": "Anna Bauer",
+    "nb_code": "9806513338726",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "76889373467",
+    "melo_id": "DE0656272980699016272046537556464",
+    "address": {
+      "street": "Goethestraße",
+      "house_no": "61",
+      "zip": "80336",
+      "city": "München"
+    },
+    "meter_number": "1ESY80531003",
+    "name": "Laura Müller",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "33271937452",
+    "melo_id": "DE9912419049663193149190586518506",
+    "address": {
+      "street": "Am Mühlbach",
+      "house_no": "14b",
+      "zip": "04109",
+      "city": "Leipzig"
+    },
+    "meter_number": "1ESY57262849",
+    "name": "Tobias Werner",
+    "nb_code": "9813267736026",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "86945314737",
+    "melo_id": "DE9965075273545494808313678377701",
+    "address": {
+      "street": "Hauptstraße",
+      "house_no": "29b",
+      "zip": "70173",
+      "city": "Stuttgart"
+    },
+    "meter_number": "1ESY34957885",
+    "name": "Niklas Schmitt",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "65744431351",
+    "melo_id": "DE8233749894134352408240084271094",
+    "address": {
+      "street": "Am Mühlbach",
+      "house_no": "62b",
+      "zip": "04109",
+      "city": "Leipzig"
+    },
+    "meter_number": "1ESY52047116",
+    "name": "David Schneider",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "12294131869",
+    "melo_id": "DE9938677496499091334123281206797",
+    "address": {
+      "street": "Hauptstraße",
+      "house_no": "5",
+      "zip": "70173",
+      "city": "Stuttgart"
+    },
+    "meter_number": "1ESY44713493",
+    "name": "Niklas Fischer",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "42421024994",
+    "melo_id": "DE7174648877190659401399049027874",
+    "address": {
+      "street": "Bahnhofstraße",
+      "house_no": "75b",
+      "zip": "20095",
+      "city": "Hamburg"
+    },
+    "meter_number": "1ESY71756551",
+    "name": "Jonas Koch",
+    "nb_code": "9813267736026",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "84680715451",
+    "melo_id": "DE6808760385977034824771093248086",
+    "address": {
+      "street": "Goethestraße",
+      "house_no": "29",
+      "zip": "80336",
+      "city": "München"
+    },
+    "meter_number": "1ESY71274846",
+    "name": "David Neumann",
+    "nb_code": "9883473829973",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "88263982146",
+    "melo_id": "DE5840449972787558867533963605766",
+    "address": {
+      "street": "Kirchgasse",
+      "house_no": "102",
+      "zip": "90402",
+      "city": "Nürnberg"
+    },
+    "meter_number": "1ESY70289517",
+    "name": "Felix Schwarz",
+    "nb_code": "9813267736026",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "12621745961",
+    "melo_id": "DE5865780913431611724005045562386",
+    "address": {
+      "street": "Birkenallee",
+      "house_no": "88",
+      "zip": "30159",
+      "city": "Hannover"
+    },
+    "meter_number": "1ESY22196937",
+    "name": "Lea Weber",
+    "nb_code": "9883473829973",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "84740748217",
+    "melo_id": "DE5946474367136959440640909743953",
+    "address": {
+      "street": "Kirchgasse",
+      "house_no": "25a",
+      "zip": "90402",
+      "city": "Nürnberg"
+    },
+    "meter_number": "1ESY21047095",
+    "name": "Markus Weber",
+    "nb_code": "9957871331509",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "55623285884",
+    "melo_id": "DE2474517123685160481754965137098",
+    "address": {
+      "street": "Gartenweg",
+      "house_no": "118",
+      "zip": "60311",
+      "city": "Frankfurt"
+    },
+    "meter_number": "1ESY17461200",
+    "name": "Max Neumann",
+    "nb_code": "9957871331509",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "23826758692",
+    "melo_id": "DE6179640537735158506431713900532",
+    "address": {
+      "street": "Birkenallee",
+      "house_no": "27",
+      "zip": "30159",
+      "city": "Hannover"
+    },
+    "meter_number": "1ESY83933529",
+    "name": "Anna Hoffmann",
+    "nb_code": "9883473829973",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "38421020539",
+    "melo_id": "DE5024026811775891783908470076617",
+    "address": {
+      "street": "Sonnenstraße",
+      "house_no": "117b",
+      "zip": "28195",
+      "city": "Bremen"
+    },
+    "meter_number": "1ESY11592124",
+    "name": "Florian Hofmann",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "95698478961",
+    "melo_id": "DE1836736576615654527111161528098",
+    "address": {
+      "street": "Rosenweg",
+      "house_no": "43",
+      "zip": "01067",
+      "city": "Dresden"
+    },
+    "meter_number": "1ESY65604945",
+    "name": "Felix Braun",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "42731585149",
+    "melo_id": "DE3689980940244550229612018366752",
+    "address": {
+      "street": "Gartenweg",
+      "house_no": "40a",
+      "zip": "60311",
+      "city": "Frankfurt"
+    },
+    "meter_number": "1ESY99102290",
+    "name": "Stefan Schneider",
+    "nb_code": "9806513338726",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "86797643815",
+    "melo_id": "DE6149784036900343244510762268388",
+    "address": {
+      "street": "Kirchgasse",
+      "house_no": "104a",
+      "zip": "90402",
+      "city": "Nürnberg"
+    },
+    "meter_number": "1ESY16060715",
+    "name": "Lea Klein",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "76416052975",
+    "melo_id": "DE1613696816453521818835523124329",
+    "address": {
+      "street": "Bahnhofstraße",
+      "house_no": "98",
+      "zip": "20095",
+      "city": "Hamburg"
+    },
+    "meter_number": "1ESY27799799",
+    "name": "Lena Hofmann",
+    "nb_code": "9806513338726",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "37177449058",
+    "melo_id": "DE1477005411998679807935978207151",
+    "address": {
+      "street": "Rosenweg",
+      "house_no": "83",
+      "zip": "01067",
+      "city": "Dresden"
+    },
+    "meter_number": "1ESY03778892",
+    "name": "Tim Bauer",
+    "nb_code": "9806513338726",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "76590515186",
+    "melo_id": "DE4492519254629148652816850542357",
+    "address": {
+      "street": "Schillerstraße",
+      "house_no": "29",
+      "zip": "50667",
+      "city": "Köln"
+    },
+    "meter_number": "1ESY21418880",
+    "name": "Stefan Koch",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "39622292706",
+    "melo_id": "DE5379473834735977468862392407581",
+    "address": {
+      "street": "Sonnenstraße",
+      "house_no": "109",
+      "zip": "28195",
+      "city": "Bremen"
+    },
+    "meter_number": "1ESY41247826",
+    "name": "Maria Becker",
+    "nb_code": "9813267736026",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "60606853615",
+    "melo_id": "DE3051522047277901043289861434103",
+    "address": {
+      "street": "Mozartstraße",
+      "house_no": "82b",
+      "zip": "40213",
+      "city": "Düsseldorf"
+    },
+    "meter_number": "1ESY11798089",
+    "name": "Paul Lange",
+    "nb_code": "9883473829973",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "56095396218",
+    "melo_id": "DE5188888067065405153195205852772",
+    "address": {
+      "street": "Bahnhofstraße",
+      "house_no": "9b",
+      "zip": "20095",
+      "city": "Hamburg"
+    },
+    "meter_number": "1ESY04303054",
+    "name": "Hannah Richter",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "84034505415",
+    "melo_id": "DE6676527758416169284511544796275",
+    "address": {
+      "street": "Am Mühlbach",
+      "house_no": "6a",
+      "zip": "04109",
+      "city": "Leipzig"
+    },
+    "meter_number": "1ESY96401658",
+    "name": "Markus Hartmann",
+    "nb_code": "9883473829973",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "12970213556",
+    "melo_id": "DE9092755719285654310278681447394",
+    "address": {
+      "street": "Sonnenstraße",
+      "house_no": "118b",
+      "zip": "28195",
+      "city": "Bremen"
+    },
+    "meter_number": "1ESY31217271",
+    "name": "Stefan Koch",
+    "nb_code": "9893990916998",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "61884422583",
+    "melo_id": "DE1323705895782911467866912517785",
+    "address": {
+      "street": "Bahnhofstraße",
+      "house_no": "113",
+      "zip": "20095",
+      "city": "Hamburg"
+    },
+    "meter_number": "1ESY26801824",
+    "name": "Jonas Meyer",
+    "nb_code": "9806513338726",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "45841438424",
+    "melo_id": "DE9818299229959001094396907844736",
+    "address": {
+      "street": "Hauptstraße",
+      "house_no": "59",
+      "zip": "70173",
+      "city": "Stuttgart"
+    },
+    "meter_number": "1ESY02767735",
+    "name": "Florian Weber",
+    "nb_code": "9806513338726",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "65625881537",
+    "melo_id": "DE1473210469632595327877470168733",
+    "address": {
+      "street": "Birkenallee",
+      "house_no": "46",
+      "zip": "30159",
+      "city": "Hannover"
+    },
+    "meter_number": "1ESY04797480",
+    "name": "Felix Klein",
+    "nb_code": "9883473829973",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "55650609835",
+    "melo_id": "DE8416878499121655852398680002578",
+    "address": {
+      "street": "Am Mühlbach",
+      "house_no": "20",
+      "zip": "04109",
+      "city": "Leipzig"
+    },
+    "meter_number": "1ESY59526949",
+    "name": "Lena Schwarz",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "97947055169",
+    "melo_id": "DE4097499309728962309130756263689",
+    "address": {
+      "street": "Am Mühlbach",
+      "house_no": "112",
+      "zip": "04109",
+      "city": "Leipzig"
+    },
+    "meter_number": "1ESY28385786",
+    "name": "Lena Meyer",
+    "nb_code": "9813267736026",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "95854973348",
+    "melo_id": "DE4344375758441986652404157473384",
+    "address": {
+      "street": "Rosenweg",
+      "house_no": "90a",
+      "zip": "01067",
+      "city": "Dresden"
+    },
+    "meter_number": "1ESY21993308",
+    "name": "Paul Hofmann",
+    "nb_code": "9883473829973",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "11657120826",
+    "melo_id": "DE7734540193802620672400499154788",
+    "address": {
+      "street": "Am Mühlbach",
+      "house_no": "114",
+      "zip": "04109",
+      "city": "Leipzig"
+    },
+    "meter_number": "1ESY87431527",
+    "name": "Katrin Hoffmann",
+    "nb_code": "9893990916998",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "30549329668",
+    "melo_id": "DE5161227530463745499045301742684",
+    "address": {
+      "street": "Sonnenstraße",
+      "house_no": "16a",
+      "zip": "28195",
+      "city": "Bremen"
+    },
+    "meter_number": "1ESY59332727",
+    "name": "Markus Krüger",
+    "nb_code": "9806513338726",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "78783391878",
+    "melo_id": "DE5191088398225871397187072867908",
+    "address": {
+      "street": "Am Mühlbach",
+      "house_no": "87a",
+      "zip": "04109",
+      "city": "Leipzig"
+    },
+    "meter_number": "1ESY06403910",
+    "name": "Niklas Bauer",
+    "nb_code": "9893990916998",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "28017046226",
+    "melo_id": "DE5676618251286823004786863375243",
+    "address": {
+      "street": "Sonnenstraße",
+      "house_no": "98",
+      "zip": "28195",
+      "city": "Bremen"
+    },
+    "meter_number": "1ESY06903311",
+    "name": "Florian Schmidt",
+    "nb_code": "9813267736026",
+    "energy_direction": "entnahme"
+  },
+  {
+    "malo_id": "13067383028",
+    "melo_id": "DE4395995342836440892687056856624",
+    "address": {
+      "street": "Mozartstraße",
+      "house_no": "24b",
+      "zip": "40213",
+      "city": "Düsseldorf"
+    },
+    "meter_number": "1ESY33427086",
+    "name": "Niklas Zimmermann",
+    "nb_code": "9930980500978",
+    "energy_direction": "entnahme"
+  }
+]

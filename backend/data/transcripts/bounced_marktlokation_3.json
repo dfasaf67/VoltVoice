@@ -1,0 +1,120 @@
+{
+  "transcript_id": "bounced_marktlokation_3",
+  "case_id": null,
+  "scenario": "bounced_marktlokation",
+  "turns": [
+    {
+      "role": "counterpart",
+      "text": "Willkommen bei der Westnetz GmbH. Für Fragen zum Lieferantenwechsel drücken Sie die 2.",
+      "state_id": "IVR_MENU",
+      "move_type": null,
+      "ts": 0.0
+    },
+    {
+      "role": "agent",
+      "text": "[drückt die Taste 2 auf dem Tastenfeld]",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken",
+      "ts": 6.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag, Sie sprechen mit Markus Renz.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null,
+      "ts": 13.0
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Wir versuchen, einen Kunden in Ihrem Netz anzumelden. Wir haben die MaLo von Ihnen bekommen, aber die Netzanmeldung wird mit 'Marktlokation nimmt nicht teil' abgelehnt. Darf ich die MaLo kurz ansagen? Das wäre die sieben, zwei, zwei, null, fünf, null, neun, neun, fünf, vier, null.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen",
+      "ts": 19.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Bei welcher Lieferstelle sollten wir denn rauskommen?",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null,
+      "ts": 26.0
+    },
+    {
+      "role": "agent",
+      "text": "In Bernau, Musterplatz 9.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "fakten_anbieten",
+      "ts": 32.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Und zu wann haben Sie die Anmeldung geschickt?",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null,
+      "ts": 39.0
+    },
+    {
+      "role": "agent",
+      "text": "Zuletzt am 21. Juli.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "fakten_anbieten",
+      "ts": 45.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue mal.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null,
+      "ts": 52.0
+    },
+    {
+      "role": "agent",
+      "text": "Gerne, ich warte.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten",
+      "ts": 58.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Die MaLo finde ich. Aber der Zähler dazu ist laut meinem System am 22. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden, auf die alte MaLo können Sie nichts mehr anmelden.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 65.0
+    },
+    {
+      "role": "agent",
+      "text": "Verstanden. Also: der Baustromzähler wurde am 22. April ausgebaut, und es braucht eine komplett neue Anlage.",
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen",
+      "ts": 71.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Genau, so ist es.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 78.0
+    },
+    {
+      "role": "agent",
+      "text": "Dann melden wir uns beim Kunden und klären das. Vielen Dank, schönen Tag noch, Tschüss!",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": "naechsten_schritt_vereinbaren",
+      "ts": 84.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Tschüss.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null,
+      "ts": 91.0
+    }
+  ],
+  "meta": {
+    "synthetic": true,
+    "derived_from": "nomos-recordings",
+    "expected_outcome": "diagnose_neue_anlage",
+    "expected_next_action": "email_customer",
+    "generator": "template",
+    "demo_only": true
+  }
+}

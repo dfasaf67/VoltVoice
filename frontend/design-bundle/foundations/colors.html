@@ -1,0 +1,27 @@
+<!-- @dsCard group="Foundations" name="Color Palette" -->
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<style>
+  :root{--bg:#070a10;--ink:#e9edf5;--accent:#4aa3ff;--accent2:#8b5cf6;--line:rgba(255,255,255,.10);--ok:#22c55e;--warn:#f59e0b;--err:#ef4444;}
+  body{margin:0;background:radial-gradient(900px 520px at 82% -12%,color-mix(in oklab,var(--accent) 16%,transparent),transparent 60%),radial-gradient(700px 480px at 6% 112%,color-mix(in oklab,var(--accent2) 13%,transparent),transparent 55%),var(--bg);color:var(--ink);font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif;padding:30px}
+  h1{font-size:18px;letter-spacing:-.3px;margin:0 0 4px}
+  .sub{opacity:.55;font-size:12.5px;margin-bottom:22px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .sw{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:rgba(255,255,255,.03)}
+  .chip-color{height:74px}
+  .meta{padding:10px 12px}
+  .name{font-weight:650;font-size:13px}
+  .hex{font-family:ui-monospace,Menlo,monospace;font-size:11.5px;opacity:.6}
+</style></head><body>
+  <h1>VoltVoice — Farbpalette</h1>
+  <div class="sub">Dark „Cockpit"-Theme · Volt-Akzent (Blau → Violett) · semantische Statusfarben</div>
+  <div class="grid">
+    <div class="sw"><div class="chip-color" style="background:#070a10"></div><div class="meta"><div class="name">Background</div><div class="hex">#070A10</div></div></div>
+    <div class="sw"><div class="chip-color" style="background:#e9edf5"></div><div class="meta"><div class="name">Ink</div><div class="hex">#E9EDF5</div></div></div>
+    <div class="sw"><div class="chip-color" style="background:linear-gradient(135deg,#4aa3ff,#8b5cf6)"></div><div class="meta"><div class="name">Accent (Volt)</div><div class="hex">#4AA3FF → #8B5CF6</div></div></div>
+    <div class="sw"><div class="chip-color" style="background:rgba(255,255,255,.06)"></div><div class="meta"><div class="name">Panel / Line</div><div class="hex">rgba(255,255,255,.03/.10)</div></div></div>
+    <div class="sw"><div class="chip-color" style="background:#22c55e"></div><div class="meta"><div class="name">OK / Win</div><div class="hex">#22C55E</div></div></div>
+    <div class="sw"><div class="chip-color" style="background:#f59e0b"></div><div class="meta"><div class="name">Warn / Review</div><div class="hex">#F59E0B</div></div></div>
+    <div class="sw"><div class="chip-color" style="background:#ef4444"></div><div class="meta"><div class="name">Error / Abbruch</div><div class="hex">#EF4444</div></div></div>
+    <div class="sw"><div class="chip-color" style="background:conic-gradient(from 210deg,#4aa3ff,#8b5cf6,#22c55e,#4aa3ff)"></div><div class="meta"><div class="name">Brain / Graph</div><div class="hex">node glow spectrum</div></div></div>
+  </div>
+</body></html>

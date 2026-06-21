@@ -1,0 +1,258 @@
+[
+  {
+    "rule_id": "R01",
+    "fact": "Neuer Lieferant liegt vor + Kundenwunsch zum Wechsel",
+    "norm": "§ 20a Abs. 1 EnWG (Bestätigungspflicht des neuen Lieferanten)",
+    "result": "Neuer LF muss Termin in Textform bestätigen",
+    "gate": null,
+    "edges": {
+      "next": "R04"
+    },
+    "tags": [
+      "enwg",
+      "wechsel",
+      "bestaetigung"
+    ]
+  },
+  {
+    "rule_id": "R02",
+    "fact": "Anmeldung NB eingegangen",
+    "norm": "§ 20a Abs. 2 EnWG (3-Wochen-Frist, ab 01.01.2026: 24h)",
+    "result": "",
+    "gate": "Frist abgelaufen?",
+    "edges": {
+      "ja": "R03",
+      "nein": "R04"
+    },
+    "tags": [
+      "enwg",
+      "frist",
+      "24h-lfw"
+    ]
+  },
+  {
+    "rule_id": "R03",
+    "fact": "Wechselverzug eingetreten",
+    "norm": "§ 20a Abs. 4 EnWG + §§ 280 ff. BGB",
+    "result": "Schadensersatzanspruch des Kunden; Beweislast beim LF/NB",
+    "gate": null,
+    "edges": {},
+    "tags": [
+      "enwg",
+      "bgb",
+      "schadensersatz"
+    ]
+  },
+  {
+    "rule_id": "R04",
+    "fact": "Elektronischer MaLuIdent-Weg (WebAPI) ist gescheitert",
+    "norm": "GPKE BK6-22-024 Festlegung (NB-Pflicht zur Identifikation bei Sorgfalt)",
+    "result": "",
+    "gate": "Kann NB trotzdem eindeutig identifizieren?",
+    "edges": {
+      "ja": "R06",
+      "nein": "R05"
+    },
+    "tags": [
+      "gpke",
+      "maluident",
+      "fallback"
+    ]
+  },
+  {
+    "rule_id": "R05",
+    "fact": "NB kann nicht eindeutig identifizieren, Voice-Agent tritt auf",
+    "norm": "§ 20a Abs. 2 EnWG (Pflicht zur Verfahrensdurchführung)",
+    "result": "",
+    "gate": "Liegen ausreichende Stammdaten vor? (Konfidenz-Level A/B)",
+    "edges": {
+      "ab": "R06",
+      "c": "R15"
+    },
+    "tags": [
+      "enwg",
+      "triangulation",
+      "konfidenz"
+    ]
+  },
+  {
+    "rule_id": "R06",
+    "fact": "Identifikation via Triangulation möglich (Felder vollständig)",
+    "norm": "§ 14 EnWG i.V.m. GPKE (NB-Kooperationspflicht im Netz)",
+    "result": "Telefonische Übermittlung der Stammdaten an NB zulässig",
+    "gate": null,
+    "edges": {
+      "next": "R07"
+    },
+    "tags": [
+      "enwg",
+      "gpke",
+      "kooperation"
+    ]
+  },
+  {
+    "rule_id": "R07",
+    "fact": "Voice-Agent handelt als Dritter für den Kunden",
+    "norm": "§§ 164 ff. BGB (Stellvertretung), § 167 BGB (Vollmachtserteilung)",
+    "result": "",
+    "gate": "Liegt Vollmacht vor?",
+    "edges": {
+      "textform": "R08",
+      "muendlich": "R09",
+      "keine": "R14"
+    },
+    "tags": [
+      "bgb",
+      "vollmacht",
+      "stellvertretung"
+    ]
+  },
+  {
+    "rule_id": "R08",
+    "fact": "Vollmacht in Textform (§ 126b BGB) liegt vor",
+    "norm": "§ 312h BGB (Vollmacht zur Kündigung bei Dauerschuldverhältnissen)",
+    "result": "Voice-Agent darf Kündigung/Identifikation im Namen des Kunden vornehmen",
+    "gate": "Vollmachtsurkunde vorliegbar?",
+    "edges": {
+      "ja": "R10",
+      "nein": "R11"
+    },
+    "tags": [
+      "bgb",
+      "textform",
+      "kuendigung"
+    ]
+  },
+  {
+    "rule_id": "R09",
+    "fact": "Vollmacht nur mündlich erteilt (Telefonat mit Kunden)",
+    "norm": "§ 167 Abs. 2 BGB (Vollmacht formfrei möglich)",
+    "result": "",
+    "gate": "Gegenpartei (Altlieferant/NB) verlangt Nachweis?",
+    "edges": {
+      "ja": "R11",
+      "nein": "R10"
+    },
+    "tags": [
+      "bgb",
+      "muendlich",
+      "vollmacht"
+    ]
+  },
+  {
+    "rule_id": "R10",
+    "fact": "Vollmacht anerkannt / nicht bestritten",
+    "norm": "§§ 164-167 BGB",
+    "result": "Rechtsgeschäft wirksam; Kündigung/Auskunft im Auftrag des Kunden zulässig",
+    "gate": null,
+    "edges": {
+      "next": "R16"
+    },
+    "tags": [
+      "bgb",
+      "wirksam"
+    ]
+  },
+  {
+    "rule_id": "R11",
+    "fact": "Gegenpartei fordert Vollmachtsnachweis (§ 174 BGB)",
+    "norm": "§ 174 Abs. 1 BGB (Zurückweisungsrecht bei einseitigem Rechtsgeschäft)",
+    "result": "",
+    "gate": "Wird Vollmachtsurkunde unverzüglich nachgereicht?",
+    "edges": {
+      "ja": "R10",
+      "nein": "R13"
+    },
+    "tags": [
+      "bgb",
+      "vollmacht",
+      "zurueckweisung"
+    ]
+  },
+  {
+    "rule_id": "R12",
+    "fact": "Altlieferant fordert Vollmacht bei Massenanfragen",
+    "norm": "GPKE Mitteilung Nr. 65 (begründeter Einzelfall bei konkreten Anhaltspunkten)",
+    "result": "",
+    "gate": "Liegt begründeter Einzelfall vor?",
+    "edges": {
+      "ja": "R11",
+      "nein": "R06"
+    },
+    "tags": [
+      "gpke",
+      "mitteilung-65",
+      "vollmacht"
+    ]
+  },
+  {
+    "rule_id": "R13",
+    "fact": "Vollmacht fehlt, Gegenpartei hat zurückgewiesen",
+    "norm": "§ 174 Abs. 1 BGB",
+    "result": "Rechtsgeschäft unwirksam; Eskalation an menschlichen Agenten",
+    "gate": null,
+    "edges": {
+      "next": "R15"
+    },
+    "tags": [
+      "bgb",
+      "unwirksam",
+      "eskalation"
+    ]
+  },
+  {
+    "rule_id": "R14",
+    "fact": "Kein Auftrag/Vollmacht des Kunden",
+    "norm": "§§ 677 ff. BGB (Geschäftsführung ohne Auftrag, GoA)",
+    "result": "Voice-Agent darf NICHT handeln; Rückruf-/Einwilligungsprozess erforderlich",
+    "gate": null,
+    "edges": {},
+    "tags": [
+      "bgb",
+      "goa",
+      "keine-vollmacht"
+    ]
+  },
+  {
+    "rule_id": "R15",
+    "fact": "Identifikation gescheitert (Konfidenz-Level C / Ablehnung)",
+    "norm": "DSGVO Art. 32 (Datensicherheit), Art. 5 Abs. 1 lit. f (Integrität)",
+    "result": "Keine Datenherausgabe zulässig; Eskalation erforderlich",
+    "gate": null,
+    "edges": {},
+    "tags": [
+      "dsgvo",
+      "eskalation",
+      "konfidenz-c"
+    ]
+  },
+  {
+    "rule_id": "R16",
+    "fact": "Telefonische Auskunft durch NB/Altlieferant an bevollmächtigten Voice-Agenten",
+    "norm": "DSGVO Art. 6 Abs. 1 lit. b (Vertragserfüllung) + lit. c (gesetzliche Pflicht)",
+    "result": "",
+    "gate": "Authentifizierung ausreichend? (mind. 1 Geheimnis, z.B. Passwort/PIN)",
+    "edges": {
+      "ja": "R17",
+      "nein": "R15"
+    },
+    "tags": [
+      "dsgvo",
+      "authentifizierung",
+      "pin"
+    ]
+  },
+  {
+    "rule_id": "R17",
+    "fact": "Voice-Agent übermittelt Kündigung im Namen des Kunden",
+    "norm": "§ 312h BGB (Dauerschuldverhältnis-Kündigung durch Dritten)",
+    "result": "Kündigung wirksam wenn: Textform-Vollmacht + klare Identifikation des Kündigenden",
+    "gate": null,
+    "edges": {},
+    "tags": [
+      "bgb",
+      "kuendigung",
+      "wirksam"
+    ]
+  }
+]

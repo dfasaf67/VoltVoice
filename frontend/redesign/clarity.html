@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>VoltVoice — Clarity · ganze App</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pg:#E9E9E6; --pg-ink:#2A2B29; --pg-ink2:#6E6F6B; --pg-line:#CFCFC9;
+  --font:"Hanken Grotesk",system-ui,sans-serif; --mono:"JetBrains Mono",monospace;
+  --bg:#FAFAF7; --surface:#FFFFFF; --sunken:#F3F3EE; --ink:#191A18; --ink2:#676964; --ink3:#9DA09B; --line:#ECECE7; --line2:#E2E2DC;
+  --accent:#15A37A; --accent-ink:#fff; --accent-soft:#E7F4EF;
+  --good:#15A37A; --warn:#E08A1E; --bad:#D8483F; --info:#2B7FEB; --violet:#7C6BE0;
+  --warn-ink:#9A6712;
+  --r:14px; --r-s:10px; --r-xs:7px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--pg);color:var(--pg-ink);font-family:var(--font);-webkit-font-smoothing:antialiased;padding:48px;min-width:max-content;min-height:100vh}
+
+.intro{max-width:1340px;margin:0 0 40px}
+.intro .kick{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--pg-ink2)}
+.intro h1{font-size:36px;font-weight:800;letter-spacing:-.02em;margin:12px 0 12px;line-height:1.02}
+.intro p{font-size:15px;line-height:1.6;max-width:840px;margin:0}
+.intro .legendrow{display:flex;gap:18px;margin-top:18px;flex-wrap:wrap}
+.intro .lg{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--pg-ink2)}
+.intro .lg .d{width:12px;height:12px;border-radius:4px}
+
+.frame{margin-bottom:46px;width:1340px}
+.flabel{display:flex;align-items:baseline;gap:12px;margin:0 0 14px}
+.flabel .n{font-family:var(--mono);font-size:12px;color:var(--pg-ink2);background:#fff;border:1px solid var(--pg-line);border-radius:6px;padding:2px 8px}
+.flabel .t{font-size:21px;font-weight:800;letter-spacing:-.01em}
+.flabel .d{font-size:13px;color:var(--pg-ink2)}
+.win{width:1340px;height:860px;border-radius:16px;overflow:hidden;position:relative;box-shadow:0 40px 90px -45px rgba(20,22,20,.4),0 1px 0 rgba(0,0,0,.02);background:#fff}
+
+.app{height:100%;display:grid;grid-template-columns:248px 1fr;grid-template-rows:minmax(0,1fr);font-family:var(--font);background:var(--bg);color:var(--ink)}
+.app *{box-sizing:border-box}
+.rail{background:var(--surface);border-right:1px solid var(--line);display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:11px;padding:22px 20px 18px}
+.logo{width:34px;height:34px;border-radius:10px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;flex:none}
+.logo svg{width:19px;height:19px}
+.bn{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.bs{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);margin-top:4px}
+.navlbl{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);padding:14px 22px 8px}
+.nav{display:flex;flex-direction:column;gap:2px;padding:0 12px;flex:1}
+.navitem{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;color:var(--ink2);font-size:14px;font-weight:500;cursor:pointer}
+.navitem .ic{width:18px;height:18px;flex:none;display:grid;place-items:center;opacity:.85}
+.navitem .ic svg{width:17px;height:17px}
+.navitem:hover{background:var(--sunken)}
+.navitem.on{background:var(--accent-soft);color:#0E7757;font-weight:600}
+.navitem .badge{margin-left:auto;font-family:var(--mono);font-size:10px;background:var(--sunken);color:var(--ink3);border-radius:999px;padding:1px 7px;font-weight:600}
+.navitem.on .badge{background:#fff;color:#0E7757}
+.navitem .dot{margin-left:auto;width:7px;height:7px;border-radius:50%;background:var(--good)}
+.railfoot{border-top:1px solid var(--line);padding:14px 18px;display:flex;flex-direction:column;gap:12px}
+.statlines{display:flex;flex-direction:column;gap:6px}
+.statline{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;color:var(--ink3)}
+.statline .led{width:6px;height:6px;border-radius:50%;flex:none}
+.statline b{color:var(--ink2);font-weight:600;margin-left:auto}
+.who{display:flex;align-items:center;gap:10px}
+.ava{width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+.who .nm{font-size:13px;font-weight:600;line-height:1.1}
+.who .rl{font-size:11px;color:var(--ink3)}
+
+.main{display:flex;flex-direction:column;min-width:0;min-height:0;overflow:hidden;background:var(--bg)}
+.top{height:60px;flex:none;display:flex;align-items:center;gap:14px;padding:0 28px;border-bottom:1px solid var(--line)}
+.crumb{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink3)}
+.crumb b{color:var(--ink);font-weight:600}
+.crumb .sl{opacity:.5}
+.sp{flex:1}
+.topchip{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;font-family:var(--mono);font-size:11px;color:var(--ink2);background:var(--surface)}
+.topchip .led{width:7px;height:7px;border-radius:50%}
+.iconbtn{width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;color:var(--ink2);cursor:pointer}
+.iconbtn svg{width:16px;height:16px}
+.stage{flex:1;overflow:hidden;padding:24px 30px;display:flex;flex-direction:column;min-height:0}
+
+.pagehead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex:none}
+.eyebrow{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.pagehead h2{margin:8px 0 0;font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.pagehead .sub{margin:7px 0 0;font-size:13.5px;color:var(--ink2)}
+.hactions{display:flex;gap:9px;align-items:center}
+
+.btn{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 15px;border-radius:var(--r-s);border:1px solid var(--line2);background:var(--surface);color:var(--ink);font-family:var(--font);font-size:13px;font-weight:600;cursor:pointer}
+.btn svg{width:15px;height:15px}
+.btn:hover{background:var(--sunken)}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn.primary:hover{background:#138a67}
+.btn.ghost{background:transparent;border-color:transparent;color:var(--ink2)}
+.btn.sm{height:30px;padding:0 11px;font-size:12px}
+.btn.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 30%,var(--line2))}
+.chip{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;font-size:11.5px;font-weight:600;border-radius:999px;border:1px solid var(--line2);color:var(--ink2);background:var(--surface)}
+.chip .led{width:7px;height:7px;border-radius:50%}
+.chip.sm{height:21px;padding:0 8px;font-size:10.5px}
+.chip.good{color:var(--good);border-color:color-mix(in srgb,var(--good) 32%,var(--line2));background:color-mix(in srgb,var(--good) 8%,#fff)}
+.chip.warn{color:var(--warn-ink);border-color:color-mix(in srgb,var(--warn) 38%,var(--line2));background:color-mix(in srgb,var(--warn) 11%,#fff)}
+.chip.bad{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 32%,var(--line2));background:color-mix(in srgb,var(--bad) 7%,#fff)}
+.chip.info{color:var(--info);border-color:color-mix(in srgb,var(--info) 32%,var(--line2));background:color-mix(in srgb,var(--info) 8%,#fff)}
+.chip.solid{background:var(--accent);color:#fff;border-color:var(--accent)}
+.sel{height:36px;border:1px solid var(--line2);border-radius:var(--r-s);background:var(--surface);color:var(--ink);font-family:var(--mono);font-size:12px;padding:0 30px 0 12px;font-weight:500;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink3) 50%),linear-gradient(135deg,var(--ink3) 50%,transparent 50%);background-position:calc(100% - 15px) 50%,calc(100% - 10px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column;min-height:0}
+.panel-h{display:flex;align-items:center;gap:10px;padding:13px 16px;border-bottom:1px solid var(--line);flex:none}
+.panel-h .ph-t{font-size:13.5px;font-weight:700}
+.panel-h .ph-m{margin-left:auto;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.panel-b{padding:14px 16px}
+
+/* board */
+.board{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;flex:1;min-height:0}
+.col{display:flex;flex-direction:column;min-height:0}
+.col-h{display:flex;align-items:center;gap:8px;padding:0 4px 10px;flex:none}
+.col-h .ct{font-size:12.5px;font-weight:700}
+.col-h .cc{font-family:var(--mono);font-size:11px;color:var(--ink3)}
+.col-h .cdot{width:7px;height:7px;border-radius:50%;flex:none}
+.col-list{display:flex;flex-direction:column;gap:10px;overflow:hidden;flex:1;padding:2px}
+.kcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:12px;display:flex;flex-direction:column;gap:9px;cursor:pointer;box-shadow:0 1px 0 rgba(0,0,0,.02);transition:border-color .12s,box-shadow .12s,transform .1s}
+.kcard:hover{border-color:var(--accent);box-shadow:0 10px 24px -14px rgba(20,22,20,.35);transform:translateY(-1px)}
+.kcard .ktype{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.kcard .kname{font-size:13.5px;font-weight:700;line-height:1.25}
+.kcard .kvnb{font-size:12px;color:var(--ink2);display:flex;align-items:center;gap:6px}
+.kcard .kvnb svg{width:13px;height:13px;color:var(--ink3);flex:none}
+.kcard .kmalo{font-family:var(--mono);font-size:11px;color:var(--ink3)}
+.kcard .kfoot{display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid var(--line);padding-top:8px}
+.auto{display:inline-flex;align-items:center;gap:5px;font-family:var(--mono);font-size:10px;color:var(--ink2)}
+.auto .lvl{display:flex;gap:2px}
+.auto .lvl i{width:5px;height:11px;border-radius:1px;background:var(--line2)}
+.auto .lvl i.on{background:var(--accent)}
+.conf{width:20px;height:20px;border-radius:6px;display:grid;place-items:center;font-size:11px;font-weight:800;color:#fff}
+.search{display:flex;align-items:center;gap:8px;height:36px;padding:0 12px;border:1px solid var(--line2);border-radius:var(--r-s);background:var(--surface);color:var(--ink3);font-size:13px;min-width:230px}
+.search svg{width:15px;height:15px}
+.search input{border:0;background:transparent;outline:0;font:inherit;color:var(--ink);flex:1}
+
+.cols2{display:grid;gap:18px;flex:1;min-height:0}
+.colstack{display:flex;flex-direction:column;gap:14px;min-height:0}
+
+.tr{flex:1;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:13px 15px}
+.tr.scrolly{overflow-y:auto}
+.turn{display:flex;flex-direction:column;gap:4px;max-width:92%}
+.turn.agent{align-self:flex-start}
+.turn.geg{align-self:flex-end;align-items:flex-end}
+.turn .who2{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);display:flex;align-items:center}
+.turn .bub{font-size:12.5px;line-height:1.4;padding:8px 12px;border-radius:12px}
+.turn.agent .bub{background:var(--accent-soft);color:var(--ink);border-bottom-left-radius:4px}
+.turn.geg .bub{background:var(--sunken);color:var(--ink);border-bottom-right-radius:4px}
+
+.dims{display:flex;flex-direction:column;gap:10px}
+.dim{display:flex;flex-direction:column;gap:5px}
+.dim .dl{display:flex;align-items:center;justify-content:space-between;font-size:12.5px}
+.dim .dl .dv{font-family:var(--mono);font-weight:600;font-size:12px}
+.dbar{height:6px;border-radius:3px;background:var(--sunken);overflow:hidden}
+.dbar i{display:block;height:100%;border-radius:3px}
+
+.graphwrap{flex:1;position:relative;min-height:0;overflow:hidden}
+.graphwrap svg{position:absolute;inset:0;width:100%;height:100%}
+.movebadge{position:absolute;left:16px;bottom:14px;background:var(--surface);border:1px solid var(--line2);border-radius:var(--r-s);padding:11px 13px;box-shadow:0 8px 24px -12px rgba(0,0,0,.25);max-width:280px}
+.movebadge .mb-k{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.movebadge .mb-t{font-size:13px;font-weight:700;margin-top:4px}
+.movebadge .mb-d{font-size:11.5px;color:var(--ink2);margin-top:3px;line-height:1.4}
+.gleg{position:absolute;right:14px;top:12px;display:flex;flex-direction:column;gap:6px}
+.glegit{display:flex;align-items:center;gap:7px;font-family:var(--mono);font-size:10px;color:var(--ink2);background:color-mix(in srgb,var(--surface) 85%,transparent);padding:3px 8px;border-radius:6px}
+.glegit .d{width:9px;height:9px;border-radius:3px}
+
+.tbl{width:100%;border-collapse:collapse;font-size:12.5px}
+.tbl th{text-align:left;padding:8px 12px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);border-bottom:1px solid var(--line);font-weight:600;position:sticky;top:0;background:var(--surface)}
+.tbl td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:0}
+.tbl .mono{font-family:var(--mono);font-size:11.5px;color:var(--ink2)}
+
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rule{border:1px solid var(--line);border-radius:var(--r-s);padding:13px 15px;display:flex;flex-direction:column;gap:8px;background:var(--surface)}
+.rule .rh{display:flex;align-items:center;gap:8px}
+.rule .rid{font-family:var(--mono);font-size:11px;color:var(--ink3)}
+.rule .rt{font-size:13.5px;font-weight:700}
+.rule .field{display:flex;gap:10px;font-size:12.5px;line-height:1.45}
+.rule .field .fl{flex:0 0 90px;font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);padding-top:2px}
+.rule .field .fv{flex:1;color:var(--ink2)}
+.rule .field .fv.mono{font-family:var(--mono);font-size:11.5px}
+
+.form{display:grid;gap:9px;max-width:430px}
+.frow{display:flex;align-items:center;gap:10px}
+.frow .fl{flex:0 0 130px;font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.inp{flex:1;height:34px;padding:0 11px;border:1px solid var(--line2);border-radius:var(--r-xs);background:var(--surface);color:var(--ink);font:inherit;font-size:13px}
+.inp::placeholder{color:var(--ink3)}
+
+.lgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.lcard{border:1px solid var(--line);border-radius:var(--r-s);padding:14px;display:flex;flex-direction:column;gap:9px;background:var(--surface);cursor:pointer;transition:border-color .12s,box-shadow .12s,transform .1s}
+.lcard:hover{border-color:var(--accent);box-shadow:0 10px 24px -14px rgba(20,22,20,.3);transform:translateY(-1px)}
+.lcard .lh{display:flex;align-items:center;justify-content:space-between}
+.lcard .ll{font-size:14px;font-weight:700;line-height:1.25}
+.ex{background:var(--sunken);border-radius:8px;padding:9px 11px;font-size:12px;line-height:1.4}
+.ex .et{font-family:var(--mono);font-size:9.5px;color:var(--ink3);margin-bottom:3px}
+.ex .eq{font-style:italic}
+.kpt{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+.stagecard{border:1px solid var(--line);border-radius:10px;padding:12px 13px;display:flex;flex-direction:column;gap:7px}
+
+/* segmented sub-nav */
+.subnav{display:inline-flex;gap:3px;padding:3px;background:var(--sunken);border:1px solid var(--line);border-radius:11px;margin-bottom:16px;flex:none}
+.subtab{border:0;background:transparent;color:var(--ink2);font:inherit;font-size:12.5px;font-weight:600;padding:8px 15px;border-radius:8px;cursor:pointer}
+.subtab.on{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.07)}
+.subpane{display:none;flex:1;min-height:0;flex-direction:column}
+.subpane.on{display:flex}
+
+/* MODAL / POPUP layer */
+.scrim{position:absolute;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:30px;background:rgba(22,24,22,.34);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.scrim.on{display:flex;animation:fade .14s ease-out}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.modal{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 40px 90px -28px rgba(20,22,20,.55);width:100%;display:flex;flex-direction:column;max-height:calc(100% - 8px);overflow:hidden;animation:pop .16s ease-out}
+@keyframes pop{from{transform:translateY(8px) scale(.99);opacity:.6}to{transform:none;opacity:1}}
+.modal-h{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:18px 22px 15px;border-bottom:1px solid var(--line);flex:none}
+.modal-t{font-size:20px;font-weight:800;letter-spacing:-.02em;margin-top:5px}
+.modal-x{width:32px;height:32px;border-radius:9px;border:1px solid var(--line2);background:var(--surface);color:var(--ink2);font-size:17px;cursor:pointer;display:grid;place-items:center;flex:none}
+.modal-x:hover{background:var(--sunken)}
+.modal-b{padding:18px 22px;overflow-y:auto}
+.modal-foot{display:flex;gap:9px;align-items:center;padding:13px 22px;border-top:1px solid var(--line);background:var(--sunken);flex:none}
+.msec{display:flex;flex-direction:column;gap:9px}
+.msec+.msec{margin-top:18px}
+.kv{display:flex;gap:10px;font-size:13px;line-height:1.45}
+.kv .kvl{flex:0 0 130px;font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);padding-top:2px}
+.kv .kvv{flex:1}
+.kv .kvv.mono{font-family:var(--mono);font-size:12px}
+.statusstrip{display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:9px;font-size:12.5px}
+.statusstrip svg{width:16px;height:16px;flex:none}
+</style>
+</head>
+<body>
+
+<section class="intro">
+  <div class="kick">VoltVoice · Richtung A — Clarity · komplette App</div>
+  <h1>Die ganze App, ein Design</h1>
+  <p>Alle fünf Bereiche im Clarity-Look — ruhige Utility, viel Weißraum, ein grüner Akzent. <b>Jede Seite passt ohne Scrollen in den Viewport; Details öffnen sich als saubere Popup-Ebene.</b> VoltVoice ist der KI-<b>Sachbearbeiter</b>, der im Auftrag des Lieferanten (Nomos) <b>Klärfall-Anrufe beim Netzbetreiber</b> führt und steckengebliebene Netzanmeldungen löst. Tipp: Fall-Karten, „Ergebnis ansehen", „Alle Züge" und Cluster sind klickbar.</p>
+  <div class="legendrow">
+    <span class="lg"><span class="d" style="background:#2B7FEB"></span>Intent</span>
+    <span class="lg"><span class="d" style="background:#15A37A"></span>Action</span>
+    <span class="lg"><span class="d" style="background:#E08A1E"></span>Gate / Prüfung</span>
+    <span class="lg"><span class="d" style="background:#7C6BE0"></span>Terminal</span>
+  </div>
+</section>
+
+<!-- ══════════════ 1 · FÄLLE ══════════════ -->
+<div class="frame">
+  <div class="flabel"><span class="n">01</span><span class="t">Fälle</span><span class="d">Case-Board (no-scroll) · Klick auf Karte → Detail-Popup</span></div>
+  <div class="win"><div class="app" data-screen-label="Fälle">
+    <aside class="rail" data-rail></aside>
+    <div class="main">
+      <div class="top" data-top="Fälle"></div>
+      <div class="stage">
+        <div class="pagehead">
+          <div>
+            <div class="eyebrow">Case-Management · Lieferantenwechsel</div>
+            <h2>Fälle</h2>
+            <div class="sub">42 aktive Klärfälle · 7 warten auf Human Review</div>
+          </div>
+          <div class="hactions">
+            <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input placeholder="Fall, MaLo, Netzbetreiber…"></div>
+            <button class="btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M7 12h10M11 18h2"/></svg>Filter</button>
+            <button class="btn primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3l14 9-14 9z"/></svg>Pipeline starten</button>
+          </div>
+        </div>
+        <div class="board" data-board></div>
+      </div>
+    </div>
+    <!-- Fall-Detail-Popup -->
+    <div class="scrim" data-modal="case">
+      <div class="modal" style="max-width:720px">
+        <div class="modal-h">
+          <div>
+            <div class="eyebrow">Netzanmeldung · CASE-A · MaLo 5031 2478 901</div>
+            <div class="modal-t">Marktlokation nimmt nicht teil</div>
+          </div>
+          <button class="modal-x" data-close>✕</button>
+        </div>
+        <div class="modal-b">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px">
+            <div class="msec">
+              <span class="eyebrow">Clearing-Kontext (Netzbetreiber)</span>
+              <div class="statusstrip" style="background:color-mix(in srgb,var(--warn) 11%,#fff);border:1px solid color-mix(in srgb,var(--warn) 30%,var(--line));color:var(--warn-ink)">Netzanmeldung abgelehnt: „Marktlokation nimmt nicht teil".</div>
+              <div class="kv"><span class="kvl">Netzbetreiber</span><span class="kvv">Bayern Werknetz GmbH</span></div>
+              <div class="kv"><span class="kvl">MaLo</span><span class="kvv mono">5031 2478 901</span></div>
+              <div class="kv"><span class="kvl">Lieferstelle</span><span class="kvv">Lindwurmstr. 12, 80337 München</span></div>
+              <div class="kv"><span class="kvl">Symptom</span><span class="kvv">Anmeldung gesendet, MaLo erhalten, bounct mit „nimmt nicht teil" — kein Grund genannt.</span></div>
+              <div class="kv"><span class="kvl">Ziel</span><span class="kvv">Echten Grund + nächsten Schritt klären.</span></div>
+            </div>
+            <div class="msec">
+              <span class="eyebrow">Score-Dimensionen</span>
+              <div class="dims">
+                <div class="dim"><div class="dl"><span>Identifikations-Konfidenz</span><span class="dv">0.86</span></div><div class="dbar"><i style="width:86%;background:var(--good)"></i></div></div>
+                <div class="dim"><div class="dl"><span>Rechtsgrundlage-Stärke</span><span class="dv">0.74</span></div><div class="dbar"><i style="width:74%;background:var(--good)"></i></div></div>
+                <div class="dim"><div class="dl"><span>Kooperation Gegenseite</span><span class="dv">0.58</span></div><div class="dbar"><i style="width:58%;background:var(--warn)"></i></div></div>
+                <div class="dim"><div class="dl"><span>Eskalations-Risiko</span><span class="dv">0.22</span></div><div class="dbar"><i style="width:22%;background:var(--good)"></i></div></div>
+              </div>
+              <span class="eyebrow" style="margin-top:6px">Outcome</span>
+              <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip good">Diagnose: neue Anlage</span><span class="chip good">gewonnen</span></div>
+              <div class="kv"><span class="kvl">Diagnose</span><span class="kvv">Baustromzähler ausgebaut — alte MaLo nimmt nicht mehr teil.</span></div>
+              <div class="kv"><span class="kvl">Vorgangsnr.</span><span class="kvv mono">BW-2026-04471</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-foot">
+          <span class="auto" style="font-size:11px">Autonomie&ensp;<span class="lvl"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span>&ensp;A2 · Halbautonom</span>
+          <div class="sp" style="flex:1"></div>
+          <button class="btn danger sm" data-close>Droppen</button>
+          <button class="btn sm" data-close>Status ändern</button>
+          <button class="btn primary sm" data-close><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Klärfall-Anruf starten</button>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</div>
+
+<!-- ══════════════ 2 · LIVE-CALL ══════════════ -->
+<div class="frame">
+  <div class="flabel"><span class="n">02</span><span class="t">Live-Call + Propagation</span><span class="d">no-scroll · „Ergebnis ansehen" → Popup</span></div>
+  <div class="win"><div class="app" data-screen-label="Live-Call">
+    <aside class="rail" data-rail="live"></aside>
+    <div class="main">
+      <div class="top" data-top="Live-Call"></div>
+      <div class="stage">
+        <div class="pagehead">
+          <div>
+            <div class="eyebrow">Live-Call + Propagation</div>
+            <h2>Simulierter Anruf</h2>
+            <div class="sub">Bayern Werknetz GmbH · MaLo <span style="font-family:var(--mono)">5031 2478 901</span> · CASE-A</div>
+          </div>
+          <div class="hactions">
+            <span class="chip"><span class="led" style="background:#9DA09B"></span>REPLAY</span>
+            <button class="btn primary" data-open="ergebnis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Ergebnis ansehen</button>
+          </div>
+        </div>
+        <div class="cols2" style="grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)">
+          <div class="colstack">
+            <div class="panel" style="flex:none">
+              <div class="panel-h"><span class="ph-t">Steuerung</span><span class="ph-m">Pipeline-Replay</span></div>
+              <div class="panel-b" style="display:flex;flex-direction:column;gap:10px">
+                <select class="sel" style="width:100%"><option>tx-0427 · CASE-A · diagnose_neue_anlage</option></select>
+                <div style="display:flex;gap:9px;flex-wrap:wrap">
+                  <button class="btn primary sm"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Abspielen</button>
+                  <button class="btn danger sm">Stopp</button>
+                  <button class="btn ghost sm">Zu Live wechseln</button>
+                </div>
+              </div>
+            </div>
+            <div class="panel" style="flex:1.3">
+              <div class="panel-h"><span class="ph-t">Transkript</span><span class="ph-m">5 Turns</span></div>
+              <div class="tr scrolly">
+                <div class="turn agent"><span class="who2">Agent · BEGRÜSSUNG</span><span class="bub">Guten Tag, VoltVoice im Auftrag der Nomos Energie. Es geht um eine Netzanmeldung — Marktlokation 5031 2478 901. Dürfte ich kurz den Status klären?</span></div>
+                <div class="turn geg"><span class="who2">Gegenseite · Bayern Werknetz</span><span class="bub">Moment… die Anmeldung ist abgewiesen. „Marktlokation nimmt nicht teil."</span></div>
+                <div class="turn agent"><span class="who2">Agent · ANLIEGEN_NENNEN</span><span class="bub">Verstehe. Können Sie den Grund nennen? Wir vermuten einen ausgebauten Baustromzähler.</span></div>
+                <div class="turn geg"><span class="who2">Gegenseite&ensp;<span class="chip warn sm">Einwand: nur_schriftlich</span></span><span class="bub">Telefonisch dürfte ich das eigentlich nicht herausgeben…</span></div>
+                <div class="turn agent"><span class="who2">Agent&ensp;<span class="chip info sm">Vollmacht-Hinweis</span></span><span class="bub">Wir handeln mit Vollmacht des Anschlussnutzers. Eine Vorgangsnummer würde uns schon genügen.</span></div>
+              </div>
+            </div>
+            <div class="panel" style="flex:none">
+              <div class="panel-h"><span class="ph-t">Live-Scoring</span><span class="ph-m">Schritt 7</span></div>
+              <div class="panel-b" style="display:flex;flex-direction:column;gap:11px">
+                <div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap">
+                  <span style="font-size:11.5px;color:var(--ink3)">Strategie-Zustand:</span>
+                  <span class="chip info">EINWAND_BEHANDLUNG</span>
+                  <span class="chip">Move: vollmacht_referenzieren</span>
+                </div>
+                <div class="dims">
+                  <div class="dim"><div class="dl"><span>Identifikations-Konfidenz</span><span class="dv">0.86</span></div><div class="dbar"><i style="width:86%;background:var(--good)"></i></div></div>
+                  <div class="dim"><div class="dl"><span>Kooperation Gegenseite</span><span class="dv">0.58</span></div><div class="dbar"><i style="width:58%;background:var(--warn)"></i></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-h"><span class="ph-t">Strategie-Graph</span><span class="ph-m">aktiv: EINWAND_BEHANDLUNG</span></div>
+            <div class="graphwrap" data-graph="mini"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Ergebnis-Popup -->
+    <div class="scrim" data-modal="ergebnis">
+      <div class="modal" style="max-width:560px">
+        <div class="modal-h">
+          <div><div class="eyebrow">Ergebnis des Anrufs · CASE-A</div><div class="modal-t">Geklärt — Diagnose: neue Anlage</div></div>
+          <button class="modal-x" data-close>✕</button>
+        </div>
+        <div class="modal-b">
+          <div class="msec">
+            <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip good">diagnose_neue_anlage</span><span class="chip good">gewonnen</span><span class="chip">Score 0.81</span></div>
+            <div class="kv"><span class="kvl">Diagnose</span><span class="kvv">Baustromzähler nach Bauende ausgebaut — die alte MaLo nimmt deshalb nicht mehr teil.</span></div>
+            <div class="kv"><span class="kvl">Nächster Schritt</span><span class="kvv">Neue Anlage anlegen und Anmeldung dafür neu senden — keine erneute Klärung beim VNB nötig.</span></div>
+            <div class="kv"><span class="kvl">Folgeaktion</span><span class="kvv"><span class="chip good">→ Neue Anlage anlegen</span></span></div>
+            <div class="kv"><span class="kvl">Vorgangsnr.</span><span class="kvv mono">BW-2026-04471</span></div>
+            <div style="font-size:12.5px;line-height:1.5;color:var(--ink2);padding:11px 13px;border-radius:10px;background:var(--sunken);border-left:3px solid var(--accent)"><b style="color:var(--ink)">Back-Office-Notiz:</b> Sachbearbeiter kooperativ nach Vollmacht-Hinweis. Vorgangsnummer notiert, kein Ticket nötig.</div>
+          </div>
+        </div>
+        <div class="modal-foot"><div style="flex:1"></div><button class="btn sm" data-close>Schließen</button><button class="btn primary sm" data-close>Folgeaktion ausführen</button></div>
+      </div>
+    </div>
+  </div></div>
+</div>
+
+<!-- ══════════════ 3 · STRATEGIE-GRAPH ══════════════ -->
+<div class="frame">
+  <div class="flabel"><span class="n">03</span><span class="t">Strategie-Graph</span><span class="d">no-scroll · „Alle Züge" → Popup</span></div>
+  <div class="win"><div class="app" data-screen-label="Strategie-Graph">
+    <aside class="rail" data-rail="strategie"></aside>
+    <div class="main">
+      <div class="top" data-top="Strategie-Graph"></div>
+      <div class="stage">
+        <div class="pagehead">
+          <div>
+            <div class="eyebrow">Strategie-Graph · Beta-Lernen</div>
+            <h2>Strategie-Graph</h2>
+            <div class="sub">Kanten-Helligkeit = Erfolgsquote (α/(α+β)) · 12 Knoten · 17 Kanten</div>
+          </div>
+          <div class="hactions">
+            <select class="sel"><option>CASE-A · diagnose_neue_anlage</option></select>
+            <button class="btn primary"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Replay</button>
+            <button class="btn sm">Schritt ›</button>
+            <button class="btn sm">Reset</button>
+          </div>
+        </div>
+        <div class="cols2" style="grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)">
+          <div class="panel">
+            <div class="panel-h"><span class="ph-t">Ablauf-Graph</span><span class="ph-m">Klärfall-Anruf Netzbetreiber</span></div>
+            <div class="graphwrap" data-graph="full"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-h"><span class="ph-t">Top-Züge</span><span class="ph-m">Beta-Gewicht</span></div>
+            <div style="flex:1;overflow:hidden"><table class="tbl" data-moves></table></div>
+            <div style="padding:11px 14px;border-top:1px solid var(--line);flex:none"><button class="btn sm" style="width:100%" data-open="moves">Alle 17 Züge ansehen</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scrim" data-modal="moves">
+      <div class="modal" style="max-width:620px">
+        <div class="modal-h"><div><div class="eyebrow">Strategie-Graph · α/(α+β)</div><div class="modal-t">Alle Züge · Beta-Gewicht</div></div><button class="modal-x" data-close>✕</button></div>
+        <div class="modal-b" style="padding:0"><table class="tbl" data-moves-full></table></div>
+      </div>
+    </div>
+  </div></div>
+</div>
+
+<!-- ══════════════ 4 · LERNEN ══════════════ -->
+<div class="frame">
+  <div class="flabel"><span class="n">04</span><span class="t">Lernen</span><span class="d">no-scroll · Cluster klicken → Detail-Popup</span></div>
+  <div class="win"><div class="app" data-screen-label="Lernen">
+    <aside class="rail" data-rail="lernen"></aside>
+    <div class="main">
+      <div class="top" data-top="Lernen"></div>
+      <div class="stage">
+        <div class="pagehead">
+          <div>
+            <div class="eyebrow">Lernen · Muster-Mining (Korpus)</div>
+            <h2>Aus Gesprächen lernen</h2>
+            <div class="sub">Aus ~100 Klärfall-Transkripten → Muster → Cluster → der Graph wächst</div>
+          </div>
+          <div class="hactions">
+            <span class="chip">98 Transkripte</span><span class="chip">11 Cluster</span><span class="chip good">LLM: 188 via Mimo</span>
+            <button class="btn primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v6l4-4M12 21v-6l-4 4"/><circle cx="12" cy="12" r="2.5"/></svg>Muster extrahieren</button>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px;flex:1;min-height:0">
+          <div>
+            <div class="eyebrow" style="margin-bottom:9px">Cluster · Einwand / Situation / Move</div>
+            <div class="lgrid" data-clusters></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1;min-height:0">
+            <div class="panel">
+              <div class="panel-h"><span class="ph-t">Knackpunkte</span><span class="ph-m">wo Gespräche kippen</span></div>
+              <div class="panel-b" style="display:flex;flex-direction:column;gap:10px">
+                <div class="kpt"><div style="display:flex;justify-content:space-between;align-items:center"><span class="chip warn sm">Einwand: nur_schriftlich</span><span class="kmalo">12× kritisch</span></div><div style="font-size:12px"><span style="font-style:italic">„Schicken Sie eine Mail an…"</span> <span style="color:var(--ink2)">— wirkte: Vollmacht + konkrete Norm nennen.</span></div></div>
+                <div class="kpt"><div style="display:flex;justify-content:space-between;align-items:center"><span class="chip warn sm">Einwand: ident_zweifel</span><span class="kmalo">7× kritisch</span></div><div style="font-size:12px"><span style="font-style:italic">„Woher weiß ich, dass Sie berechtigt sind?"</span> <span style="color:var(--ink2)">— wirkte: Zählernummer ziffernweise.</span></div></div>
+              </div>
+            </div>
+            <div class="panel">
+              <div class="panel-h"><span class="ph-t">Graph wächst · Vorschläge</span><span class="ph-m">Staging</span></div>
+              <div class="panel-b" style="display:flex;flex-direction:column;gap:11px">
+                <div class="stagecard"><div style="display:flex;justify-content:space-between;align-items:center"><span class="eyebrow">Neuer State / Move</span><span class="chip sm">Support 38</span></div><div style="font-family:var(--mono);font-size:12px">VORGANGSNR_SICHERN · <b>vorgangsnummer_bitten</b></div><div style="display:flex;gap:8px"><button class="btn sm primary">Annehmen</button><button class="btn sm">Verwerfen</button></div></div>
+                <div class="stagecard"><div style="display:flex;justify-content:space-between;align-items:center"><span class="eyebrow">Knackpunkt-Kante</span><span class="chip bad sm">Risiko 61 %</span></div><div style="font-family:var(--mono);font-size:12px">nur_schriftlich → <b>vollmacht_referenzieren</b></div><div style="display:flex;gap:8px"><button class="btn sm primary">Annehmen</button><button class="btn sm">Verwerfen</button></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scrim" data-modal="cluster">
+      <div class="modal" style="max-width:560px">
+        <div class="modal-h"><div><div class="eyebrow" data-cl-kind>Einwand-Cluster · 31×</div><div class="modal-t" data-cl-title>Telefonisch keine Auskunft</div></div><button class="modal-x" data-close>✕</button></div>
+        <div class="modal-b">
+          <div class="msec">
+            <span class="eyebrow">Outcome-Verteilung</span>
+            <div style="display:flex;gap:6px;flex-wrap:wrap" data-cl-dist></div>
+            <span class="eyebrow" style="margin-top:6px">Beispiele</span>
+            <div data-cl-ex style="display:flex;flex-direction:column;gap:8px"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</div>
+
+<!-- ══════════════ 5 · QUELLEN & RECHT ══════════════ -->
+<div class="frame">
+  <div class="flabel"><span class="n">05</span><span class="t">Quellen &amp; Recht</span><span class="d">no-scroll · Segment-Navigation zwischen Quellen</span></div>
+  <div class="win"><div class="app" data-screen-label="Quellen & Recht">
+    <aside class="rail" data-rail="quellen"></aside>
+    <div class="main">
+      <div class="top" data-top="Quellen & Recht"></div>
+      <div class="stage">
+        <div class="pagehead">
+          <div>
+            <div class="eyebrow">Quellen &amp; Recht · Demo-Niveau, kein Rechtsrat</div>
+            <h2>Quellen &amp; Recht</h2>
+            <div class="sub">Stammdaten, Rechtsgraph R01–R17 und Triangulation der Identifikation</div>
+          </div>
+        </div>
+        <div class="subnav" data-subnav>
+          <button class="subtab on" data-sub="stamm">Stammdaten</button>
+          <button class="subtab" data-sub="recht">Rechtsgraph</button>
+          <button class="subtab" data-sub="tri">Triangulation</button>
+          <button class="subtab" data-sub="glossar">MaKo-Glossar</button>
+          <button class="subtab" data-sub="fixtures">Fixtures</button>
+        </div>
+
+        <div class="subpane on" data-pane="stamm">
+          <div class="panel" style="flex:1">
+            <div class="panel-h"><span class="ph-t">BDEW-Marktpartner</span><span class="ph-m">4 Partner</span></div>
+            <div style="flex:1;overflow:hidden">
+              <table class="tbl">
+                <thead><tr><th>BDEW-Code</th><th>Name</th><th>Rolle</th><th>Telefon</th><th>E-Mail</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">9900123000008</td><td>Bayern Werknetz GmbH</td><td><span class="chip good sm">Netzbetreiber</span></td><td class="mono">+49 89 12345-0</td><td class="mono">klaerung@bayernwerknetz.de</td></tr>
+                  <tr><td class="mono">9900471000002</td><td>Rheinland Netz AG</td><td><span class="chip good sm">Netzbetreiber</span></td><td class="mono">+49 221 8800-0</td><td class="mono">marktkom@rheinlandnetz.de</td></tr>
+                  <tr><td class="mono">9907700000005</td><td>Nomos Energie GmbH</td><td><span class="chip info sm">Lieferant</span></td><td class="mono">+49 30 4040-100</td><td class="mono">wechsel@nomos-energie.de</td></tr>
+                  <tr><td class="mono">9905523000001</td><td>Elbe Energienetze GmbH</td><td><span class="chip good sm">Netzbetreiber</span></td><td class="mono">+49 40 6600-0</td><td class="mono">netz@elbe-energienetze.de</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="subpane" data-pane="recht">
+          <div class="panel" style="flex:1">
+            <div class="panel-h"><span class="ph-t">Rechtsgraph (R01–R17)</span><span class="ph-m">Auszug · 4 von 17</span></div>
+            <div class="panel-b" style="flex:1;overflow:hidden">
+              <div class="rgrid">
+                <div class="rule"><div class="rh"><span class="rt">Vollmacht Anschlussnutzer</span><span class="rid">R04</span><span class="chip info sm" style="margin-left:auto">Norm</span></div><div class="field"><span class="fl">Norm</span><span class="fv mono">§ 14a EnWG · GeLi</span></div><div class="field"><span class="fl">Sachverhalt</span><span class="fv">Lieferant handelt bevollmächtigt für den Anschlussnutzer.</span></div></div>
+                <div class="rule"><div class="rh"><span class="rt">Auskunft am Telefon</span><span class="rid">R09</span><span class="chip warn sm" style="margin-left:auto">Prüfung</span></div><div class="field"><span class="fl">Gate</span><span class="fv">Identität + Vollmacht hinreichend belegt?</span></div><div class="field"><span class="fl">Folge</span><span class="fv">→ Auskunft zulässig (Vorgangsnummer)</span></div></div>
+                <div class="rule"><div class="rh"><span class="rt">Marktlokation inaktiv</span><span class="rid">R12</span><span class="chip good sm" style="margin-left:auto">Ergebnis</span></div><div class="field"><span class="fl">Sachverhalt</span><span class="fv">Zähler ausgebaut → MaLo nimmt nicht teil.</span></div><div class="field"><span class="fl">Folge</span><span class="fv">→ neue Anlage erforderlich</span></div></div>
+                <div class="rule"><div class="rh"><span class="rt">Fristlauf Anmeldung</span><span class="rid">R15</span><span class="chip warn sm" style="margin-left:auto">Prüfung</span></div><div class="field"><span class="fl">Gate</span><span class="fv">APERAK ohne Bestätigung &gt; Frist?</span></div><div class="field"><span class="fl">Folge</span><span class="fv">→ Nachfassen, Vorgangsnummer sichern</span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subpane" data-pane="tri">
+          <div class="panel" style="flex:1">
+            <div class="panel-h"><span class="ph-t">Triangulations-Demo</span><span class="ph-m">Identifikation → Konfidenz A/B/C</span></div>
+            <div class="panel-b" style="display:flex;gap:26px;flex:1">
+              <div class="form" style="flex:1;max-width:none">
+                <div class="frow"><span class="fl">MaLo-ID</span><input class="inp" value="50312478901"></div>
+                <div class="frow"><span class="fl">Zähler-Nr.</span><input class="inp" value="1ESY01234567"></div>
+                <div class="frow"><span class="fl">Name</span><input class="inp" placeholder="Vor- und Nachname"></div>
+                <div class="frow"><span class="fl">Geburtsdatum</span><input class="inp" placeholder="JJJJ-MM-TT"></div>
+                <div class="frow"><span class="fl">PLZ / Ort</span><input class="inp" value="80337 München"></div>
+                <div style="display:flex;gap:8px;margin-top:4px"><button class="btn primary">Triangulieren</button><button class="btn ghost">Zurücksetzen</button></div>
+              </div>
+              <div style="flex:0 0 220px;border:1px solid color-mix(in srgb,var(--good) 30%,var(--line));background:color-mix(in srgb,var(--good) 6%,#fff);border-radius:var(--r-s);padding:16px;display:flex;flex-direction:column;gap:10px;align-self:flex-start">
+                <span class="eyebrow">Ergebnis</span>
+                <span class="chip good" style="align-self:flex-start;font-weight:700;height:28px">A — hohe Konfidenz</span>
+                <div style="font-size:12.5px;color:var(--ink2)">Score <b style="font-family:var(--mono)">0.94</b> · 3 Felder abgeglichen · 1 Kandidat</div>
+                <div style="display:flex;flex-direction:column;gap:5px;font-size:11.5px;color:var(--ink2)">
+                  <div style="display:flex;justify-content:space-between"><span>MaLo-ID</span><span class="chip good sm">✓ 1.00</span></div>
+                  <div style="display:flex;justify-content:space-between"><span>Zähler-Nr.</span><span class="chip good sm">✓ 1.00</span></div>
+                  <div style="display:flex;justify-content:space-between"><span>PLZ / Ort</span><span class="chip good sm">✓ 0.82</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subpane" data-pane="glossar">
+          <div class="panel" style="flex:1">
+            <div class="panel-h"><span class="ph-t">MaKo-Glossar</span><span class="ph-m">Marktkommunikation</span></div>
+            <div class="panel-b" style="flex:1;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:8px 26px;align-content:start">
+              <div class="kv"><span class="kvl" style="flex:0 0 150px">MaLo-ID</span><span class="kvv">11-stellige ID der Lieferstelle — die Vorgangs-/Fallnummer.</span></div>
+              <div class="kv"><span class="kvl" style="flex:0 0 150px">Netzbetreiber/VNB</span><span class="kvv">Betreiber von Netz und Zählern — die Stelle, die wir anrufen.</span></div>
+              <div class="kv"><span class="kvl" style="flex:0 0 150px">APERAK</span><span class="kvv">Empfangs-/Ablehnungsquittung. Ohne Bestätigung stockt die Bearbeitung.</span></div>
+              <div class="kv"><span class="kvl" style="flex:0 0 150px">Baustromzähler</span><span class="kvv">Temporärer Zähler; nach Bauende ausgebaut → neue Anlage nötig.</span></div>
+              <div class="kv"><span class="kvl" style="flex:0 0 150px">„nimmt nicht teil"</span><span class="kvv">Anmeldung abgewiesen — den echten Grund herausfinden.</span></div>
+              <div class="kv"><span class="kvl" style="flex:0 0 150px">Vorgangsnummer</span><span class="kvv">Ticket-/Referenznummer — oft das realistische Zwischenziel.</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subpane" data-pane="fixtures">
+          <div style="display:flex;gap:12px;flex:1;min-height:0">
+            <div class="rule" style="flex:1"><div class="rh"><span class="rt">Marktlokation nimmt nicht teil</span><span class="rid">CASE-A</span></div><div class="field"><span class="fl">VNB</span><span class="fv">Bayern Werknetz GmbH</span></div><div class="field"><span class="fl">MaLo</span><span class="fv mono">50312478901</span></div><div class="field"><span class="fl">Ziel</span><span class="fv">Echten Grund + nächsten Schritt klären.</span></div></div>
+            <div class="rule" style="flex:1"><div class="rh"><span class="rt">Reminder / Nachfassen</span><span class="rid">CASE-B</span></div><div class="field"><span class="fl">VNB</span><span class="fv">Rheinland Netz AG</span></div><div class="field"><span class="fl">MaLo</span><span class="fv mono">48820037615</span></div><div class="field"><span class="fl">Ziel</span><span class="fv">Vorgangsnummer holen, keine Neueinreichung.</span></div></div>
+            <div class="rule" style="flex:1"><div class="rh"><span class="rt">MaLo-Ident</span><span class="rid">CASE-C</span></div><div class="field"><span class="fl">VNB</span><span class="fv">Elbe Energienetze GmbH</span></div><div class="field"><span class="fl">MaLo</span><span class="fv mono">71005523498</span></div><div class="field"><span class="fl">Ziel</span><span class="fv">Korrekte MaLo ziffernweise zurücklesen.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</div>
+
+<script>
+// ── Shell (Rail + Topbar) ──
+const NAV = [
+  {id:'faelle', label:'Fälle', badge:'42', ic:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/>'},
+  {id:'live', label:'Live-Call', dot:true, ic:'<path d="M4 12a8 8 0 0116 0"/><path d="M2 12h3M19 12h3"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/>'},
+  {id:'strategie', label:'Strategie-Graph', ic:'<circle cx="6" cy="7" r="2.4"/><circle cx="18" cy="7" r="2.4"/><circle cx="12" cy="18" r="2.4"/><path d="M7.6 8.6L11 16M16.4 8.6L13 16"/>'},
+  {id:'lernen', label:'Lernen', ic:'<path d="M12 3v18M4 8l8-5 8 5"/><path d="M4 8v8l8 5 8-5V8"/>'},
+  {id:'quellen', label:'Quellen & Recht', ic:'<path d="M6 3h9l5 5v13H6z"/><path d="M15 3v5h5"/>'},
+];
+const RAIL_TO_NAV = {'':'faelle',live:'live',strategie:'strategie',lernen:'lernen',quellen:'quellen'};
+function railHTML(active){
+  const items = NAV.map(n=>{
+    const on = n.id===active;
+    const right = n.dot? '<span class="dot"></span>' : (n.badge? `<span class="badge">${n.badge}</span>`:'');
+    return `<div class="navitem${on?' on':''}"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">${n.ic}</svg></span>${n.label}${right}</div>`;
+  }).join('');
+  return `<div class="brand"><span class="logo"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><div><div class="bn">VoltVoice</div><div class="bs">Sachbearbeiter</div></div></div>
+  <div class="navlbl">Arbeitsbereich</div><nav class="nav">${items}</nav>
+  <div class="railfoot"><div class="statlines"><div class="statline"><span class="led" style="background:#15A37A"></span>LLM <b>live</b></div><div class="statline"><span class="led" style="background:#9DA09B"></span>Voice <b>sim</b></div></div><div class="who"><span class="ava">SB</span><div><div class="nm">S. Berger</div><div class="rl">Sachbearbeitung</div></div></div></div>`;
+}
+function topHTML(crumb){
+  return `<div class="crumb"><span>VoltVoice</span><span class="sl">/</span><b>${crumb}</b></div><div class="sp"></div>
+  <span class="topchip"><span class="led" style="background:#15A37A"></span>LLM live</span>
+  <span class="topchip"><span class="led" style="background:#9DA09B"></span>Voice sim</span>
+  <span class="iconbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg></span>`;
+}
+document.querySelectorAll('[data-rail]').forEach(el=>{ el.innerHTML = railHTML(RAIL_TO_NAV[el.getAttribute('data-rail')||'']); });
+document.querySelectorAll('[data-top]').forEach(el=>{ el.innerHTML = topHTML(el.getAttribute('data-top')); });
+
+// ── Modal layer ──
+function openModal(win, id){ const m = win.querySelector(`.scrim[data-modal="${id}"]`); if(m) m.classList.add('on'); }
+document.querySelectorAll('.scrim').forEach(s=>{
+  s.addEventListener('click', e=>{ if(e.target===s || e.target.closest('[data-close]')) s.classList.remove('on'); });
+});
+document.querySelectorAll('[data-open]').forEach(b=>{
+  b.addEventListener('click', ()=>{ const win=b.closest('.win'); openModal(win, b.getAttribute('data-open')); });
+});
+
+// ── Segment sub-nav (Quellen) ──
+document.querySelectorAll('[data-subnav]').forEach(nav=>{
+  const win = nav.closest('.win');
+  nav.querySelectorAll('.subtab').forEach(t=>{
+    t.addEventListener('click', ()=>{
+      nav.querySelectorAll('.subtab').forEach(x=>x.classList.toggle('on', x===t));
+      const id = t.getAttribute('data-sub');
+      win.querySelectorAll('.subpane').forEach(p=>p.classList.toggle('on', p.getAttribute('data-pane')===id));
+    });
+  });
+});
+
+// ── Fälle Kanban ──
+const COLS = [
+  {id:'neu', title:'Neu', color:'#9DA09B'},
+  {id:'in_arbeit', title:'In Arbeit', color:'#2B7FEB'},
+  {id:'identifiziert', title:'Identifiziert', color:'#15A37A'},
+  {id:'bestaetigt', title:'Bestätigt', color:'#15A37A'},
+  {id:'human_review', title:'Human Review', color:'#E08A1E'},
+  {id:'abgebrochen', title:'Abgebrochen', color:'#D8483F'},
+];
+const TYPE = {netz:'Netzanmeldung', kuend:'Kündigungsbestätigung', ident:'Kundenidentifikation', malu:'MaLuIdent-Fallback'};
+const CONF_COL = {A:'#15A37A',B:'#E08A1E',C:'#D8483F'};
+const CASES = {
+  neu:[{t:'netz',n:'Marktlokation nimmt nicht teil',vnb:'Bayern Werknetz GmbH',malo:'5031 2478 901',conf:'B',auto:1},{t:'ident',n:'Adresse mehrdeutig',vnb:'Elbe Energienetze GmbH',malo:'7100 5523 498',conf:'C',auto:0}],
+  in_arbeit:[{t:'netz',n:'APERAK ohne Bestätigung',vnb:'Rheinland Netz AG',malo:'4882 0037 615',conf:'B',auto:2},{t:'malu',n:'Zählernummer disambiguieren',vnb:'Elbe Energienetze GmbH',malo:'7100 5523 498',conf:'B',auto:1},{t:'kuend',n:'Altlieferant verlangt Schriftform',vnb:'Stadtwerke Süd',malo:'5500 1180 224',conf:'A',auto:2}],
+  identifiziert:[{t:'netz',n:'Baustromzähler ausgebaut',vnb:'Bayern Werknetz GmbH',malo:'5031 2478 901',conf:'A',auto:2},{t:'ident',n:'MaLo eindeutig zugeordnet',vnb:'Rheinland Netz AG',malo:'4882 0037 615',conf:'A',auto:3}],
+  bestaetigt:[{t:'netz',n:'Vorgangsnummer erhalten',vnb:'Rheinland Netz AG',malo:'4882 0037 615',conf:'A',auto:3,won:true},{t:'kuend',n:'Kündigung bestätigt',vnb:'Stadtwerke Süd',malo:'5500 1180 224',conf:'A',auto:2,won:true}],
+  human_review:[{t:'netz',n:'Eskaliert · Sachbearbeiter unkooperativ',vnb:'Westfalen Netz',malo:'6021 4490 037',conf:'C',auto:0}],
+  abgebrochen:[{t:'ident',n:'Identifikation gescheitert',vnb:'Westfalen Netz',malo:'6021 4490 037',conf:'C',auto:0}],
+};
+function autoBars(lvl){ let s=''; for(let i=0;i<4;i++) s+=`<i class="${i<=lvl?'on':''}"></i>`; return s; }
+function kcard(c){
+  return `<div class="kcard" data-kcard>
+    <div class="ktype">${TYPE[c.t]}</div>
+    <div class="kname">${c.n}</div>
+    <div class="kvnb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg>${c.vnb}</div>
+    <div class="kmalo">MaLo ${c.malo}</div>
+    <div class="kfoot"><span class="auto">A${c.auto}<span class="lvl">${autoBars(c.auto)}</span></span>${c.won?'<span class="chip good sm">gewonnen</span>':`<span class="conf" style="background:${CONF_COL[c.conf]}">${c.conf}</span>`}</div>
+  </div>`;
+}
+const board = document.querySelector('[data-board]');
+if(board){
+  board.innerHTML = COLS.map(col=>{
+    const list = CASES[col.id]||[];
+    return `<div class="col"><div class="col-h"><span class="cdot" style="background:${col.color}"></span><span class="ct">${col.title}</span><span class="cc">${list.length}</span></div><div class="col-list">${list.map(kcard).join('')}</div></div>`;
+  }).join('');
+  const win = board.closest('.win');
+  board.querySelectorAll('[data-kcard]').forEach(c=>c.addEventListener('click', ()=>openModal(win,'case')));
+}
+
+// ── Strategie-Graph (DEMO_GRAPH der echten App) ──
+const NODES = {
+  BEGRUESSUNG:{x:255,y:52,label:'Begrüßung',type:'intent'},
+  KI_OFFENLEGUNG:{x:255,y:138,label:'KI-Offenlegung',type:'action'},
+  ANLIEGEN_NENNEN:{x:255,y:224,label:'Anliegen nennen',type:'intent'},
+  IDENT_VERIFIKATION:{x:255,y:314,label:'Identifikation',type:'gate'},
+  RECHTSGRUNDLAGE:{x:255,y:410,label:'Rechtsgrundlage',type:'action'},
+  EINWAND_BEHANDLUNG:{x:150,y:512,label:'Einwand-Behandlung',type:'intent'},
+  VOLLMACHT_NACHWEIS:{x:158,y:622,label:'Vollmacht-Nachweis',type:'gate'},
+  BESTAETIGUNG_ERFRAGEN:{x:415,y:500,label:'Bestätigung erfragen',type:'action'},
+  MAIL_ZUSAGE:{x:440,y:600,label:'Mail-Zusage',type:'action'},
+  ABSCHLUSS_ERFOLG:{x:470,y:678,label:'Abschluss (Erfolg)',type:'terminal'},
+  ESKALATION_MENSCH:{x:625,y:330,label:'Eskalation Mensch',type:'terminal'},
+  ABBRUCH:{x:625,y:585,label:'Abbruch',type:'terminal'},
+};
+const EDGES = [
+  ['E01','BEGRUESSUNG','KI_OFFENLEGUNG',8,2],['E02','KI_OFFENLEGUNG','ANLIEGEN_NENNEN',7,2],
+  ['E03','ANLIEGEN_NENNEN','IDENT_VERIFIKATION',6,2.5],['E04','IDENT_VERIFIKATION','RECHTSGRUNDLAGE',5,3],
+  ['E05','RECHTSGRUNDLAGE','BESTAETIGUNG_ERFRAGEN',4.5,3],['E06','RECHTSGRUNDLAGE','EINWAND_BEHANDLUNG',4,3],
+  ['E07','EINWAND_BEHANDLUNG','VOLLMACHT_NACHWEIS',3.5,3.5],['E08','EINWAND_BEHANDLUNG','BESTAETIGUNG_ERFRAGEN',4,3],
+  ['E09','VOLLMACHT_NACHWEIS','BESTAETIGUNG_ERFRAGEN',5,2.5],['E10','BESTAETIGUNG_ERFRAGEN','MAIL_ZUSAGE',9,2],
+  ['E11','MAIL_ZUSAGE','ABSCHLUSS_ERFOLG',8.5,1.5],['E12','IDENT_VERIFIKATION','ESKALATION_MENSCH',3,4],
+  ['E13','VOLLMACHT_NACHWEIS','ESKALATION_MENSCH',3,4],['E14','EINWAND_BEHANDLUNG','ESKALATION_MENSCH',2.5,4.5],
+  ['E15','EINWAND_BEHANDLUNG','ABBRUCH',2,5],['E16','RECHTSGRUNDLAGE','ESKALATION_MENSCH',2,5],
+  ['E17','BESTAETIGUNG_ERFRAGEN','ABBRUCH',2,5.5],
+];
+const TYPE_COL = {intent:'#2B7FEB',action:'#15A37A',gate:'#E08A1E',terminal:'#7C6BE0'};
+const TYPE_SOFT = {intent:'#E4EFFC',action:'#E7F4EF',gate:'#FBF0DD',terminal:'#EEEAFB'};
+const PATH = ['E01','E02','E03','E04','E06','E08','E10','E11'];
+const MOVE = {E01:'begruessen',E02:'offenlegen',E03:'anliegen_schildern',E04:'stammdaten_nennen',E05:'norm_zitieren',E06:'norm_zitieren',E07:'einwand_entkraeften',E08:'einwand_entkraeften',E09:'vollmacht_referenzieren',E10:'bestaetigung_bitten',E11:'mail_zusagen',E12:'eskalieren',E13:'eskalieren',E14:'eskalieren',E15:'hoeflich_beenden',E16:'eskalieren',E17:'hoeflich_beenden'};
+const W = e => e[3]/(e[3]+e[4]);
+const DONE = new Set(['BEGRUESSUNG','KI_OFFENLEGUNG','ANLIEGEN_NENNEN','IDENT_VERIFIKATION','RECHTSGRUNDLAGE','EINWAND_BEHANDLUNG']);
+
+function drawFull(wrap){
+  const VB_W=760, VB_H=720, pathSet=new Set(PATH), activeNode='BESTAETIGUNG_ERFRAGEN';
+  let s=`<svg viewBox="0 0 ${VB_W} ${VB_H}" preserveAspectRatio="xMidYMid meet"><defs><filter id="glowF" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter></defs>`;
+  for(let gx=28;gx<VB_W;gx+=40)for(let gy=28;gy<VB_H;gy+=40) s+=`<circle cx="${gx}" cy="${gy}" r="1" fill="#E2E2DC"/>`;
+  EDGES.forEach(e=>{
+    const [id,a,b]=e,n1=NODES[a],n2=NODES[b],w=W(e),on=pathSet.has(id);
+    const mx=(n1.x+n2.x)/2, my=(n1.y+n2.y)/2-22;
+    const col=on?'#15A37A':`rgba(140,150,140,${(0.22+w*0.5).toFixed(2)})`, sw=on?3:(1+w*1.6);
+    s+=`<path d="M${n1.x} ${n1.y} Q ${mx} ${my} ${n2.x} ${n2.y}" fill="none" stroke="${col}" stroke-width="${sw.toFixed(1)}"/>`;
+    if(on) s+=`<circle r="3.5" fill="#15A37A"><animateMotion dur="2s" repeatCount="indefinite" path="M${n1.x} ${n1.y} Q ${mx} ${my} ${n2.x} ${n2.y}"/></circle>`;
+  });
+  Object.entries(NODES).forEach(([id,n])=>{
+    const col=TYPE_COL[n.type], soft=TYPE_SOFT[n.type], active=id===activeNode;
+    const w=Math.max(104,n.label.length*6.8+28), h=33, x=n.x-w/2, y=n.y-h/2;
+    if(active) s+=`<rect x="${x-5}" y="${y-5}" width="${w+10}" height="${h+10}" rx="12" fill="${col}" opacity="0.25" filter="url(#glowF)"><animate attributeName="opacity" values="0.12;0.34;0.12" dur="2s" repeatCount="indefinite"/></rect>`;
+    s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${active?col:soft}" stroke="${col}" stroke-width="${active?0:1.4}"/>`;
+    s+=`<circle cx="${x+14}" cy="${n.y}" r="4" fill="${active?'#fff':col}"/>`;
+    s+=`<text x="${x+25}" y="${n.y+4}" font-family="Hanken Grotesk, sans-serif" font-size="11.5" font-weight="700" fill="${active?'#fff':'#191A18'}">${n.label}</text>`;
+  });
+  s+='</svg>';
+  wrap.innerHTML=s+`<div class="gleg"><span class="glegit"><span class="d" style="background:#2B7FEB"></span>Intent</span><span class="glegit"><span class="d" style="background:#15A37A"></span>Action</span><span class="glegit"><span class="d" style="background:#E08A1E"></span>Gate</span><span class="glegit"><span class="d" style="background:#7C6BE0"></span>Terminal</span></div>`;
+}
+function drawMini(wrap){
+  const VB_W=470, VB_H=560;
+  const sub = {
+    ANLIEGEN_NENNEN:{x:150,y:55,label:'Anliegen',type:'intent'},
+    IDENT_VERIFIKATION:{x:150,y:160,label:'Identifikation',type:'gate'},
+    RECHTSGRUNDLAGE:{x:250,y:265,label:'Rechtsgrundlage',type:'action'},
+    EINWAND_BEHANDLUNG:{x:185,y:375,label:'Einwand-Behandlung',type:'intent',active:true},
+    VOLLMACHT_NACHWEIS:{x:155,y:490,label:'Vollmacht-Nachweis',type:'gate',next:true},
+    BESTAETIGUNG_ERFRAGEN:{x:345,y:475,label:'Bestätigung',type:'action',next:true},
+    ESKALATION_MENSCH:{x:355,y:360,label:'Eskalation',type:'terminal',idle:true},
+  };
+  const ed=[['ANLIEGEN_NENNEN','IDENT_VERIFIKATION',1],['IDENT_VERIFIKATION','RECHTSGRUNDLAGE',1],['RECHTSGRUNDLAGE','EINWAND_BEHANDLUNG',1],['EINWAND_BEHANDLUNG','VOLLMACHT_NACHWEIS',1],['EINWAND_BEHANDLUNG','BESTAETIGUNG_ERFRAGEN',2],['EINWAND_BEHANDLUNG','ESKALATION_MENSCH',0]];
+  let s=`<svg viewBox="0 0 ${VB_W} ${VB_H}" preserveAspectRatio="xMidYMid meet"><defs><filter id="glowM" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter></defs>`;
+  s+=`<rect width="${VB_W}" height="${VB_H}" fill="#FBFCFA"/>`;
+  for(let gx=30;gx<VB_W;gx+=38)for(let gy=30;gy<VB_H;gy+=38) s+=`<circle cx="${gx}" cy="${gy}" r="1" fill="#E2E2DC"/>`;
+  ed.forEach(([a,b,st])=>{
+    const n1=sub[a],n2=sub[b],on=st===2,dead=st===0;
+    const mx=(n1.x+n2.x)/2,my=(n1.y+n2.y)/2-26, col=on?'#15A37A':(dead?'#D2D2CC':'#BFC4BC'), sw=on?2.6:1.5;
+    s+=`<path d="M${n1.x} ${n1.y} Q ${mx} ${my} ${n2.x} ${n2.y}" fill="none" stroke="${col}" stroke-width="${sw}" ${dead?'stroke-dasharray="3 5"':''}/>`;
+    if(on) s+=`<circle r="3.5" fill="#15A37A"><animateMotion dur="1.8s" repeatCount="indefinite" path="M${n1.x} ${n1.y} Q ${mx} ${my} ${n2.x} ${n2.y}"/></circle>`;
+  });
+  Object.values(sub).forEach(n=>{
+    const col=TYPE_COL[n.type],soft=TYPE_SOFT[n.type];
+    const w=Math.max(92,n.label.length*6.6+24),h=32,x=n.x-w/2,y=n.y-h/2;
+    if(n.active) s+=`<rect x="${x-5}" y="${y-5}" width="${w+10}" height="${h+10}" rx="12" fill="${col}" opacity="0.25" filter="url(#glowM)"><animate attributeName="opacity" values="0.12;0.34;0.12" dur="2s" repeatCount="indefinite"/></rect>`;
+    s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${n.active?col:soft}" stroke="${col}" stroke-width="${n.active?0:1.3}" ${n.idle?'opacity="0.5"':''}/>`;
+    s+=`<circle cx="${x+13}" cy="${n.y}" r="3.6" fill="${n.active?'#fff':col}"/>`;
+    s+=`<text x="${x+23}" y="${n.y+4}" font-family="Hanken Grotesk, sans-serif" font-size="11" font-weight="700" fill="${n.active?'#fff':'#191A18'}">${n.label}</text>`;
+  });
+  s+='</svg>';
+  wrap.innerHTML=s+`<div class="gleg"><span class="glegit"><span class="d" style="background:#15A37A"></span>aktiv</span><span class="glegit"><span class="d" style="background:#BFC4BC"></span>durchlaufen</span><span class="glegit"><span class="d" style="background:#D2D2CC"></span>verworfen</span></div><div class="movebadge"><div class="mb-k">Aktiver Move</div><div class="mb-t">Vollmacht referenzieren</div><div class="mb-d">Einwand „nur schriftlich" → propagiert zu <b>Bestätigung</b>.</div></div>`;
+}
+document.querySelectorAll('[data-graph="full"]').forEach(drawFull);
+document.querySelectorAll('[data-graph="mini"]').forEach(drawMini);
+
+// ── Züge-Tabellen ──
+const moveRows = EDGES.map(e=>({move:MOVE[e[0]],src:NODES[e[1]].label,tgt:NODES[e[2]].label,w:W(e),a:e[3],b:e[4]})).sort((x,y)=>y.w-x.w);
+function bar(w){ const c=w>=0.6?'#15A37A':w>=0.4?'#E08A1E':'#D8483F'; return `<span style="display:inline-flex;align-items:center;gap:7px;justify-content:flex-end"><span style="width:46px;height:6px;border-radius:3px;background:#F3F3EE;overflow:hidden"><span style="display:block;width:${Math.round(w*100)}%;height:100%;background:${c}"></span></span><span class="mono" style="min-width:30px;text-align:right">${Math.round(w*100)}%</span></span>`; }
+function fillMoves(tbl, rows, withAB){
+  tbl.innerHTML = `<thead><tr><th>Zug</th><th>von → nach</th><th style="text-align:right">Erfolg</th>${withAB?'<th style="text-align:right">α/β</th>':''}</tr></thead><tbody>`+
+    rows.map((r,i)=>`<tr${i<2?' style="background:color-mix(in srgb,var(--good) 6%,#fff)"':''}><td class="mono" style="color:var(--ink)">${r.move}</td><td style="font-size:11.5px;color:var(--ink2)">${r.src} → ${r.tgt}</td><td style="text-align:right">${bar(r.w)}</td>${withAB?`<td style="text-align:right" class="mono">${r.a}/${r.b}</td>`:''}</tr>`).join('')+`</tbody>`;
+}
+document.querySelectorAll('[data-moves]').forEach(t=>fillMoves(t, moveRows.slice(0,8), false));
+document.querySelectorAll('[data-moves-full]').forEach(t=>fillMoves(t, moveRows, true));
+
+// ── Lernen Cluster ──
+const CLUSTERS = [
+  {kind:'Einwand-Cluster',cls:'info',count:'31×',title:'Telefonisch keine Auskunft / nur schriftlich',dist:[['entkräftet:19','good'],['eskaliert:8','warn'],['abgelehnt:4','bad']],ex:[['tx-0312 · Bayern Werknetz','„Das darf ich am Telefon nicht…" → Vollmacht referenziert, Vorgangsnummer erhalten.'],['tx-0455 · Westfalen Netz','„Nur schriftlich." → §-Verweis + Vollmacht, Sachbearbeiter lenkt ein.']]},
+  {kind:'Situations-Cluster',cls:'warn',count:'27×',title:'Baustromzähler ausgebaut → neue Anlage',dist:[['diagnostiziert:22','good'],['offen:5','warn']],ex:[['tx-0188 · Rheinland Netz','„Marktlokation nimmt nicht teil" entpuppt sich als ausgebauter Zähler.'],['tx-0291 · Bayern Werknetz','Baustrom nach Bauende entfernt — neue Anlage statt Klärung.']]},
+  {kind:'Move-Cluster',cls:'good',count:'44×',title:'Vorgangsnummer sichern statt Bestätigung',dist:[['wirksam:38','good'],['teils:6','warn']],ex:[['tx-0407 · Elbe Energienetze','Vorgangsnummer als Zwischenziel akzeptiert — Close-the-loop ohne Neueinreichung.']]},
+];
+const clEl = document.querySelector('[data-clusters]');
+if(clEl){
+  clEl.innerHTML = CLUSTERS.map((c,i)=>`<div class="lcard" data-cl="${i}">
+    <div class="lh"><span class="chip ${c.cls} sm">${c.kind}</span><span class="chip sm">${c.count}</span></div>
+    <div class="ll">${c.title}</div>
+    <div style="display:flex;gap:5px;flex-wrap:wrap">${c.dist.map(([t,tone])=>`<span class="chip ${tone} sm">${t}</span>`).join('')}</div>
+    <div class="ex"><div class="et">${c.ex[0][0]}</div><div class="eq">${c.ex[0][1]}</div></div>
+  </div>`).join('');
+  const win = clEl.closest('.win');
+  clEl.querySelectorAll('[data-cl]').forEach(card=>card.addEventListener('click', ()=>{
+    const c = CLUSTERS[+card.getAttribute('data-cl')];
+    win.querySelector('[data-cl-kind]').textContent = `${c.kind} · ${c.count}`;
+    win.querySelector('[data-cl-title]').textContent = c.title;
+    win.querySelector('[data-cl-dist]').innerHTML = c.dist.map(([t,tone])=>`<span class="chip ${tone} sm">${t}</span>`).join('');
+    win.querySelector('[data-cl-ex]').innerHTML = c.ex.map(([id,q])=>`<div class="ex"><div class="et">${id}</div><div class="eq">${q}</div></div>`).join('');
+    openModal(win,'cluster');
+  }));
+}
+</script>
+
+<template id="__bundler_thumbnail">
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="#15A37A"/><path d="M55 18L30 62h22l-4 28 36-50H62l4-22z" fill="#fff"/></svg>
+</template>
+</body>
+</html>

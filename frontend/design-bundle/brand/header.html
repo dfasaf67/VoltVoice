@@ -1,0 +1,23 @@
+<!-- @dsCard group="Brand" name="App Header" -->
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<style>
+  :root{--bg:#070a10;--ink:#e9edf5;--accent:#4aa3ff;--accent2:#8b5cf6;--line:rgba(255,255,255,.09);--ok:#22c55e}
+  body{margin:0;background:radial-gradient(900px 500px at 82% -40%,color-mix(in oklab,var(--accent) 18%,transparent),transparent 60%),var(--bg);color:var(--ink);font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif;padding:24px}
+  .topbar{display:flex;align-items:center;gap:26px;padding:13px 22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));backdrop-filter:blur(14px)}
+  .brand{display:flex;align-items:center;gap:13px}
+  .logo{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;font-size:22px;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 0 28px color-mix(in oklab,var(--accent) 55%,transparent)}
+  .title{font-weight:750;font-size:18px}
+  .tagline{font-size:12px;opacity:.58;margin-top:2px}
+  .spacer{flex:1}
+  .chip{border:1px solid color-mix(in oklab,var(--ok) 50%,transparent);background:color-mix(in oklab,var(--ok) 22%,transparent);color:#b9f6ca;border-radius:999px;padding:5px 13px;font-size:12.5px;font-weight:600}
+</style></head><body>
+  <div class="topbar">
+    <div class="brand">
+      <div class="logo">⚡</div>
+      <div><div class="title">VoltVoice</div><div class="tagline">KI-Sachbearbeiter für den Lieferantenwechsel</div></div>
+    </div>
+    <div class="spacer"></div>
+    <span class="chip">Voice live</span>
+    <span class="chip">LLM live</span>
+  </div>
+</body></html>

@@ -1,0 +1,140 @@
+{
+  "transcript_id": "dialog_CASE-2000_18ef46",
+  "case_id": "CASE-2000",
+  "scenario": "kundenidentifikation",
+  "turns": [
+    {
+      "role": "system",
+      "phase": "dialing",
+      "text": "Verbindung wird aufgebaut … es klingelt am anderen Ende …"
+    },
+    {
+      "role": "system",
+      "phase": "menu",
+      "text": "Willkommen bei dem Netzbetreiber. Für Marktpartner-Anliegen bleiben Sie bitte dran — Sie werden mit der nächsten freien Sachbearbeitung verbunden."
+    },
+    {
+      "role": "system",
+      "phase": "connect",
+      "text": "Sie werden jetzt verbunden …"
+    },
+    {
+      "role": "agent",
+      "text": "Ich drücke jetzt die Taste für einen Sachbearbeiter zum Lieferantenwechsel.",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag, Netzbetreiber-Marktkommunikation. Worum geht es denn?",
+      "state_id": "IVR_MENU",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, ich rufe im Auftrag unseres Kunden Jonas Schmitt an und möchte einen Lieferantenwechsel klären.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, bevor wir das klären — Sie müssen mir erst mal sagen, dass ich das Gespräch protokollieren darf, ja? Dann haben wir nachher einen sauberen Nachweis.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, Sie dürfen das Gespräch gerne protokollieren — und ich muss Sie transparenter Weise darauf hinweisen, dass ich ein KI-gestützter Sachbearbeiter im Auftrag des Kunden bin.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ach ja, KI-Assistent — na schön, dann notiere ich mir das. Aber bevor wir weitermachen: Haben Sie denn eine schriftliche Vollmacht von Herrn Schmitt, dass Sie in seinem Namen anrufen dürfen?",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, selbstverständlich — ich habe die schriftliche Vollmacht vorliegen, die Referenznummer lautet: null-null-null-eins-zwei-drei-vier-fünf. Der Lieferantenwechsel ist auffällig geworden und muss in der Sachbearbeitung geklärt werden.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern"
+    },
+    {
+      "role": "counterpart",
+      "text": "Gut, die Vollmacht-Referenz merke ich mir. Aber jetzt brauche ich von Ihnen konkrete Kundendaten — Namen haben Sie ja schon genannt, aber ich benötige die Marktlokation oder die Zählernummer von Herrn Schmitt.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, gerne — die Marktlokation des Kunden Jonas Schmitt lautet: zwei-null-sieben-neun-neun-eins-eins-acht-drei-acht-vier.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue mal im System nach... Ja, die Marktlokation zwei … null … sieben … neun … neun … eins … eins … acht … drei … acht … vier, habe ich das richtig?",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, genau richtig — zwei null sieben neun neun eins eins acht drei acht vier, und die Grundlage für diesen Wechsel ist die schriftliche Vollmacht in Textform plus die klare Identifikation des Kunden nach den Marktregeln.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja okay, die Marktlokation ist im System erfasst. Sagen Sie mir noch — was genau ist denn auffällig am Lieferantenwechsel von Herrn Schmitt?",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich möchte den Vorgang jetzt im System aufnehmen und prüfen — kann ich damit fortfahren und Ihnen anschließend die Vorgangsnummer und das Ergebnis schriftlich mitteilen?",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "bestaetigung_bitten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, schon gut — dann notier ich den Fall. Geben Sie mir eine Sekunde, ich vergebe gerade eine Vorgangsnummer für Sie.",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Sehr gerne — ich schicke Ihnen eine schriftliche Bestätigung per E-Mail mit der Vorgangsnummer, der Marktlokation zwei null sieben neun neun eins eins acht drei acht vier und den nächsten Schritten zur Klärung des Lieferantenwechsels.",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": "mail_zusagen"
+    }
+  ],
+  "meta": {
+    "generated": true,
+    "source": "core_engine",
+    "haerte": "mittel",
+    "dynamic_variables": {
+      "customer_name": "Jonas Schmitt",
+      "birthdate": "1979-04-09",
+      "malo_id": "20799118384",
+      "zaehlernummer": "1ESY16400524",
+      "contract_account": "VK35175183",
+      "lieferstelle": "Hauptstraße 116 70173 Stuttgart",
+      "vnb_name": "",
+      "vollmacht_ref": "VM-354033",
+      "anmeldung_datum": "",
+      "lieferbeginn": "",
+      "symptom": "",
+      "case_title": "kundenidentifikation",
+      "case_id": "CASE-2000",
+      "melo_id": "DE2513542784980841241182449353487",
+      "marktpartner_id": "9841928327648"
+    },
+    "truth": {
+      "diagnosis": "Der Vorgang ist auffällig; die genaue Ursache muss in der Sachbearbeitung geprüft werden.",
+      "next_step": "Vorgang aufnehmen, im System prüfen und das Ergebnis schriftlich mitteilen bzw. eine Vorgangsnummer vergeben.",
+      "corrected_malo": "",
+      "vorgangsnummer": ""
+    }
+  }
+}

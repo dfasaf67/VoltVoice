@@ -1,0 +1,92 @@
+{
+  "transcript_id": "altlieferant_vollmacht_2",
+  "case_id": null,
+  "scenario": "altlieferant_vollmacht",
+  "turns": [
+    {
+      "role": "counterpart",
+      "text": "Willkommen bei der Bayern Werknetz GmbH. Für Fragen zum Lieferantenwechsel drücken Sie die 2.",
+      "state_id": "IVR_MENU",
+      "move_type": null,
+      "ts": 0.0
+    },
+    {
+      "role": "agent",
+      "text": "[drückt die Taste 2 auf dem Tastenfeld]",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken",
+      "ts": 6.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag, Sie sprechen mit Frau Berger.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null,
+      "ts": 13.0
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Es geht um einen Lieferantenwechsel für unseren Kunden. Wir handeln nach § 20a EnWG als bevollmächtigter Dritter.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen",
+      "ts": 19.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Ein Wechsel im Namen eines Kunden? Dann brauche ich eine Vollmacht.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": null,
+      "ts": 26.0
+    },
+    {
+      "role": "agent",
+      "text": "Selbstverständlich. Die Vollmacht ist nach § 126b BGB in Textform erteilt, Referenz VM-204815. Ich kann sie Ihnen direkt per Mail zusenden.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": "einwand_entkraeften",
+      "ts": 32.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Nach § 174 BGB müsste ich sie sonst zurückweisen. Reichen Sie die Urkunde nach.",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": null,
+      "ts": 39.0
+    },
+    {
+      "role": "agent",
+      "text": "Mache ich unverzüglich. Können Sie mir vorab den Wechsel bestätigen?",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "vollmacht_referenzieren",
+      "ts": 45.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Erst nach Eingang der Urkunde bestätige ich schriftlich.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": null,
+      "ts": 52.0
+    },
+    {
+      "role": "agent",
+      "text": "Verstanden, ich sende die Vollmacht sofort und wir übergeben den Fall zur Prüfung. Danke, schönen Tag noch.",
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": "eskalieren",
+      "ts": 58.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Gut, auf Wiederhören.",
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": null,
+      "ts": 65.0
+    }
+  ],
+  "meta": {
+    "synthetic": true,
+    "derived_from": "nomos-recordings",
+    "expected_outcome": "vollmacht_verlangt",
+    "expected_next_action": "human_review",
+    "generator": "template",
+    "demo_only": true
+  }
+}

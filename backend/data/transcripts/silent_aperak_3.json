@@ -1,0 +1,120 @@
+{
+  "transcript_id": "silent_aperak_3",
+  "case_id": null,
+  "scenario": "silent_aperak",
+  "turns": [
+    {
+      "role": "counterpart",
+      "text": "Willkommen bei der Netze BW GmbH. Für Fragen zum Lieferantenwechsel drücken Sie die 2.",
+      "state_id": "IVR_MENU",
+      "move_type": null,
+      "ts": 0.0
+    },
+    {
+      "role": "agent",
+      "text": "[drückt die Taste 2 auf dem Tastenfeld]",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken",
+      "ts": 6.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag, Sie sprechen mit Frau Berger.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null,
+      "ts": 13.0
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Wir haben am 15. Mai eine Netzanmeldung geschickt und auch die Eingangsbestätigung bekommen, aber seitdem keine Anmeldebestätigung, und die Frist ist inzwischen abgelaufen. Darf ich Ihnen die MaLo ansagen? Das wäre die fünf, vier, acht, acht, acht, null, eins, vier, drei, sechs, null.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen",
+      "ts": 19.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Gerne. Und die Lieferstelle?",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null,
+      "ts": 26.0
+    },
+    {
+      "role": "agent",
+      "text": "Die Lieferstelle ist Musterallee 7 in Dortmund-Hörde.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "fakten_anbieten",
+      "ts": 32.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null,
+      "ts": 39.0
+    },
+    {
+      "role": "agent",
+      "text": "Ich warte gern.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten",
+      "ts": 45.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, ich sehe die Anmeldung, die ist bei uns angekommen und ist auch in Ordnung. Die ist nur leider noch nicht weiterbearbeitet worden, die liegt hier einfach noch. Ich nehme sie jetzt direkt in die Bearbeitung.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 52.0
+    },
+    {
+      "role": "agent",
+      "text": "Das heißt, von unserer Seite muss nichts neu geschickt werden?",
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen",
+      "ts": 58.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Nein, alles korrekt bei Ihnen, Sie müssen nichts neu senden. Ich gebe Ihnen eine Vorgangsnummer, damit Sie es verfolgen können: K, L, neun, neun, vier, fünf, drei, acht, neun, drei, sieben.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 65.0
+    },
+    {
+      "role": "agent",
+      "text": "Ich lese kurz zurück: K, L, neun, neun, vier, fünf, drei, acht, neun, drei, sieben. Und Sie bearbeiten das jetzt fristgerecht?",
+      "state_id": "NUMMER_RUECKLESEN",
+      "move_type": "vorgangsnummer_aufnehmen",
+      "ts": 71.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Genau, das geht heute noch raus.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 78.0
+    },
+    {
+      "role": "agent",
+      "text": "Perfekt, ganz herzlichen Dank. Schönen Tag noch, Tschüss!",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": "naechsten_schritt_vereinbaren",
+      "ts": 84.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Tschüss.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null,
+      "ts": 91.0
+    }
+  ],
+  "meta": {
+    "synthetic": true,
+    "derived_from": "nomos-recordings",
+    "expected_outcome": "in_bearbeitung_vorgangsnummer",
+    "expected_next_action": "log_and_wait",
+    "generator": "template",
+    "demo_only": true
+  }
+}

@@ -1,0 +1,32 @@
+<!-- @dsCard group="Components" name="Case Card (Workboard)" -->
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<style>
+  :root{--bg:#070a10;--ink:#e9edf5;--accent:#4aa3ff;--line:rgba(255,255,255,.10);--ok:#22c55e}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif;padding:30px}
+  .col{max-width:300px}
+  .colhead{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.55;margin-bottom:12px}
+  .card{position:relative;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid var(--line);border-left:3px solid var(--ok);border-radius:13px;padding:14px 16px;margin-bottom:14px;box-shadow:0 14px 30px -18px rgba(0,0,0,.7)}
+  .name{font-weight:650;font-size:15px}
+  .type{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.5;margin:4px 0 10px}
+  .chip{display:inline-block;border:1px solid color-mix(in oklab,var(--accent) 45%,transparent);background:color-mix(in oklab,var(--accent) 18%,transparent);color:#cfe6ff;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:600}
+  .cid{font-family:ui-monospace,Menlo,monospace;font-size:11.5px;opacity:.5;margin-top:10px}
+  .diag{font-size:12px;opacity:.7;margin-top:8px;line-height:1.45}
+</style></head><body>
+  <div class="col">
+    <div class="colhead"><span>Bestätigt</span><span>2</span></div>
+    <div class="card">
+      <div class="name">Florian Braun</div>
+      <div class="type">Netzanmeldung · Bayern Werknetz</div>
+      <span class="chip">Autonomie 2</span>
+      <div class="diag">Baustromzähler am 18.05. ausgebaut → neue Anlage nötig → zurück zum Kunden.</div>
+      <div class="cid">CASE-A · diagnose_neue_anlage</div>
+    </div>
+    <div class="card" style="border-left-color:#f59e0b">
+      <div class="name">Anna Bauer</div>
+      <div class="type">MaLuIdent-Fallback · Elbe Energienetze</div>
+      <span class="chip">Autonomie 0</span>
+      <div class="diag">Eskaliert intern, Rückmeldung zugesagt — Vorgangsnummer notiert.</div>
+      <div class="cid">CASE-G · eskaliert_warten</div>
+    </div>
+  </div>
+</body></html>

@@ -1,0 +1,462 @@
+{
+  "nodes": [
+    {
+      "id": "IVR_MENU",
+      "label": "IVR-Menü (Taste drücken)",
+      "type": "action",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "BEGRUESSUNG",
+      "label": "Begrüßung",
+      "type": "intent",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "KI_OFFENLEGUNG",
+      "label": "KI-Offenlegung",
+      "type": "action",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "ANLIEGEN_NENNEN",
+      "label": "Anliegen nennen",
+      "type": "intent",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "IDENT_VERIFIKATION",
+      "label": "Identifikation/Verifikation",
+      "type": "gate",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "NUMMER_RUECKLESEN",
+      "label": "Nummer zurücklesen (ziffernweise)",
+      "type": "action",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "WARTESCHLEIFE",
+      "label": "Warteschleife / Geduld",
+      "type": "intent",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "DIAGNOSE",
+      "label": "Diagnose aufnehmen",
+      "type": "intent",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "RECHTSGRUNDLAGE",
+      "label": "Rechtsgrundlage",
+      "type": "action",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "EINWAND_BEHANDLUNG",
+      "label": "Einwand-Behandlung",
+      "type": "intent",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "VOLLMACHT_NACHWEIS",
+      "label": "Vollmacht-Nachweis",
+      "type": "gate",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "BESTAETIGUNG_ERFRAGEN",
+      "label": "Bestätigung erfragen",
+      "type": "action",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "MAIL_ZUSAGE",
+      "label": "Mail-Zusage",
+      "type": "action",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "ABSCHLUSS_ERFOLG",
+      "label": "Abschluss (Erfolg)",
+      "type": "terminal",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "ESKALATION_MENSCH",
+      "label": "Eskalation Mensch",
+      "type": "terminal",
+      "lifecycle": "alive"
+    },
+    {
+      "id": "ABBRUCH",
+      "label": "Abbruch",
+      "type": "terminal",
+      "lifecycle": "alive"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E00",
+      "source": "IVR_MENU",
+      "target": "BEGRUESSUNG",
+      "type": "move",
+      "move_type": "taste_druecken",
+      "alpha": 59.94129285943192,
+      "beta": 27.111505404326287,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E01",
+      "source": "BEGRUESSUNG",
+      "target": "KI_OFFENLEGUNG",
+      "type": "move",
+      "move_type": "begruessen",
+      "alpha": 23.943279747147997,
+      "beta": 12.538189641185358,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E02",
+      "source": "KI_OFFENLEGUNG",
+      "target": "ANLIEGEN_NENNEN",
+      "type": "move",
+      "move_type": "offenlegen",
+      "alpha": 61.12247534080232,
+      "beta": 26.634822929581528,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E03",
+      "source": "ANLIEGEN_NENNEN",
+      "target": "IDENT_VERIFIKATION",
+      "type": "move",
+      "move_type": "anliegen_schildern",
+      "alpha": 27.263195003599698,
+      "beta": 12.370260558138872,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E04",
+      "source": "IDENT_VERIFIKATION",
+      "target": "RECHTSGRUNDLAGE",
+      "type": "move",
+      "move_type": "stammdaten_nennen",
+      "alpha": 27.538580811716866,
+      "beta": 11.485111674887749,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E05",
+      "source": "RECHTSGRUNDLAGE",
+      "target": "BESTAETIGUNG_ERFRAGEN",
+      "type": "move",
+      "move_type": "norm_zitieren",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E06",
+      "source": "RECHTSGRUNDLAGE",
+      "target": "EINWAND_BEHANDLUNG",
+      "type": "move",
+      "move_type": "norm_zitieren",
+      "alpha": 24.18513105772525,
+      "beta": 11.65473701129834,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E07",
+      "source": "EINWAND_BEHANDLUNG",
+      "target": "VOLLMACHT_NACHWEIS",
+      "type": "move",
+      "move_type": "einwand_entkraeften",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "vollmacht",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E08",
+      "source": "EINWAND_BEHANDLUNG",
+      "target": "BESTAETIGUNG_ERFRAGEN",
+      "type": "move",
+      "move_type": "einwand_entkraeften",
+      "alpha": 23.077499175631903,
+      "beta": 21.86694871485225,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E09",
+      "source": "VOLLMACHT_NACHWEIS",
+      "target": "BESTAETIGUNG_ERFRAGEN",
+      "type": "move",
+      "move_type": "vollmacht_referenzieren",
+      "alpha": 24.429425310833587,
+      "beta": 10.762360617473071,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E10",
+      "source": "BESTAETIGUNG_ERFRAGEN",
+      "target": "MAIL_ZUSAGE",
+      "type": "move",
+      "move_type": "bestaetigung_bitten",
+      "alpha": 32.14146908879931,
+      "beta": 5.691458397654618,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E11",
+      "source": "MAIL_ZUSAGE",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "mail_zusagen",
+      "alpha": 18.485071692864498,
+      "beta": 6.121571360988223,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E12",
+      "source": "IDENT_VERIFIKATION",
+      "target": "ESKALATION_MENSCH",
+      "type": "move",
+      "move_type": "eskalieren",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E13",
+      "source": "VOLLMACHT_NACHWEIS",
+      "target": "ESKALATION_MENSCH",
+      "type": "move",
+      "move_type": "eskalieren",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E14",
+      "source": "EINWAND_BEHANDLUNG",
+      "target": "ESKALATION_MENSCH",
+      "type": "move",
+      "move_type": "eskalieren",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E15",
+      "source": "EINWAND_BEHANDLUNG",
+      "target": "ABBRUCH",
+      "type": "move",
+      "move_type": "hoeflich_beenden",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E16",
+      "source": "RECHTSGRUNDLAGE",
+      "target": "ESKALATION_MENSCH",
+      "type": "move",
+      "move_type": "eskalieren",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E17",
+      "source": "BESTAETIGUNG_ERFRAGEN",
+      "target": "ABBRUCH",
+      "type": "move",
+      "move_type": "hoeflich_beenden",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E20",
+      "source": "ANLIEGEN_NENNEN",
+      "target": "IDENT_VERIFIKATION",
+      "type": "move",
+      "move_type": "fakten_anbieten",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E21",
+      "source": "IDENT_VERIFIKATION",
+      "target": "NUMMER_RUECKLESEN",
+      "type": "move",
+      "move_type": "ziffern_ruecklesen",
+      "alpha": 1.7727697434322582,
+      "beta": 15.793437186967719,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E22",
+      "source": "NUMMER_RUECKLESEN",
+      "target": "WARTESCHLEIFE",
+      "type": "move",
+      "move_type": "geduld_warten",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E23",
+      "source": "NUMMER_RUECKLESEN",
+      "target": "DIAGNOSE",
+      "type": "move",
+      "move_type": "diagnose_aufnehmen",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E24",
+      "source": "WARTESCHLEIFE",
+      "target": "WARTESCHLEIFE",
+      "type": "move",
+      "move_type": "geduld_warten",
+      "alpha": 43.946648354343914,
+      "beta": 48.18568754026656,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 6
+    },
+    {
+      "id": "E25",
+      "source": "WARTESCHLEIFE",
+      "target": "DIAGNOSE",
+      "type": "move",
+      "move_type": "diagnose_aufnehmen",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E26",
+      "source": "DIAGNOSE",
+      "target": "NUMMER_RUECKLESEN",
+      "type": "move",
+      "move_type": "ziffern_ruecklesen",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E27",
+      "source": "DIAGNOSE",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "naechsten_schritt_vereinbaren",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E28",
+      "source": "DIAGNOSE",
+      "target": "NUMMER_RUECKLESEN",
+      "type": "move",
+      "move_type": "vorgangsnummer_aufnehmen",
+      "alpha": 1.92119202,
+      "beta": 6.822187029999999,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E29",
+      "source": "DIAGNOSE",
+      "target": "ESKALATION_MENSCH",
+      "type": "move",
+      "move_type": "eskalation_akzeptieren",
+      "alpha": 1.509438574407265,
+      "beta": 31.320544864469426,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E30",
+      "source": "NUMMER_RUECKLESEN",
+      "target": "ESKALATION_MENSCH",
+      "type": "move",
+      "move_type": "eskalation_akzeptieren",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    },
+    {
+      "id": "E31",
+      "source": "NUMMER_RUECKLESEN",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "naechsten_schritt_vereinbaren",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "min_time_s": 0,
+      "required_intent": "",
+      "max_uses_per_call": 99
+    }
+  ]
+}

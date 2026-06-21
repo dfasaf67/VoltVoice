@@ -1,0 +1,51 @@
+{
+  "transcript_id": "live_live_faba61ac1781999155750",
+  "scenario": "live",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Darf ich unser Gespräch kurz mitprotokollieren? Das hat für Sie den Vorteil, dass es einen sauberen Nachweis über die Klärung gibt. Wir versuchen, einen Kunden in Ihrem Netz anzumelden, kommen aber über die automatische Marktkommunikation nicht weiter. Darf ich Ihnen kurz die Eckdaten ansagen, damit Sie den Vorgang finden?"
+    },
+    {
+      "role": "user",
+      "text": "Ich bin bisschen verwirrt. Wofür müssen Sie das aufzeichnen?"
+    },
+    {
+      "role": "agent",
+      "text": "Die Aufzeichnung dient dazu, einen sauberen Nachweis über die Klärung unseres Anliegens zu haben. Das ist ein Vorteil für Sie, da alle besprochenen Punkte schriftlich festgehalten werden."
+    },
+    {
+      "role": "user",
+      "text": "Und wie kann ich Ihnen helfen?"
+    },
+    {
+      "role": "agent",
+      "text": "Wir versuchen, einen Kunden in Ihrem Netz anzumelden, kommen aber über die automatische Marktkommunikation nicht weiter. Es geht um die Kundin Lena Hoffmann. Die Lieferadresse ist {{lieferstelle}}.\n\nDie Marktlokations-ID lautet:\n"
+    },
+    {
+      "role": "agent",
+      "text": "entschuldigen Sie bitte, ich kann die Marktlokations-ID nicht aussprechen. Ich werde es Ihnen einfach ziffernweise mitteilen: neun, sechs, acht, null, eins, eins, zwei, acht, null, fünf, neun. Könnten Sie bitte prüfen, ob der Vorgang bei Ihnen vorliegt?"
+    },
+    {
+      "role": "user",
+      "text": "Wieso redest du einfach weiter und wartest nich ab, bis ich fertig geredet habe?"
+    },
+    {
+      "role": "agent",
+      "text": "Es tut mir leid, wenn ich Sie unterbrochen habe. Das war nicht meine Absicht. Ich werde darauf achten, Sie in Zukunft nicht mehr zu unterbrechen und Ihnen genügend Raum zum Sprechen zu geben.\n\nDarf ich Ihnen nun die weiteren Eckdaten des Falls nennen, damit Sie den Vorgang finden können?"
+    },
+    {
+      "role": "user",
+      "text": "Du musst mir die Marktlokations-ID noch mal langsam sagen."
+    },
+    {
+      "role": "agent",
+      "text": "Die Marktlokations-ID lautet: neun, sechs, acht, null, eins, eins, zwei, acht, null, fünf, neun."
+    }
+  ],
+  "meta": {
+    "source": "live_call",
+    "live": true,
+    "captured_ts": 1781999155.7505546
+  }
+}

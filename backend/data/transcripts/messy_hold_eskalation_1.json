@@ -1,0 +1,176 @@
+{
+  "transcript_id": "messy_hold_eskalation_1",
+  "case_id": null,
+  "scenario": "messy_hold_eskalation",
+  "turns": [
+    {
+      "role": "counterpart",
+      "text": "Willkommen bei der Bayern Werknetz GmbH. Für Fragen zum Lieferantenwechsel drücken Sie die 2.",
+      "state_id": "IVR_MENU",
+      "move_type": null,
+      "ts": 0.0
+    },
+    {
+      "role": "agent",
+      "text": "[drückt die Taste 2 auf dem Tastenfeld]",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken",
+      "ts": 6.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag, Sie sprechen mit Frau Berger.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null,
+      "ts": 13.0
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Wir versuchen im MaLo-Ident-Verfahren, die MaLo zu einem Kunden herauszufinden, den wir in Ihrem Netz anmelden wollen, erhalten aber keine Antwort. Dürfte ich Ihnen die Zählernummer ansagen? eins, E, S, Y, acht, vier, vier, sechs, fünf, sieben, neun, drei, acht, vier.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen",
+      "ts": 19.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Also eins, E, S, Y, acht, vier, vier, sechs, fünf, sieben, neun, drei, acht, vier. Moment, ich guck mal.",
+      "state_id": "NUMMER_RUECKLESEN",
+      "move_type": null,
+      "ts": 26.0
+    },
+    {
+      "role": "agent",
+      "text": "Genau, vielen Dank.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten",
+      "ts": 32.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Wo müssen wir denn da rauskommen?",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null,
+      "ts": 39.0
+    },
+    {
+      "role": "agent",
+      "text": "Das müsste Musterplatz 9 in Köln-Ehrenfeld sein.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "fakten_anbieten",
+      "ts": 45.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Mal schauen. Dazu gibt es auch keine MaLo. Ich habe nur eine Messlokation. Hier ist noch gar keine MaLo vergeben für die Zählernummer.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 52.0
+    },
+    {
+      "role": "agent",
+      "text": "Ja, das ist interessant. Was ist da der Prozess?",
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen",
+      "ts": 58.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich guck mal noch was anderes, das dauert einen kleinen Moment.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null,
+      "ts": 65.0
+    },
+    {
+      "role": "agent",
+      "text": "Mhm, ich warte gern.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten",
+      "ts": 71.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Hier war ein Zählerausbau zum 26. Januar. Das ist eine Siedlungsanlage. Die alte MaLo ist gar nicht mehr aktiv. Ich stelle Sie mal ganz kurz in die Warteschleife.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null,
+      "ts": 78.0
+    },
+    {
+      "role": "agent",
+      "text": "Ja, danke schön.",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten",
+      "ts": 84.5
+    },
+    {
+      "role": "counterpart",
+      "text": "[Musik]",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null,
+      "ts": 91.0
+    },
+    {
+      "role": "agent",
+      "text": "[wartet geduldig]",
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten",
+      "ts": 97.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Also, der Vorgang ist schon in Bearbeitung, mein Kollege hat eine Zuarbeit an den Fachbereich gestellt. Aber hier muss noch mal eine neue Zuarbeit an einen anderen Fachbereich erstellt werden, irgendwas passt hier nicht.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 104.0
+    },
+    {
+      "role": "agent",
+      "text": "Alles klar. Dann hinterlege ich mir das so und wir warten auf Ihre Rückmeldung Anfang nächster Woche.",
+      "state_id": "DIAGNOSE",
+      "move_type": "eskalation_akzeptieren",
+      "ts": 110.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich gebe Ihnen mal die Vorgangsnummer, unter der Ihr Fall bearbeitet wird: neun, sechs, acht, null, neun, eins, acht, null, neun, neun.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 117.0
+    },
+    {
+      "role": "agent",
+      "text": "Ich lese zurück: neun, sechs, acht, null, neun, eins, acht, null, neun, neun.",
+      "state_id": "NUMMER_RUECKLESEN",
+      "move_type": "vorgangsnummer_aufnehmen",
+      "ts": 123.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Genau. Dann kriegen Sie eine Zwischeninfo.",
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": null,
+      "ts": 130.0
+    },
+    {
+      "role": "agent",
+      "text": "Perfekt, vielen Dank. Schönen Tag noch, Tschüss!",
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": "naechsten_schritt_vereinbaren",
+      "ts": 136.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Tschüss.",
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": null,
+      "ts": 143.0
+    }
+  ],
+  "meta": {
+    "synthetic": true,
+    "derived_from": "nomos-recordings",
+    "expected_outcome": "eskaliert_warten",
+    "expected_next_action": "log_and_wait",
+    "generator": "template",
+    "demo_only": true
+  }
+}

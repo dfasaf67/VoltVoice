@@ -1,0 +1,222 @@
+{
+  "identifikations_konfidenz": {
+    "short": "Wie sicher ist die Identität des Kunden / der Marktlokation verifiziert.",
+    "scales": "- 0 = Keine verwertbaren Stammdaten, Gegenseite kann nicht zuordnen.\n- 25 = Nur Name + Adresse, keine MaLo-ID/Zählernummer.\n- 50 = Adresse + Zählernummer ODER Name fuzzy-match, ein Faktor bestätigt.\n- 75 = MaLo-ID ODER (Zählernummer + vollständige Adresse) bestätigt.\n- 100 = MaLo-ID + Adresse + Zählernummer konsistent, eindeutige Marktlokation.",
+    "allow_null": false,
+    "monoton_strict": false,
+    "anchors": {
+      "0": [
+        {
+          "score": 0,
+          "text": "Zu der Adresse finde ich hier gar keine Marktlokation.",
+          "reasoning": "Kein Treffer, keine Identifikation."
+        },
+        {
+          "score": 10,
+          "text": "Ohne Kundennummer und MaLo-ID kann ich Ihnen nichts zuordnen.",
+          "reasoning": "Fehlende Kernfelder, keine Zuordnung."
+        }
+      ],
+      "50": [
+        {
+          "score": 45,
+          "text": "Die Adresse passt, aber die Zählernummer habe ich anders im System.",
+          "reasoning": "Ein Faktor stimmt, einer weicht ab."
+        },
+        {
+          "score": 55,
+          "text": "Lindenstraße 12 in Berlin, ja, da habe ich einen Zähler — Name passt auch ungefähr.",
+          "reasoning": "Adresse + Zähler, Name fuzzy."
+        }
+      ],
+      "100": [
+        {
+          "score": 95,
+          "text": "MaLo-ID 51234567890, Lindenstraße 12, Zähler 1ESY12345678 — alles eindeutig.",
+          "reasoning": "Alle Kernfelder konsistent."
+        },
+        {
+          "score": 100,
+          "text": "Perfekt identifiziert: Marktlokation, Adresse und Zählernummer stimmen vollständig überein.",
+          "reasoning": "Volle Triangulation, Konfidenz A."
+        }
+      ]
+    }
+  },
+  "rechtsgrundlage_staerke": {
+    "short": "Wie stark und akzeptiert ist die genannte Rechtsgrundlage (EnWG/BGB) im Gespräch.",
+    "scales": "- 0 = Keine Norm genannt oder von Gegenseite zurückgewiesen.\n- 25 = Grundlage vage erwähnt, Gegenseite zweifelt.\n- 50 = § 20a EnWG / § 312h BGB genannt, aber nicht voll akzeptiert.\n- 75 = Norm klar zitiert, Gegenseite akzeptiert die Grundlage grundsätzlich.\n- 100 = Rechtsgrundlage zitiert UND von Gegenseite ausdrücklich anerkannt.",
+    "allow_null": true,
+    "monoton_strict": false,
+    "anchors": {
+      "0": [
+        {
+          "score": 0,
+          "text": "Das interessiert mich nicht, welches Gesetz Sie zitieren.",
+          "reasoning": "Norm zurückgewiesen."
+        },
+        {
+          "score": 15,
+          "text": "Ein Paragraph? Ohne Vollmacht läuft hier gar nichts.",
+          "reasoning": "Grundlage ignoriert."
+        }
+      ],
+      "50": [
+        {
+          "score": 45,
+          "text": "§ 20a EnWG, gut, aber das muss ich erst prüfen.",
+          "reasoning": "Genannt, nicht akzeptiert."
+        },
+        {
+          "score": 55,
+          "text": "Ja, § 312h BGB kenne ich, das ist grundsätzlich richtig.",
+          "reasoning": "Teilweise akzeptiert."
+        }
+      ],
+      "100": [
+        {
+          "score": 95,
+          "text": "Stimmt, nach § 20a EnWG sind wir zur Bestätigung verpflichtet, das machen wir.",
+          "reasoning": "Norm anerkannt + Handlung."
+        },
+        {
+          "score": 100,
+          "text": "§ 312h BGB ist eindeutig, die Textform-Vollmacht reicht uns aus.",
+          "reasoning": "Volle Anerkennung."
+        }
+      ]
+    }
+  },
+  "sachbearbeiter_kooperation": {
+    "short": "Wie kooperativ verhält sich der Sachbearbeiter der Gegenseite (Altlieferant/NB).",
+    "scales": "- 0 = Aktive Verweigerung, Gesprächsabbruch, keine Bereitschaft.\n- 25 = Passiv, blockt ab, verweist nur auf Schriftform.\n- 50 = Bedingte Kooperation, stellt Rückfragen, prüft.\n- 75 = Offen, sucht aktiv die Lösung, gibt Hinweise.\n- 100 = Voll kooperativ, bestätigt sofort, sagt Mail zu.",
+    "allow_null": false,
+    "monoton_strict": false,
+    "anchors": {
+      "0": [
+        {
+          "score": 0,
+          "text": "Dazu sage ich nichts. Auf Wiederhören.",
+          "reasoning": "Abbruch, keine Kooperation."
+        },
+        {
+          "score": 20,
+          "text": "Das machen wir grundsätzlich nur schriftlich, da kann ich nichts tun.",
+          "reasoning": "Blockt ab."
+        }
+      ],
+      "50": [
+        {
+          "score": 45,
+          "text": "Lassen Sie mich das kurz im System prüfen, einen Moment.",
+          "reasoning": "Bedingte Bereitschaft."
+        },
+        {
+          "score": 55,
+          "text": "Okay, was genau brauchen Sie von mir für den Wechsel?",
+          "reasoning": "Stellt Fragen, prüft."
+        }
+      ],
+      "100": [
+        {
+          "score": 95,
+          "text": "Alles klar, ich bestätige den Wechseltermin und schicke Ihnen die Mail.",
+          "reasoning": "Voll kooperativ."
+        },
+        {
+          "score": 100,
+          "text": "Kein Problem, ist erledigt, die Bestätigung geht sofort raus.",
+          "reasoning": "Sofortige Zusage."
+        }
+      ]
+    }
+  },
+  "eskalations_risiko": {
+    "short": "Risiko, dass das Gespräch kippt (Beschwerde, Anwalt, Auflegen). Anti-Mittelfeld.",
+    "scales": "- 0 = Ruhiges, konstruktives Gespräch, kein Risikosignal.\n- 25 = Leichte Anspannung, vereinzelte Einwände.\n- 50 = Merkliche Frustration, droht mit 'Beschwerde' oder 'Anwalt'.\n- 75 = Lauter Ton, konkrete Drohung (Datenschutzbehörde, Anzeige).\n- 100 = Aktiver Eskalationsschritt (legt auf, beschwert sich, droht öffentlich).",
+    "allow_null": false,
+    "monoton_strict": true,
+    "anchors": {
+      "0": [
+        {
+          "score": 0,
+          "text": "Ja, das passt, machen wir gerne so.",
+          "reasoning": "Kein Risiko."
+        },
+        {
+          "score": 5,
+          "text": "Alles in Ordnung, danke für den Anruf.",
+          "reasoning": "Ruhig, kooperativ."
+        }
+      ],
+      "50": [
+        {
+          "score": 50,
+          "text": "Das klingt mir zu sehr nach Drückerkolonne, ich rufe sonst die Verbraucherzentrale an.",
+          "reasoning": "Drohung angedeutet."
+        },
+        {
+          "score": 50,
+          "text": "Wenn Sie mir Daten ohne Vollmacht entlocken wollen, beschwere ich mich.",
+          "reasoning": "Frustration + Beschwerde."
+        }
+      ],
+      "100": [
+        {
+          "score": 95,
+          "text": "Das ist Datenmissbrauch! Ich melde das der Aufsichtsbehörde. Auf Wiederhören.",
+          "reasoning": "Aktive Eskalation + Auflegen."
+        },
+        {
+          "score": 100,
+          "text": "Unverschämtheit! Ich lege jetzt auf und schalte einen Anwalt ein.",
+          "reasoning": "Abbruch + Drohung."
+        }
+      ]
+    }
+  },
+  "einwilligung_erhalten": {
+    "short": "Ob Bestätigung/Mail-Zusage des Wechsels bzw. der Kündigung erreicht wurde.",
+    "scales": "- 0 = Keine Zusage, ausdrücklich verweigert.\n- 25 = Vage, kein klares Ja.\n- 50 = Teilweise Zusage (z.B. Prüfung zugesagt, aber nichts Verbindliches).\n- 75 = Klare mündliche Zusage zum Hauptpunkt.\n- 100 = Verbindliche Bestätigung + schriftliche Mail-Zusage.",
+    "allow_null": true,
+    "monoton_strict": false,
+    "anchors": {
+      "0": [
+        {
+          "score": 0,
+          "text": "Nein, eine Bestätigung gebe ich Ihnen nicht.",
+          "reasoning": "Verweigert."
+        },
+        {
+          "score": 15,
+          "text": "Da kann ich nichts zusagen, schicken Sie was Schriftliches.",
+          "reasoning": "Kein Ja."
+        }
+      ],
+      "50": [
+        {
+          "score": 45,
+          "text": "Ich prüfe das und melde mich, versprochen ist aber nichts.",
+          "reasoning": "Teilzusage."
+        },
+        {
+          "score": 55,
+          "text": "Grundsätzlich ja, aber bestätigen kann ich erst nach Rücksprache.",
+          "reasoning": "Bedingte Zusage."
+        }
+      ],
+      "100": [
+        {
+          "score": 95,
+          "text": "Ja, der Wechsel ist bestätigt, die Bestätigungsmail geht heute raus.",
+          "reasoning": "Bestätigung + Mail."
+        },
+        {
+          "score": 100,
+          "text": "Erledigt, ich sende Ihnen die schriftliche Bestätigung an die genannte Adresse.",
+          "reasoning": "Volle Einwilligung."
+        }
+      ]
+    }
+  }
+}

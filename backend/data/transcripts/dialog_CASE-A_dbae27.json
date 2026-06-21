@@ -1,0 +1,140 @@
+{
+  "transcript_id": "dialog_CASE-A_dbae27",
+  "case_id": "CASE-A",
+  "scenario": "netzanmeldung",
+  "turns": [
+    {
+      "role": "system",
+      "phase": "dialing",
+      "text": "Verbindung wird aufgebaut … es klingelt am anderen Ende …"
+    },
+    {
+      "role": "system",
+      "phase": "menu",
+      "text": "Willkommen bei Bayern Werknetz GmbH. Für Marktpartner-Anliegen bleiben Sie bitte dran — Sie werden mit der nächsten freien Sachbearbeitung verbunden."
+    },
+    {
+      "role": "system",
+      "phase": "connect",
+      "text": "Sie werden jetzt verbunden …"
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, ich rufe Sie an, weil wir für Ihren Lieferort eine neue Marktlokation beantragen müssen – die bisherige ist leider nicht mehr gültig.",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag, ja, ich sehe hier einen Vorgang dazu. Bevor wir weitermachen — sind Sie ein automatisiertes System oder ein KI-Assistent?",
+      "state_id": "IVR_MENU",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Nein, ich bin ein KI-Assistent und rufe im Auftrag unseres Kunden Jonas Schmitt an – aber ich bin hier, um Ihnen sachlich und zuverlässig bei der Klärung des Lieferantenwechsels zu helfen.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Alles klar — danke der Ehrlichkeit. Bevor wir anfangen: Darf ich das Gespräch protokollieren oder aufzeichnen, damit wir nachher einen sauberen Nachweis haben?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, selbstverständlich, protokollieren Sie gerne mit – das ist völlig in Ordnung und trägt zur Transparenz bei.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Alles klar, danke der Bestätigung. Dann sagen Sie mir mal — worum geht es denn konkret und welchen Kunden vertreten Sie?",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Es geht darum, dass der Baustromzähler zur Marktlokation 5-6-4-1-2-9-6-2-7-5-1 am 16. April ausgebaut wurde und diese Marktlokation jetzt nicht mehr aktiv ist – deshalb müssen wir klären, wie wir den Lieferantenwechsel trotzdem abwickeln können.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue mal im System nach... Ja, das sehe ich hier — die Marktlokation fünf … sechs … vier … eins … zwei … neun … sechs … zwei … sieben … fünf … eins, richtig?",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, genau – und jetzt zur Bestätigung die aktuellen Stammdaten: Die Marktlokation lautet fünf – null – drei – eins – zwei – vier – sieben – acht – neun – null – eins, und die Messlokation ist D – E – zwei – fünf – eins – drei – fünf – vier – zwei – sieben – acht – vier – neun – acht – null – acht – vier – eins – zwei – vier – eins – eins – acht – zwei – vier – vier – neun – drei – fünf – drei – vier – acht – sieben.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment — die Nummern, die Sie eben genannt haben, die passen nicht zu dem Vorgang, den ich hier vor mir habe. Können Sie mir nochmal die Kundennummer oder den Namen des Kunden bestätigen?",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe Ihren Einwand – bei der Identifizierung und Triangulation von Kundendaten ohne vollständige Übereinstimmung kann ich aus datenschutzrechtlichen Gründen keine weiteren Daten herausgeben, hier müssen wir das leider an die zuständige Stelle eskalieren.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, das ist doch merkwürdig — erst nennen Sie mir eine Marktlokation, dann eine völlig andere, und jetzt können Sie sich nicht identifizieren?",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Genau, verstanden – das ist tatsächlich verwirrend, aber die korrekte und massgebliche Marktlokation ist fünf – sechs – vier – eins – zwei – neun – sechs – zwei – sieben – fünf – eins, und wir müssen jetzt den Kunden kontaktieren, damit die neue Anlage beantragt wird, da die alte Marktlokation endgültig ungültig ist.",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "bestaetigung_bitten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, gut — dann haben wir das ja jetzt geklärt. Ich melde mich beim Kunden, dass die alte Marktlokation nicht mehr aktiv ist und wir eine neue Anlage anmelden müssen.",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Sehr gerne – ich schicke Ihnen per E-Mail eine schriftliche Bestätigung mit der Marktlokation fünf – sechs – vier – eins – zwei – neun – sechs – zwei – sieben – fünf – eins und dem Vermerk, dass die neue Anlage angemeldet werden muss.",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": "mail_zusagen"
+    }
+  ],
+  "meta": {
+    "generated": true,
+    "source": "core_engine",
+    "haerte": "mittel",
+    "dynamic_variables": {
+      "customer_name": "Jonas Schmitt",
+      "birthdate": "1979-04-09",
+      "malo_id": "50312478901",
+      "zaehlernummer": "1ESY9000010001",
+      "contract_account": "VK35175183",
+      "lieferstelle": "Musterstraße 4, Mainz-Kastel",
+      "vnb_name": "Bayern Werknetz GmbH",
+      "vollmacht_ref": "VM-354033",
+      "anmeldung_datum": "12.06.2026",
+      "lieferbeginn": "14.07.2027",
+      "symptom": "Netzanmeldung bouncte trotz vorliegender MaLo mit 'Marktlokation nimmt nicht teil'. Die Automatik nennt keinen Grund.",
+      "case_title": "Marktlokation nimmt nicht teil",
+      "case_id": "CASE-A",
+      "melo_id": "DE2513542784980841241182449353487",
+      "marktpartner_id": "9957871331509"
+    },
+    "truth": {
+      "diagnosis": "Der Baustromzähler zur MaLo 56412962751 wurde am 16. April ausgebaut. Die Marktlokation existiert nicht mehr als aktive Anlage, daher lehnt das Marktstammdatenregister jede Anmeldung ab.",
+      "next_step": "Kunde kontaktieren: neue Anlage muss beantragt werden. Alte MaLo ist endgültig ungültig.",
+      "corrected_malo": "56412962751",
+      "vorgangsnummer": ""
+    }
+  }
+}

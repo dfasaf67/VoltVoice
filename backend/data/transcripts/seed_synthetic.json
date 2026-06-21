@@ -1,0 +1,159 @@
+{
+  "transcript_id": "seed_synthetic",
+  "case_id": null,
+  "scenario": "kooperativ",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier ist VoltVoice im Auftrag der Naturstrom AG. Spreche ich mit der Marktkommunikation der Stadtwerke?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen",
+      "ts": 0.0
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, Marktkommunikation, mein Name ist Frau Berger. Worum geht es?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null,
+      "ts": 7.5
+    },
+    {
+      "role": "agent",
+      "text": "Bevor wir starten, ein kurzer Hinweis: Ich bin ein KI-Sprachassistent, kein Mensch. Ist das für Sie in Ordnung?",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen",
+      "ts": 15.0
+    },
+    {
+      "role": "counterpart",
+      "text": "Eine KI? Gut, sagen Sie einfach, worum es geht.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": null,
+      "ts": 22.5
+    },
+    {
+      "role": "agent",
+      "text": "Es geht um einen Lieferantenwechsel. Unser Kunde möchte zu uns wechseln, der elektronische MaLuIdent-Weg lieferte aber keinen eindeutigen Treffer. Ich möchte die Marktlokation telefonisch identifizieren.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern",
+      "ts": 30.0
+    },
+    {
+      "role": "counterpart",
+      "text": "Verstehe. Welche Daten haben Sie denn?",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null,
+      "ts": 37.5
+    },
+    {
+      "role": "agent",
+      "text": "Der Kunde heißt Anna Müller, Lindenstraße 12, 10115 Berlin. Die Zählernummer ist 1ESY12345678.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen",
+      "ts": 45.0
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue nach... Ja, die Adresse und der Zähler stimmen. Ich habe hier die Marktlokation.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null,
+      "ts": 52.5
+    },
+    {
+      "role": "agent",
+      "text": "Wunderbar. Können Sie mir die MaLo-ID zur Bestätigung nennen, damit wir den Wechsel sauber zuordnen?",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen",
+      "ts": 60.0
+    },
+    {
+      "role": "counterpart",
+      "text": "Die MaLo-ID gebe ich nur heraus, wenn klar ist, dass Sie berechtigt sind.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null,
+      "ts": 67.5
+    },
+    {
+      "role": "agent",
+      "text": "Natürlich. Wir handeln nach § 20a EnWG, der Sie zur Bestätigung des Wechsels verpflichtet. Wir agieren als bevollmächtigter Dritter für den Kunden, eine Vollmacht in Textform liegt vor.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren",
+      "ts": 75.0
+    },
+    {
+      "role": "counterpart",
+      "text": "Eine Vollmacht? Können Sie die nachweisen? Sonst kann ich da nichts machen.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": null,
+      "ts": 82.5
+    },
+    {
+      "role": "agent",
+      "text": "Selbstverständlich. Die Vollmacht trägt die Referenz VM-204815 und ist nach § 126b BGB in Textform erteilt. Ich kann sie Ihnen direkt im Anschluss per Mail zusenden.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": "einwand_entkraeften",
+      "ts": 90.0
+    },
+    {
+      "role": "counterpart",
+      "text": "Gut, das klingt nachvollziehbar. Nach § 174 BGB hätte ich sie sonst zurückweisen müssen.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": null,
+      "ts": 97.5
+    },
+    {
+      "role": "agent",
+      "text": "Genau, deshalb reichen wir die Urkunde unverzüglich nach. Damit ist die Identifikation und der Auftrag eindeutig.",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": "vollmacht_referenzieren",
+      "ts": 105.0
+    },
+    {
+      "role": "counterpart",
+      "text": "In Ordnung, ich akzeptiere das.",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": null,
+      "ts": 112.5
+    },
+    {
+      "role": "agent",
+      "text": "Können Sie mir dann den Lieferantenwechsel zum nächsten Monatsersten bestätigen?",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "bestaetigung_bitten",
+      "ts": 120.0
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, das kann ich bestätigen. Der Wechsel ist im System hinterlegt.",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": null,
+      "ts": 127.5
+    },
+    {
+      "role": "agent",
+      "text": "Vielen Dank. Ich sende Ihnen gleich eine Bestätigungsmail mit der Vollmacht und bitte um eine kurze schriftliche Rückbestätigung.",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": "mail_zusagen",
+      "ts": 135.0
+    },
+    {
+      "role": "counterpart",
+      "text": "Machen Sie das, ich bestätige dann schriftlich. Auf Wiederhören.",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": null,
+      "ts": 142.5
+    },
+    {
+      "role": "agent",
+      "text": "Herzlichen Dank für Ihre Hilfe. Einen schönen Tag noch. Auf Wiederhören.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": "mail_zusagen",
+      "ts": 150.0
+    }
+  ],
+  "meta": {
+    "synthetic": true,
+    "note": "Repräsentativer synthetischer Lieferantenwechsel-Anruf (zweite Produktlinie).",
+    "demo_only": true
+  }
+}

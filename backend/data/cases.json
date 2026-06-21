@@ -1,0 +1,1080 @@
+[
+  {
+    "case_id": "CASE-2000",
+    "customer_id": "CUST-1000",
+    "type": "kundenidentifikation",
+    "status": "neu",
+    "autonomy_level": 2,
+    "counterpart_code": "9841928327648",
+    "created_at": 1780925322.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "smoke\nClearing-Call VNB gefuehrt. MaLo 20799118384 (Kunde Jonas Schmitt) liegt vor, VNB hat den Vorgang als auffaellig eingestuft. Sachbearbeitung prueft, Ergebnis + Vorgangsnummer kommen schriftlich. Nix zu tun, nur warten.\nVorgangsnummer 2024-07-15-Auffaellig-001 notiert (warten auf Rueckmeldung).\nVorgangsnummer ID20799118348 notiert (warten auf Rueckmeldung).\nAG Jonas Schmitt, Lieferantenwechsel, MaLo 20799118384. VNB sagt da sei 'etwas Auffälliges' im System — Sachbearbeiter nimmt Vorgang auf, meldet sich mit Vorgangsnummer. Abwarten.\nVorgangsnummer 00012345 notiert (warten auf Rueckmeldung).",
+    "tags": [
+      "vollmacht",
+      "textform"
+    ],
+    "case_title": null,
+    "vnb_name": null,
+    "malo_id": null,
+    "lieferstelle": null,
+    "zaehlernummer": null,
+    "anmeldung_datum": null,
+    "lieferbeginn": null,
+    "statustext": null,
+    "symptom": null,
+    "goal": null
+  },
+  {
+    "case_id": "CASE-2001",
+    "customer_id": "CUST-1001",
+    "type": "kuendigungsbestaetigung",
+    "status": "dropped",
+    "autonomy_level": 3,
+    "counterpart_code": "9826916697848",
+    "created_at": 1781443722.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Altlieferant verlangte beim ersten Anruf Vollmachtsnachweis.",
+    "tags": [
+      "gas",
+      "privat"
+    ]
+  },
+  {
+    "case_id": "CASE-2002",
+    "customer_id": "CUST-1002",
+    "type": "netzanmeldung",
+    "status": "identifiziert",
+    "autonomy_level": 2,
+    "counterpart_code": "9893990916998",
+    "created_at": 1781443722.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Sachbearbeiter kooperativ, Bestätigung per Mail zugesagt.",
+    "tags": [
+      "strom",
+      "privat"
+    ]
+  },
+  {
+    "case_id": "CASE-2003",
+    "customer_id": "CUST-1003",
+    "type": "maluident_fallback",
+    "status": "bestaetigt",
+    "autonomy_level": 3,
+    "counterpart_code": "9883473829973",
+    "created_at": 1781875722.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Eskaliert an menschlichen Kollegen wegen Konfidenz C.\nVorgangsnummer DIE78044369957 notiert (warten auf Rueckmeldung).\nBeim VNB angerufen wegen MaLo 78044369957 (Kunde Paul Fischer). Sachbearbeiter hat Vorgang gefunden, aber keine klare Meldung hinterlegt – Vorgang ist auffällig. Wird intern geprüft, schriftliche Rückmeldung mit Vorgangsnummer kommt in ein paar Tagen. Warten.",
+    "tags": [
+      "strom",
+      "privat"
+    ],
+    "case_title": null,
+    "vnb_name": null,
+    "malo_id": null,
+    "lieferstelle": null,
+    "zaehlernummer": null,
+    "anmeldung_datum": null,
+    "lieferbeginn": null,
+    "statustext": null,
+    "symptom": null,
+    "goal": null
+  },
+  {
+    "case_id": "CASE-2004",
+    "customer_id": "CUST-1004",
+    "type": "kundenidentifikation",
+    "status": "human_review",
+    "autonomy_level": 0,
+    "counterpart_code": "9930391171822",
+    "created_at": 1781184522.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Kunde wünscht Wechsel zum 01. des Folgemonats.",
+    "tags": [
+      "gas",
+      "privat"
+    ]
+  },
+  {
+    "case_id": "CASE-2005",
+    "customer_id": "CUST-1005",
+    "type": "kuendigungsbestaetigung",
+    "status": "abgebrochen",
+    "autonomy_level": 1,
+    "counterpart_code": "9861849593103",
+    "created_at": 1781875722.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Kunde wünscht Wechsel zum 01. des Folgemonats.",
+    "tags": [
+      "dsgvo"
+    ]
+  },
+  {
+    "case_id": "CASE-2006",
+    "customer_id": "CUST-1006",
+    "type": "netzanmeldung",
+    "status": "dropped",
+    "autonomy_level": 2,
+    "counterpart_code": "9883473829973",
+    "created_at": 1781011722.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Kunde wünscht Wechsel zum 01. des Folgemonats.",
+    "tags": [
+      "strom",
+      "gewerbe"
+    ]
+  },
+  {
+    "case_id": "CASE-2007",
+    "customer_id": "CUST-1007",
+    "type": "maluident_fallback",
+    "status": "neu",
+    "autonomy_level": 3,
+    "counterpart_code": "9813267736026",
+    "created_at": 1781530122.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Identifikation unklar — Adresse stimmt, MaLo-ID fehlt.",
+    "tags": [
+      "strom",
+      "gewerbe"
+    ]
+  },
+  {
+    "case_id": "CASE-2008",
+    "customer_id": "CUST-1008",
+    "type": "kundenidentifikation",
+    "status": "in_arbeit",
+    "autonomy_level": 0,
+    "counterpart_code": "9826916697848",
+    "created_at": 1781789322.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Identifikation unklar — Adresse stimmt, MaLo-ID fehlt.\nVorgangsnummer 5744431351 notiert (warten auf Rueckmeldung).",
+    "tags": [
+      "dsgvo"
+    ],
+    "case_title": null,
+    "vnb_name": null,
+    "malo_id": null,
+    "lieferstelle": null,
+    "zaehlernummer": null,
+    "anmeldung_datum": null,
+    "lieferbeginn": null,
+    "statustext": null,
+    "symptom": null,
+    "goal": null
+  },
+  {
+    "case_id": "CASE-2009",
+    "customer_id": "CUST-1009",
+    "type": "kuendigungsbestaetigung",
+    "status": "identifiziert",
+    "autonomy_level": 1,
+    "counterpart_code": "9937940265423",
+    "created_at": 1780925322.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Kunde wünscht Wechsel zum 01. des Folgemonats.",
+    "tags": [
+      "gas",
+      "privat"
+    ]
+  },
+  {
+    "case_id": "CASE-2010",
+    "customer_id": "CUST-1010",
+    "type": "netzanmeldung",
+    "status": "bestaetigt",
+    "autonomy_level": 2,
+    "counterpart_code": "9813267736026",
+    "created_at": 1781616522.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Altlieferant verlangte beim ersten Anruf Vollmachtsnachweis.",
+    "tags": [
+      "gas",
+      "privat"
+    ]
+  },
+  {
+    "case_id": "CASE-2011",
+    "customer_id": "CUST-1011",
+    "type": "maluident_fallback",
+    "status": "human_review",
+    "autonomy_level": 3,
+    "counterpart_code": "9893990916998",
+    "created_at": 1781184522.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Altlieferant verlangte beim ersten Anruf Vollmachtsnachweis.",
+    "tags": [
+      "eilig",
+      "24h-lfw"
+    ]
+  },
+  {
+    "case_id": "CASE-2012",
+    "customer_id": "CUST-1012",
+    "type": "kundenidentifikation",
+    "status": "abgebrochen",
+    "autonomy_level": 0,
+    "counterpart_code": "9930391171822",
+    "created_at": 1781270922.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Datenschutz-Einwand der Gegenseite, PIN nachgefragt.",
+    "tags": [
+      "strom",
+      "privat"
+    ]
+  },
+  {
+    "case_id": "CASE-2013",
+    "customer_id": "CUST-1013",
+    "type": "kuendigungsbestaetigung",
+    "status": "dropped",
+    "autonomy_level": 1,
+    "counterpart_code": "9930391171822",
+    "created_at": 1780838922.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "MaLuIdent-WebAPI lieferte 0 Treffer, telefonischer Fallback nötig.",
+    "tags": [
+      "gas",
+      "privat"
+    ]
+  },
+  {
+    "case_id": "CASE-2014",
+    "customer_id": "CUST-1014",
+    "type": "netzanmeldung",
+    "status": "neu",
+    "autonomy_level": 2,
+    "counterpart_code": "9883473829973",
+    "created_at": 1781616522.8232012,
+    "triangulation": null,
+    "transcript_id": null,
+    "score": null,
+    "outcome": null,
+    "followup_mail": null,
+    "notes": "Altlieferant verlangte beim ersten Anruf Vollmachtsnachweis.",
+    "tags": [
+      "vollmacht",
+      "textform"
+    ]
+  },
+  {
+    "case_id": "CASE-A",
+    "customer_id": "CUST-1000",
+    "type": "netzanmeldung",
+    "status": "identifiziert",
+    "autonomy_level": 0,
+    "counterpart_code": "9957871331509",
+    "created_at": 1781616522.8232327,
+    "triangulation": null,
+    "transcript_id": "bounced_marktlokation_0",
+    "score": {
+      "case_id": "CASE-A",
+      "transcript_id": "bounced_marktlokation_0",
+      "dims": [
+        {
+          "dim": "identifikations_konfidenz",
+          "score": 75,
+          "reasoning": "MaLo wurde im System gefunden und Adresse Bernau, Musterweg 28a bestätigt, jedoch ist die MaLo wegen ausgebautem Baustromzähler nicht mehr nutzbar."
+        },
+        {
+          "dim": "rechtsgrundlage_staerke",
+          "score": 0,
+          "reasoning": "Es wurde keine Rechtsgrundlage genannt; das Gespräch war rein technisch-diagnostisch."
+        },
+        {
+          "dim": "sachbearbeiter_kooperation",
+          "score": 95,
+          "reasoning": "Petra Brandt war sofort kooperativ, hat die MaLo nachgeschaut, das Problem klar identifiziert und die Ursache transparent erklärt."
+        },
+        {
+          "dim": "eskalations_risiko",
+          "score": 5,
+          "reasoning": "Gespräch verlief ruhig und konstruktiv, kein Anzeichen von Frustration oder Konflikt."
+        },
+        {
+          "dim": "einwilligung_erhalten",
+          "score": 0,
+          "reasoning": "Keine Bestätigung oder Zusage erreicht, da das Problem auf Seiten des Kunden liegt (neue Anlage nötig)."
+        }
+      ],
+      "einwand_typ": "zustaendigkeit",
+      "overall_risk": 20,
+      "recommended_path": [
+        "anliegen_schildern",
+        "hoeflich_beenden"
+      ],
+      "summary": "Die Marktlokation wurde gefunden, aber der zugehörige Baustromzähler ist seit April ausgebaut – eine Netzanmeldung auf die alte MaLo ist technisch nicht möglich, es muss eine komplett neue Anlage angelegt werden. Das Gespräch war sachlich und kooperativ, das Hindernis liegt beim Kunden bzw. beim Netzbetreiber-Verfahren."
+    },
+    "outcome": {
+      "case_id": "CASE-A",
+      "transcript_id": "bounced_marktlokation_0",
+      "won": true,
+      "outcome_class": "diagnose_neue_anlage",
+      "path": [
+        "taste_druecken",
+        "offenlegen",
+        "fakten_anbieten",
+        "fakten_anbieten",
+        "geduld_warten",
+        "diagnose_aufnehmen",
+        "naechsten_schritt_vereinbaren"
+      ],
+      "success_edges": [
+        "E00",
+        "E02",
+        "E24"
+      ],
+      "failure_edges": [],
+      "mail_required": true,
+      "summary": "Outcome=human_review, won=False, einwand=zustaendigkeit, ident=75, koop=95, einwilligung=0, risiko=5. (Demo-Klassifikation, kein Rechtsrat.)",
+      "diagnosis": "Der Baustromzähler zur MaLo 56412962751 wurde am 16. April ausgebaut. Die Marktlokation existiert nicht mehr als aktive Anlage, daher lehnt das Marktstammdatenregister jede Anmeldung ab.",
+      "next_step": "Kunde kontaktieren: neue Anlage muss beantragt werden. Alte MaLo ist endgültig ungültig.",
+      "plain_note": "VNB Elbe bestätigt: Zähler war Baustromzähler, am 16.04. ausgebaut. MaLo 56412962751 tot. Muss komplett neue Anlage angelegt werden. -> Rückfrage Kunde.",
+      "next_action": "email_customer",
+      "vorgangsnummer": null,
+      "corrected_malo": "56412962751",
+      "extracted": {
+        "freie": "VNB: Elbe Energienetze GmbH, Sachbearbeiterin Petra Brandt. MaLo im System auffindbar, aber Zähler ausgebaut. Anmeldung zuletzt am 21.06. gesendet. Lieferstelle laut VNB: Bernau, Musterweg 28a."
+      }
+    },
+    "followup_mail": {
+      "case_id": "CASE-A",
+      "to": "jonas.schmitt@example.de",
+      "subject": "Lieferantenwechsel Jonas Schmitt — Vollmacht & Bestätigung MaLo 20799118384",
+      "body": "Sehr geehrte Damen und Herren,\n\nwie telefonisch am 20.06.2026 besprochen, übermitteln wir hiermit die Vollmacht in Textform (§ 126b BGB) für den Kunden Jonas Schmitt, Marktlokation 20799118384.\n\nWir bitten um Bestätigung der Kündigung/des Wechsels nach § 312h BGB.\n\nMit freundlichen Grüßen\nVoltVoice — KI-Sachbearbeiter (automatisiert erstellt)\n\nHinweis: Demo-Inhalt, kein Rechtsrat. KI-erstellt (AI Act Art. 50).",
+      "kind": "bestaetigung_erbitten"
+    },
+    "notes": "Netzanmeldung abgelehnt: 'Marktlokation nimmt nicht teil'.",
+    "tags": [
+      "clearing",
+      "netzbetreiber",
+      "nomos"
+    ],
+    "case_title": "Marktlokation nimmt nicht teil",
+    "vnb_name": "Bayern Werknetz GmbH",
+    "malo_id": "50312478901",
+    "lieferstelle": "Musterstraße 4, Mainz-Kastel",
+    "zaehlernummer": "1ESY9000010001",
+    "anmeldung_datum": "12.06.2026",
+    "lieferbeginn": "14.07.2027",
+    "statustext": "Netzanmeldung abgelehnt: 'Marktlokation nimmt nicht teil'.",
+    "symptom": "Netzanmeldung bouncte trotz vorliegender MaLo mit 'Marktlokation nimmt nicht teil'. Die Automatik nennt keinen Grund.",
+    "goal": "Echte Ursache + nächster Schritt herausfinden (erwartet: Zähler war Baustromzähler, am 18.05. ausgebaut → neue Anlage nötig → zurück zum Kunden). Keine Vorgangsnummer nötig."
+  },
+  {
+    "case_id": "CASE-B",
+    "customer_id": "CUST-1001",
+    "type": "netzanmeldung",
+    "status": "bestaetigt",
+    "autonomy_level": 1,
+    "counterpart_code": "9883473829973",
+    "created_at": 1781270922.8232327,
+    "triangulation": null,
+    "transcript_id": "silent_aperak_0",
+    "score": {
+      "case_id": "CASE-B",
+      "transcript_id": "silent_aperak_0",
+      "dims": [
+        {
+          "dim": "identifikations_konfidenz",
+          "score": 88,
+          "reasoning": "MaLo-ID und Lieferstelle wurden vom Netzbetreiber bestätigt zugeordnet, Zählernummer wurde jedoch nicht abgefragt oder verifiziert."
+        },
+        {
+          "dim": "rechtsgrundlage_staerke",
+          "score": 10,
+          "reasoning": "Es wurde keine Rechtsgrundlage zitiert, da die Gegenseite ohne jeglichen Einwand kooperierte und eine Normierung daher nicht nötig war."
+        },
+        {
+          "dim": "sachbearbeiter_kooperation",
+          "score": 96,
+          "reasoning": "Lena Voss erkannte die Anmeldung sofort, bestätigte deren Korrektheit, nahm sie eigenständig in Bearbeitung und gab eine Vorgangsnummer heraus — voll kooperativ."
+        },
+        {
+          "dim": "eskalations_risiko",
+          "score": 3,
+          "reasoning": "Keinerlei Konflikt, Einwand oder Spannung im Gespräch; sachlicher, konstruktiver Ablauf ohne jedes Eskalationssignal."
+        },
+        {
+          "dim": "einwilligung_erhalten",
+          "score": 82,
+          "reasoning": "Klare Bestätigung, dass die Anmeldung korrekt ist und noch heute bearbeitet wird, inklusive Vorgangsnummer; eine explizite schriftliche Mail-Zusage wurde jedoch nicht gegeben."
+        }
+      ],
+      "einwand_typ": "keiner",
+      "overall_risk": 5,
+      "recommended_path": [
+        "bestaetigung_bitten",
+        "mail_zusagen",
+        "hoeflich_beenden"
+      ],
+      "summary": "Der Netzbetreiber hat die Netzanmeldung bestätigt und in die Bearbeitung genommen, ohne dass eine Rechtsgrundlage oder Vollmacht nötig war. Das Gespräch verlief reibungslos; einziges Manko ist das Fehlen einer expliziten schriftlichen Bestätigungs-Mail-Zusage."
+    },
+    "outcome": {
+      "case_id": "CASE-B",
+      "transcript_id": "silent_aperak_0",
+      "won": true,
+      "outcome_class": "in_bearbeitung_vorgangsnummer",
+      "path": [
+        "taste_druecken",
+        "offenlegen",
+        "fakten_anbieten",
+        "geduld_warten",
+        "diagnose_aufnehmen",
+        "vorgangsnummer_aufnehmen",
+        "naechsten_schritt_vereinbaren"
+      ],
+      "success_edges": [
+        "E00",
+        "E02",
+        "E24"
+      ],
+      "failure_edges": [],
+      "mail_required": true,
+      "summary": "Outcome=bestaetigt, won=True, einwand=keiner, ident=88, koop=96, einwilligung=82, risiko=3. (Demo-Klassifikation, kein Rechtsrat.)",
+      "diagnosis": "Anmeldung war eingegangen und formal korrekt, wurde aber intern nicht weiterbearbeitet und lag unbeanstandet in der Queue.",
+      "next_step": "Sachbearbeiterin hat die Anmeldung sofort in Bearbeitung genommen; Versand der Bestätigung noch am selben Tag. Kein erneutes Senden erforderlich.",
+      "plain_note": "Anmeldung lag intern brach, Lena Voss bei Netze BW hat sie jetzt übernommen. Vorgangsnummer notiert, Bestätigung kommt heute. Nichts neu senden.",
+      "next_action": "log_and_wait",
+      "vorgangsnummer": "KL561932388",
+      "corrected_malo": "49848815433",
+      "extracted": {
+        "freie": "Netzbetreiber: Netze BW GmbH, Sachbearbeiterin: Lena Voss, Lieferstelle lt. Telefon: Musterstraße 4 Stuttgart-Bad Cannstatt, Anmeldedatum lt. Telefon: 17.07.2026"
+      }
+    },
+    "followup_mail": {
+      "case_id": "CASE-B",
+      "to": "lena.hoffmann@example.de",
+      "subject": "Lieferantenwechsel Lena Hoffmann — Vollmacht & Bestätigung MaLo 96801128059",
+      "body": "Sehr geehrte Damen und Herren,\n\nwie telefonisch am 20.06.2026 besprochen, übermitteln wir hiermit die Vollmacht in Textform (§ 126b BGB) für den Kunden Lena Hoffmann, Marktlokation 96801128059.\n\nWir bitten um Bestätigung der Kündigung/des Wechsels nach § 312h BGB.\n\nMit freundlichen Grüßen\nVoltVoice — KI-Sachbearbeiter (automatisiert erstellt)\n\nHinweis: Demo-Inhalt, kein Rechtsrat. KI-erstellt (AI Act Art. 50).",
+      "kind": "bestaetigung_erbitten"
+    },
+    "notes": "APERAK am 03.06.2026 erhalten, aber keine Anmeldebestätigung; Frist verstrichen.\nVorgangsnummer ESKL561932388 notiert (warten auf Rueckmeldung).\nVorgangsnummer KL561932388 notiert (warten auf Rueckmeldung).\nVorgangsnummer KL561932388 notiert (warten auf Rueckmeldung).\nVorgangsnummer KL561932388 notiert (warten auf Rueckmeldung).",
+    "tags": [
+      "clearing",
+      "netzbetreiber",
+      "nomos"
+    ],
+    "case_title": "Reminder / Nachfassen",
+    "vnb_name": "Rheinland Netz AG",
+    "malo_id": "48820037615",
+    "lieferstelle": "Musterstraße 211, Köln-Ehrenfeld",
+    "zaehlernummer": "1EMH9000020002",
+    "anmeldung_datum": "02.06.2026",
+    "lieferbeginn": "01.08.2026",
+    "statustext": "APERAK am 03.06.2026 erhalten, aber keine Anmeldebestätigung; Frist verstrichen.",
+    "symptom": "Netzanmeldung gesendet, Eingangs-APERAK erhalten, aber nie eine Anmeldebestätigung — Frist verstrichen. Liegt sie nur? Ist sie verloren?",
+    "goal": "Bestätigen, dass die Anmeldung angekommen und in Bearbeitung ist, Grund für den Stillstand erfahren, Vorgangsnummer erhalten und klären, dass nichts neu gesendet werden muss."
+  },
+  {
+    "case_id": "CASE-C",
+    "customer_id": "K1",
+    "type": "netzanmeldung",
+    "status": "bestaetigt",
+    "autonomy_level": 0,
+    "counterpart_code": null,
+    "created_at": 0.0,
+    "triangulation": null,
+    "transcript_id": "wrong_malo_0",
+    "score": {
+      "case_id": "CASE-C",
+      "transcript_id": "wrong_malo_0",
+      "dims": [
+        {
+          "dim": "identifikations_konfidenz",
+          "score": 78,
+          "reasoning": "Zählernummer wurde bestätigt, korrekte MaLo-ID vom Sachbearbeiter ermittelt und vom KI-Agent zurückgelesen;Adresse und Zähler passen, Ausgangs-MaLo war jedoch falsch."
+        },
+        {
+          "dim": "rechtsgrundlage_staerke",
+          "score": 5,
+          "reasoning": "Es wurde keine Rechtsgrundlage genannt oder benötigt; der Anruf war rein identifikationsbasiert."
+        },
+        {
+          "dim": "sachbearbeiter_kooperation",
+          "score": 95,
+          "reasoning": "Sofort hilfsbereit, aktiv nach Zählernummer gesucht, korrekte MaLo-ID ermittelt und freundlich bestätigt."
+        },
+        {
+          "dim": "eskalations_risiko",
+          "score": 3,
+          "reasoning": "Ruhiges, konstruktives Gespräch ohne jede Spannung, Einwand oder Drohung."
+        },
+        {
+          "dim": "einwilligung_erhalten",
+          "score": 35,
+          "reasoning": "Die korrekte Marktlokation wurde bestätigt, aber keine explizite Zusage zur Netzanmeldung oder schriftlichen Bestätigung des Lieferantenwechsels erteilt."
+        }
+      ],
+      "einwand_typ": "identitaet_unklar",
+      "overall_risk": 18,
+      "recommended_path": [
+        "anliegen_schildern",
+        "stammdaten_nennen",
+        "bestaetigung_bitten",
+        "mail_zusagen"
+      ],
+      "summary": "Der KI-Agent hat die Marktlokations-Identifikation erfolgreich korrigiert, jedoch keine explizite Netzanmeldung-Bestätigung oder Mail-Zusage erhalten; das Gespräch war kooperativ und risikoarm, der nächste Schritt wäre die verbindliche Anmeldung mit der korrigierten MaLo-ID."
+    },
+    "outcome": {
+      "case_id": "CASE-C",
+      "transcript_id": "wrong_malo_0",
+      "won": true,
+      "outcome_class": "malo_korrigiert",
+      "path": [
+        "taste_druecken",
+        "offenlegen",
+        "fakten_anbieten",
+        "geduld_warten",
+        "ziffern_ruecklesen",
+        "naechsten_schritt_vereinbaren"
+      ],
+      "success_edges": [
+        "E00",
+        "E02",
+        "E24"
+      ],
+      "failure_edges": [],
+      "mail_required": true,
+      "summary": "Outcome=identifikation_gescheitert, won=False, einwand=identitaet_unklar, ident=78, koop=95, einwilligung=35, risiko=3. (Demo-Klassifikation, kein Rechtsrat.)",
+      "diagnosis": "Die Marktlokation 57269539232 war dem Netzbetreiber nicht eindeutig der Adresse Musterplatz 9, Hamburg-Altona zugeordnet. Über die Zählernummer 1ESY3095885525 konnte die Westnetz-Mitarbeiterin die korrekte MaLo bestätigen. MaLo stimmt überein, die Zuordnung zur Adresse war das Problem.",
+      "next_step": "Kunde wird mit bestätigter MaLo 57269539232 über die Westnetz neu angemeldet. Vorgang: reguläre Anmeldung, keine gesonderte Korrektur nötig.",
+      "plain_note": "Westnetz-Petra Brandt angerufen. MaLo 57269539232 über Zähler 1ESY3095885525 bestätigt — passt. Adresse Musterplatz 9, HH-Altona. Anmeldung mit gleicher MaLo nochmal senden, lief vorher auf Adress-Mismatch.",
+      "next_action": "resubmit_registration",
+      "vorgangsnummer": null,
+      "corrected_malo": null,
+      "extracted": {
+        "freie": "ZählerNr: 1ESY3095885525 | VNB: Westnetz GmbH | Ansprechpartner: Petra Brandt | Adresse im Call: Musterplatz 9, Hamburg-Altona (mehrere Lieferstellen am Objekt) | MaLo war korrekt, nur die Adress-Zuordnung klemmte"
+      }
+    },
+    "followup_mail": {
+      "case_id": "CASE-C",
+      "to": null,
+      "subject": "Bestätigung Lieferantenwechsel — MaLo 57269539232",
+      "body": "Sehr geehrte Damen und Herren,\n\nim Anschluss an unser Telefonat vom 20.06.2026 bitten wir um schriftliche Bestätigung des Lieferantenwechsels für unseren Kunden unserem Kunden (Marktlokation 57269539232).\n\nGrundlage ist § 20a EnWG (Bestätigungspflicht). Eine Textform-Vollmacht liegt vor und kann auf Wunsch übermittelt werden.\n\nBitte senden Sie die Bestätigung an diese Adresse zurück.\n\nMit freundlichen Grüßen\nVoltVoice — KI-Sachbearbeiter (automatisiert erstellt)\n\nHinweis: Diese Nachricht wurde von einem KI-Agenten erstellt (AI Act Art. 50).",
+      "kind": "bestaetigung_erbitten"
+    },
+    "notes": "",
+    "tags": [],
+    "case_title": null,
+    "vnb_name": "Elbe",
+    "malo_id": "57269539232",
+    "lieferstelle": "Musterweg 28a",
+    "zaehlernummer": null,
+    "anmeldung_datum": null,
+    "lieferbeginn": null,
+    "statustext": null,
+    "symptom": null,
+    "goal": null
+  },
+  {
+    "case_id": "CASE-D",
+    "customer_id": "CUST-1003",
+    "type": "netzanmeldung",
+    "status": "identifiziert",
+    "autonomy_level": 3,
+    "counterpart_code": "9813267736026",
+    "created_at": 1781875722.8232327,
+    "triangulation": null,
+    "transcript_id": "bounced_marktlokation_1",
+    "score": {
+      "case_id": "CASE-D",
+      "transcript_id": "bounced_marktlokation_1",
+      "dims": [
+        {
+          "dim": "identifikations_konfidenz",
+          "score": 78,
+          "reasoning": "MaLo-ID wurde von der Gegenseite im System gefunden und Adresse Stuttgart-Bad Cannstatt, Lindenstraße 12b bestätigt; Zählernummer nicht direkt abgeglichen, da der Zähler ausgebaut war."
+        },
+        {
+          "dim": "rechtsgrundlage_staerke",
+          "score": 0,
+          "reasoning": "Es wurde keine Rechtsgrundlage genannt, da es sich um eine technische Klärung (Baustromzähler ausgebaut) handelte und kein Widerstand gegen den Wechsel bestand."
+        },
+        {
+          "dim": "sachbearbeiter_kooperation",
+          "score": 92,
+          "reasoning": "Katrin Sommer war sofort kooperativ, suchte die MaLo im System, erklärte das Problem sachlich und gab alle relevanten Informationen zum ausgebauten Baustromzähler."
+        },
+        {
+          "dim": "eskalations_risiko",
+          "score": 3,
+          "reasoning": "Ruhiges, sachliches Gespräch ohne jede Spannung; Gegenseite war freundlich und hilfsbereit, kein Eskalationssignal."
+        },
+        {
+          "dim": "einwilligung_erhalten",
+          "score": 0,
+          "reasoning": "Keine Zusage möglich oder nötig, da die MaLo nicht mehr nutzbar ist; keine Bestätigung oder Mail-Zusage erreicht."
+        }
+      ],
+      "einwand_typ": "zustaendigkeit",
+      "overall_risk": 62,
+      "recommended_path": [
+        "anliegen_schildern",
+        "stammdaten_nennen",
+        "bestaetigung_bitten",
+        "hoeflich_beenden"
+      ],
+      "summary": "Die Marktlokation war ein Baustromzähler, der am 27. April ausgebaut wurde; eine Netzanmeldung auf die alte MaLo ist technisch nicht mehr möglich. Der Kunde muss über den Sachverhalt informiert werden und eine neue Anlage/MaLo beantragen, bevor ein Lieferantenwechsel durchgeführt werden kann."
+    },
+    "outcome": {
+      "case_id": "CASE-D",
+      "transcript_id": "bounced_marktlokation_1",
+      "won": true,
+      "outcome_class": "diagnose_neue_anlage",
+      "path": [
+        "taste_druecken",
+        "offenlegen",
+        "fakten_anbieten",
+        "fakten_anbieten",
+        "geduld_warten",
+        "diagnose_aufnehmen",
+        "naechsten_schritt_vereinbaren"
+      ],
+      "success_edges": [
+        "E00",
+        "E02",
+        "E24"
+      ],
+      "failure_edges": [],
+      "mail_required": false,
+      "summary": "Outcome=human_review, won=False, einwand=zustaendigkeit, ident=78, koop=92, einwilligung=0, risiko=3. (Demo-Klassifikation, kein Rechtsrat.)",
+      "diagnosis": "Baustromzähler wurde am 27. April ausgebaut – die zugehörige MaLo ist nicht mehr aktiv, daher kann keine Anmeldung mehr entgegengenommen werden. Es muss eine komplett neue Anlage angelegt werden.",
+      "next_step": "Kunden kontaktieren und über Notwendigkeit einer neuen Anlage informieren; alte MaLo 49480829317 ist nicht mehr nutzbar.",
+      "plain_note": "VNB bestätigt: Zähler (Baustrom) am 27.04. ausgebaut, MaLo tot. Neue Anlage nötig, Kunde anrufen.",
+      "next_action": "create_new_anlage",
+      "vorgangsnummer": null,
+      "corrected_malo": "49480829317",
+      "extracted": {
+        "freie": "Netzbetreiber in Transkript: Rheinland Netz AG (weicht von Westnetz ab); Lieferstelle im Call: Lindenstraße 12b, Stuttgart-Bad Cannstatt (weicht von Musterallee 7, Dortmund-Hörde ab); Zählerausbau: 27.04.2026; Zählerart: Baustromzähler"
+      }
+    },
+    "followup_mail": {
+      "case_id": "CASE-D",
+      "to": null,
+      "subject": "",
+      "body": "",
+      "kind": "bestaetigung_erbitten"
+    },
+    "notes": "Netzanmeldung abgelehnt: 'Marktlokation nimmt nicht teil'.",
+    "tags": [
+      "clearing",
+      "netzbetreiber",
+      "nomos"
+    ],
+    "case_title": "Marktlokation nimmt nicht teil (Neubaugebiet)",
+    "vnb_name": "Westnetz GmbH",
+    "malo_id": "60214785093",
+    "lieferstelle": "Musterallee 7, Dortmund-Hörde",
+    "zaehlernummer": "1ESY9000040004",
+    "anmeldung_datum": "20.05.2026",
+    "lieferbeginn": "01.09.2026",
+    "statustext": "Netzanmeldung abgelehnt: 'Marktlokation nimmt nicht teil'.",
+    "symptom": "Anmeldung bouncte mit 'Marktlokation nimmt nicht teil', obwohl wir eine gültige MaLo haben.",
+    "goal": "Echte Ursache klären — vermutlich Baustromzähler ausgebaut, neue Anlage nötig, Kunde kontaktieren."
+  },
+  {
+    "case_id": "CASE-E",
+    "customer_id": "CUST-1004",
+    "type": "netzanmeldung",
+    "status": "bestaetigt",
+    "autonomy_level": 0,
+    "counterpart_code": "9883473829973",
+    "created_at": 1781789322.8232327,
+    "triangulation": null,
+    "transcript_id": "silent_aperak_1",
+    "score": {
+      "case_id": "CASE-E",
+      "transcript_id": "silent_aperak_1",
+      "dims": [
+        {
+          "dim": "identifikations_konfidenz",
+          "score": 62,
+          "reasoning": "Ident-Signale: ok=1, fehl=0."
+        },
+        {
+          "dim": "rechtsgrundlage_staerke",
+          "score": 20,
+          "reasoning": "Norm-Nennungen: 0."
+        },
+        {
+          "dim": "sachbearbeiter_kooperation",
+          "score": 69,
+          "reasoning": "Kooperativ=1, abblockend=0, schriftlich=0."
+        },
+        {
+          "dim": "eskalations_risiko",
+          "score": 8,
+          "reasoning": "Eskalations-Signale=0, Ablehnung=0."
+        },
+        {
+          "dim": "einwilligung_erhalten",
+          "score": 20,
+          "reasoning": "Zusage-Signale=0, Verweigerung=0."
+        }
+      ],
+      "einwand_typ": "keiner",
+      "overall_risk": 29,
+      "recommended_path": [
+        "bestaetigung_bitten",
+        "mail_zusagen"
+      ],
+      "summary": "Heuristik-Bewertung (Demo, kein Rechtsrat): Kooperation 69, Eskalationsrisiko 8, Einwand 'keiner'. Keine verbindliche Einwilligung."
+    },
+    "outcome": {
+      "case_id": "CASE-E",
+      "transcript_id": "silent_aperak_1",
+      "won": true,
+      "outcome_class": "in_bearbeitung_vorgangsnummer",
+      "path": [
+        "taste_druecken",
+        "offenlegen",
+        "fakten_anbieten",
+        "geduld_warten",
+        "diagnose_aufnehmen",
+        "vorgangsnummer_aufnehmen",
+        "naechsten_schritt_vereinbaren"
+      ],
+      "success_edges": [
+        "E00",
+        "E02",
+        "E24"
+      ],
+      "failure_edges": [],
+      "mail_required": true,
+      "summary": "Outcome=human_review, won=False, einwand=keiner, ident=62, koop=69, einwilligung=20, risiko=8. (Demo-Klassifikation, kein Rechtsrat.)",
+      "diagnosis": "Die Netzanmeldung war korrekt eingegangen, lag aber unbearbeitet liegen (nicht weitergereicht). Von unserer Seite muss nichts neu gesendet werden.",
+      "next_step": "Vorgang ist jetzt in Bearbeitung; Vorgangsnummer notieren und auf die Bestaetigung warten.",
+      "plain_note": "Telefonat mit Netze BW GmbH (Musterring 18, Stuttgart-Bad Cannstatt). Liegt in Bearbeitung, nichts neu schicken. Vorgangsnummer ESKL969750584 notiert, warte auf Rueckmeldung.",
+      "next_action": "log_and_wait",
+      "vorgangsnummer": "ESKL969750584",
+      "corrected_malo": null,
+      "extracted": {
+        "vorgangsnummer": "ESKL969750584"
+      }
+    },
+    "followup_mail": {
+      "case_id": "CASE-E",
+      "to": "anna.bauer@example.de",
+      "subject": "Lieferantenwechsel Anna Bauer — Vollmacht & Bestätigung MaLo 37889579868",
+      "body": "Sehr geehrte Damen und Herren,\n\nwie telefonisch am 20.06.2026 besprochen, übermitteln wir hiermit die Vollmacht in Textform (§ 126b BGB) für den Kunden Anna Bauer, Marktlokation 37889579868.\n\nWir bitten um Bestätigung der Kündigung/des Wechsels nach § 312h BGB.\n\nMit freundlichen Grüßen\nVoltVoice — KI-Sachbearbeiter (automatisiert erstellt)\n\nHinweis: Demo-Inhalt, kein Rechtsrat. KI-erstellt (AI Act Art. 50).",
+      "kind": "bestaetigung_erbitten"
+    },
+    "notes": "APERAK erhalten, keine Anmeldebestätigung, Frist überschritten.\nVorgangsnummer ESKL969750584 notiert (warten auf Rueckmeldung).\nVorgangsnummer KL969750584 notiert (warten auf Rueckmeldung).\nVorgangsnummer ESKL969750584 notiert (warten auf Rueckmeldung).",
+    "tags": [
+      "clearing",
+      "netzbetreiber",
+      "nomos"
+    ],
+    "case_title": "Stille Anmeldung / Frist verstrichen",
+    "vnb_name": "Netze BW GmbH",
+    "malo_id": "55903128746",
+    "lieferstelle": "Musterring 18, Stuttgart-Bad Cannstatt",
+    "zaehlernummer": "1EMH9000050005",
+    "anmeldung_datum": "10.05.2026",
+    "lieferbeginn": "01.07.2026",
+    "statustext": "APERAK erhalten, keine Anmeldebestätigung, Frist überschritten.",
+    "symptom": "Eingangsbestätigung kam, danach Funkstille. Frist ist abgelaufen.",
+    "goal": "In Bearbeitung bestätigen lassen, Vorgangsnummer notieren, kein Neuversand nötig."
+  },
+  {
+    "case_id": "CASE-F",
+    "customer_id": "CUST-1005",
+    "type": "maluident_fallback",
+    "status": "bestaetigt",
+    "autonomy_level": 1,
+    "counterpart_code": "9806513338726",
+    "created_at": 1781875722.8232327,
+    "triangulation": null,
+    "transcript_id": "wrong_malo_1",
+    "score": {
+      "case_id": "CASE-F",
+      "transcript_id": "wrong_malo_1",
+      "dims": [
+        {
+          "dim": "identifikations_konfidenz",
+          "score": 78,
+          "reasoning": "Die korrekte MaLo-ID wurde über die Zählernummer identifiziert und vom Sachbearbeiter bestätigt, jedoch ohne Kundenname oder weitere zusätzliche Verifizierung."
+        },
+        {
+          "dim": "rechtsgrundlage_staerke",
+          "score": 0,
+          "reasoning": "Es wurde keine Rechtsgrundlage genannt oder diskutiert."
+        },
+        {
+          "dim": "sachbearbeiter_kooperation",
+          "score": 92,
+          "reasoning": "Der Sachbearbeiter war sehr kooperativ, suchte aktiv nach der Lösung und bestätigte die korrekte MaLo-ID umgehend."
+        },
+        {
+          "dim": "eskalations_risiko",
+          "score": 5,
+          "reasoning": "Konstruktives Gespräch ohne jegliche Spannung oder Risikosignale."
+        },
+        {
+          "dim": "einwilligung_erhalten",
+          "score": 45,
+          "reasoning": "Die MaLo-ID wurde bestätigt, aber es gab keine explizite Bestätigung der Netzanmeldung oder eine Mail-Zusage."
+        }
+      ],
+      "einwand_typ": "keiner",
+      "overall_risk": 12,
+      "recommended_path": [
+        "anliegen_schildern",
+        "stammdaten_nennen",
+        "bestaetigung_bitten",
+        "mail_zusagen"
+      ],
+      "summary": "Der KI-Agent hat die korrekte Marktlokation erfolgreich über die Zählernummer identifiziert und bestätigt erhalten. Eine formelle Netzanmeldung oder schriftliche Bestätigung wurde jedoch nicht explizit vereinbart."
+    },
+    "outcome": {
+      "case_id": "CASE-F",
+      "transcript_id": "wrong_malo_1",
+      "won": true,
+      "outcome_class": "malo_korrigiert",
+      "path": [
+        "taste_druecken",
+        "offenlegen",
+        "fakten_anbieten",
+        "geduld_warten",
+        "ziffern_ruecklesen",
+        "naechsten_schritt_vereinbaren"
+      ],
+      "success_edges": [
+        "E00",
+        "E02",
+        "E24"
+      ],
+      "failure_edges": [],
+      "mail_required": true,
+      "summary": "Outcome=human_review, won=False, einwand=keiner, ident=78, koop=92, einwilligung=45, risiko=5. (Demo-Klassifikation, kein Rechtsrat.)",
+      "diagnosis": "Ursprüngliche MaLo 63481691602 war korrekt, wurde aber über die Adresse nicht eindeutig identifiziert (Mehrfamilienhaus). Identifikation über Zählernummer 1ESY9600138819 lieferte die passende MaLo.",
+      "next_step": "Kunden mit ermittelter MaLo 63481691602 erneut anmelden.",
+      "plain_note": "Adresse allein ging nicht (MFH), aber über die Zähler-Nr. 1ESY9600138819 beim Netzbetreiber eindeutig zugeordnet. MaLo passt jetzt, Neuanmeldung kommt raus.",
+      "next_action": "resubmit_registration",
+      "vorgangsnummer": null,
+      "corrected_malo": "63481691602",
+      "extracted": {
+        "freie": "Netzbetreiber: Netze BW GmbH. Zählernummer 1ESY9600138819 wurde Ziffer für Ziffer verifiziert. MaLo ebenfalls Ziffer für Ziffer zurückgelesen. Keine Vorgangsnummer vergeben."
+      }
+    },
+    "followup_mail": {
+      "case_id": "CASE-F",
+      "to": "laura.mueller@example.de",
+      "subject": "Bestätigung Lieferantenwechsel — MaLo 76889373467",
+      "body": "Sehr geehrte Damen und Herren,\n\nim Anschluss an unser Telefonat vom 20.06.2026 bitten wir um schriftliche Bestätigung des Lieferantenwechsels für unseren Kunden Laura Müller (Marktlokation 76889373467).\n\nGrundlage ist § 20a EnWG (Bestätigungspflicht). Eine Textform-Vollmacht liegt vor und kann auf Wunsch übermittelt werden.\n\nBitte senden Sie die Bestätigung an diese Adresse zurück.\n\nMit freundlichen Grüßen\nVoltVoice — KI-Sachbearbeiter (automatisiert erstellt)\n\nHinweis: Diese Nachricht wurde von einem KI-Agenten erstellt (AI Act Art. 50).",
+      "kind": "bestaetigung_erbitten"
+    },
+    "notes": "Identifikation lieferte keine eindeutige MaLo (Mehrfamilienhaus).",
+    "tags": [
+      "clearing",
+      "netzbetreiber",
+      "nomos"
+    ],
+    "case_title": "Falsche MaLo zur Adresse",
+    "vnb_name": "Stromnetz Hamburg GmbH",
+    "malo_id": "63481691602",
+    "lieferstelle": "Musterstraße 92, 3. OG rechts, Hamburg-Eimsbüttel",
+    "zaehlernummer": "1ESY9000060006",
+    "anmeldung_datum": null,
+    "lieferbeginn": "01.08.2026",
+    "statustext": "Identifikation lieferte keine eindeutige MaLo (Mehrfamilienhaus).",
+    "symptom": "Mehrere Lieferstellen im Haus, vorliegende MaLo passt nicht zur Adresse.",
+    "goal": "Korrekte MaLo über die Zählernummer ermitteln und Ziffer für Ziffer zurücklesen."
+  },
+  {
+    "case_id": "CASE-G",
+    "customer_id": "CUST-1006",
+    "type": "maluident_fallback",
+    "status": "in_arbeit",
+    "autonomy_level": 2,
+    "counterpart_code": "9957871331509",
+    "created_at": 1781270922.8232327,
+    "triangulation": null,
+    "transcript_id": "seed",
+    "score": {
+      "case_id": "CASE-G",
+      "transcript_id": "seed",
+      "dims": [
+        {
+          "dim": "identifikations_konfidenz",
+          "score": 38,
+          "reasoning": "Zählernummer und Adresse wurden bestätigt, aber es existiert keine aktive MaLo zu diesem Zähler – die alte MaLo ist inaktiv, eine Zuordnung zur Marktlokation ist aktuell nicht möglich."
+        },
+        {
+          "dim": "rechtsgrundlage_staerke",
+          "score": 5,
+          "reasoning": "Es wurde keine einzige Rechtsgrundlage (EnWG, BGB) genannt, weder vom KI-Agenten noch von der Gegenseite."
+        },
+        {
+          "dim": "sachbearbeiter_kooperation",
+          "score": 82,
+          "reasoning": "Sabine hat aktiv im System gesucht, in die Warteschleife gestellt, eine E-Mail gefunden, eine Vorgangsnummer genannt und die Weiterleitung an einen Kollegen angeboten."
+        },
+        {
+          "dim": "eskalations_risiko",
+          "score": 8,
+          "reasoning": "Durchgehend ruhiges, konstruktives Gespräch ohne jede Drohung, Frustration oder ablehnende Haltung."
+        },
+        {
+          "dim": "einwilligung_erhalten",
+          "score": 18,
+          "reasoning": "Keine Bestätigung oder Mail-Zusage erhalten – der Fall ist in Bearbeitung, eine Rückmeldung wurde nur indirekt zugesagt, nichts Verbindliches."
+        }
+      ],
+      "einwand_typ": "zustaendigkeit",
+      "overall_risk": 42,
+      "recommended_path": [
+        "offenlegen",
+        "anliegen_schildern",
+        "bestaetigung_bitten",
+        "hoeflich_beenden"
+      ],
+      "summary": "Der KI-Agent hat die Zählernummer und Adresse verifizieren können, jedoch existiert keine aktive MaLo zum angegebenen Zähler – der Fall ist bereits beim Netzbetreiber in Bearbeitung und wird an einen Fachbereich weitergeleitet. Eine verbindliche Bestätigung oder MaLo-Identifikation wurde nicht erreicht, das weitere Vorgehen hängt von der Rückmeldung des Netzbetreibers ab."
+    },
+    "outcome": {
+      "case_id": "CASE-G",
+      "transcript_id": "seed",
+      "won": false,
+      "outcome_class": "eskaliert_warten",
+      "path": [
+        "taste_druecken",
+        "offenlegen",
+        "fakten_anbieten",
+        "ziffern_ruecklesen",
+        "ziffern_ruecklesen",
+        "ziffern_ruecklesen",
+        "ziffern_ruecklesen",
+        "geduld_warten",
+        "fakten_anbieten",
+        "diagnose_aufnehmen",
+        "diagnose_aufnehmen",
+        "geduld_warten",
+        "diagnose_aufnehmen",
+        "diagnose_aufnehmen",
+        "diagnose_aufnehmen",
+        "diagnose_aufnehmen",
+        "geduld_warten",
+        "geduld_warten",
+        "geduld_warten",
+        "diagnose_aufnehmen",
+        "diagnose_aufnehmen",
+        "diagnose_aufnehmen",
+        "eskalation_akzeptieren",
+        "vorgangsnummer_aufnehmen",
+        "vorgangsnummer_aufnehmen",
+        "vorgangsnummer_aufnehmen",
+        "vorgangsnummer_aufnehmen",
+        "eskalation_akzeptieren",
+        "eskalation_akzeptieren",
+        "naechsten_schritt_vereinbaren",
+        "hoeflich_beenden"
+      ],
+      "success_edges": [],
+      "failure_edges": [
+        "E00",
+        "E02",
+        "E21",
+        "E21",
+        "E21",
+        "E24",
+        "E24",
+        "E24",
+        "E24",
+        "E24",
+        "E29",
+        "E28",
+        "E29"
+      ],
+      "mail_required": true,
+      "summary": "Outcome=identifikation_gescheitert, won=False, einwand=zustaendigkeit, ident=38, koop=82, einwilligung=18, risiko=8. (Demo-Klassifikation, kein Rechtsrat.)",
+      "diagnosis": "Zählerausbau am 29.01.2026 bei Siedlungsanlage; alte MaLo existiert, ist aber nicht mehr aktiv; zum aktuellen Zähler 1KRT0049008361 ist keine Anlage im System des VNB hinterlegt – Zuordnung Zähler↔Anlage fehlt.",
+      "next_step": "VNB erstellt neue Zuarbeit an anderen Fachbereich; Rückmeldung mit Zwischeninfo Anfang nächster Woche erwartet.",
+      "plain_note": "Zähler 1KRT0049008361 Lindenstr. 12b Bernau: Ausbau 29.01., alte MaLo inaktiv, keine Anlage zum Zähler. VNB prüft intern (neue Zuarbeit an anderen Fachbereich). Rückmeldung kommt Anfang nächster Woche. Vorgang 3059216808.",
+      "next_action": "log_and_wait",
+      "vorgangsnummer": "3059216808",
+      "corrected_malo": null,
+      "extracted": {
+        "freie": "Zählerausbau-Datum: 29.01.2026; Siedlungsanlage; alte MaLo vorhanden aber inaktiv; VNB hat bereits E-Mail von Nomos im System; interne Zuarbeit an Fachbereich läuft; neue Zuarbeit an anderen Fachbereich nötig; Zwischeninfo folgt."
+      }
+    },
+    "followup_mail": {
+      "case_id": "CASE-G",
+      "to": "tobias.werner@example.de",
+      "subject": "Lieferantenwechsel Tobias Werner — Vollmacht & Bestätigung MaLo 33271937452",
+      "body": "Sehr geehrte Damen und Herren,\n\nwie telefonisch am 20.06.2026 besprochen, übermitteln wir hiermit die Vollmacht in Textform (§ 126b BGB) für den Kunden Tobias Werner, Marktlokation 33271937452.\n\nWir bitten um Bestätigung der Kündigung/des Wechsels nach § 312h BGB.\n\nMit freundlichen Grüßen\nVoltVoice — KI-Sachbearbeiter (automatisiert erstellt)\n\nHinweis: Demo-Inhalt, kein Rechtsrat. KI-erstellt (AI Act Art. 50).",
+      "kind": "bestaetigung_erbitten"
+    },
+    "notes": "MaLo-Ident lieferte 0 Treffer; zur Zählernummer keine MaLo auffindbar.\nVorgangsnummer 3059305921 notiert (warten auf Rueckmeldung).\nVorgangsnummer 3059305921 notiert (warten auf Rueckmeldung).\nVorgangsnummer 3059305921 notiert (warten auf Rueckmeldung).\nVorgangsnummer 3059216808 notiert (warten auf Rueckmeldung).\nVorgangsnummer 3059216808 notiert (warten auf Rueckmeldung).\nVorgangsnummer 3059216808 notiert (warten auf Rueckmeldung).",
+    "tags": [
+      "clearing",
+      "netzbetreiber",
+      "nomos"
+    ],
+    "case_title": "Zähler ausgebaut / keine MaLo (Siedlungsanlage)",
+    "vnb_name": "Bayernwerk Netz GmbH",
+    "malo_id": null,
+    "lieferstelle": "Lindenstraße 12b, Bernau",
+    "zaehlernummer": "1KRT0049008361",
+    "anmeldung_datum": null,
+    "lieferbeginn": "01.10.2026",
+    "statustext": "MaLo-Ident lieferte 0 Treffer; zur Zählernummer keine MaLo auffindbar.",
+    "symptom": "Zur Zählernummer ist keine eindeutige MaLo auffindbar; Hinweis auf Zählerausbau / Siedlungsanlage.",
+    "goal": "Ursache klären (Ausbau/Siedlungsanlage), ergebnisoffen protokollieren, Vorgangsnummer entgegennehmen, auf Rückmeldung warten."
+  }
+]

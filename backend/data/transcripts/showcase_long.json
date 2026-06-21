@@ -1,0 +1,130 @@
+{
+  "transcript_id": "showcase_long",
+  "case_id": "CASE-A",
+  "scenario": "maluident_messy_lang",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "Guten Tag, ich rufe Sie an, weil wir für Ihren Lieferort eine neue Marktlokation beantragen müssen – die alte ist leider nicht mehr gültig.",
+      "ts": 0.0,
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, das kann ich nachvollziehen – der Baustromzähler wurde ja bereits im April ausgebaut, weshalb die alte MaLo 56412962751 im System nicht mehr aktiv ist und wir da auch nichts mehr anmelden können.",
+      "ts": 7.9,
+      "state_id": null,
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, ich rufe Sie im Auftrag von Jonas Schmitt an – wir möchten heute die Anmeldung für Ihre neue Marktlokation klären.",
+      "ts": 15.8,
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Okay, verstanden – aber ich benötige dafür eine schriftliche Vollmacht von Herrn Schmitt, damit ich Änderungen an seiner Marktlokation vornehmen kann.",
+      "ts": 23.7,
+      "state_id": null,
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich muss Sie transparent informieren: Ich bin ein KI-gestützter Sachbearbeiter und rufe Sie im Auftrag von Herrn Schmitt an – die erforderliche schriftliche Vollmacht wird Ihnen selbstverständlich vorgelegt, bevor wir Änderungen vornehmen.",
+      "ts": 31.6,
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Okay, danke für die Transparenz – die schriftliche Vollmacht ist dann tatsächlich notwendig, und sobald die vorliegt, können wir die neue Anmeldung zusammen einleiten.",
+      "ts": 39.5,
+      "state_id": null,
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Alles klar – dann fassen wir zusammen: Ihr Baustromzähler wurde am 16. April ausgebaut, und die alte Marktlokation 5 6 4 1 2 9 6 2 7 5 1 ist seitdem nicht mehr aktiv, weshalb wir eine neue Marktlokation für diesen Lieferort anmelden müssen.",
+      "ts": 47.4,
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, das ist korrekt – sobald die schriftliche Vollmacht bei uns vorliegt, können wir die neue Anmeldung im Marktstammdatenregister einreichen und eine gültige MaLo für den Lieferort generieren.",
+      "ts": 55.3,
+      "state_id": null,
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Perfekt – dann notiere ich jetzt die Stammdaten für die neue Anmeldung: Kundenname Jonas Schmitt, neue Marktlokation 5 0 3 1 2 4 7 8 9 0 1, Messlokation D E 2 5 1 3 5 4 2 7 8 4 9 8 0 8 4 1 2 4 1 1 8 2 4 4 9 3 5 3 4 8 7, Marktpartner-ID 9 9 5 7 8 7 1 3 3 1 5 0 9 und Zählernummer 1 E S Y 9 0 0 0 0 1 0 0 0 1.",
+      "ts": 63.2,
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment – die neue MaLo 50312478901 können Sie mir nicht einfach so nennen, die muss ja erst vom Marktstammdatenregister generiert werden, nachdem wir die Anmeldung eingereicht haben. Bitte senden Sie uns zunächst die schriftliche Vollmacht von Herrn Schmitt zu.",
+      "ts": 71.1,
+      "state_id": null,
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Sie haben vollkommen recht – die neue Marktlokation wird erst nach erfolgreicher Anmeldung im Marktstammdatenregister vom Netzbetreiber generiert und zugeteilt, das kann ich nicht einfach vorwegnehmen, entschuldigen Sie den Fehler.",
+      "ts": 79.0,
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, genau – sobald uns die schriftliche Vollmacht von Herrn Schmitt vorliegt, können wir die Neuanmeldung einreichen und das Marktstammdatenregister wird dann die gültige MaLo generieren.",
+      "ts": 86.9,
+      "state_id": null,
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Gut, dann bestätigen wir zusammengefasst: Sobald die schriftliche Vollmacht von Herrn Schmitt bei uns ankommt, werden wir die Neuanmeldung mit der alten Marktlokation 5 6 4 1 2 9 6 2 7 5 1 einreichen, die ist endgültig ungültig, und der Netzbetreiber generiert dann die neue gültige MaLo für die Anlage.",
+      "ts": 94.8,
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "bestaetigung_bitten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, das klingt gut – sobald die schriftliche Vollmacht von Herrn Schmitt bei uns eingeht, können wir die Neuanmeldung sofort ins Marktstammdatenregister einspielen und bekommen dann die neue gültige MaLo zurück.",
+      "ts": 102.7,
+      "state_id": null,
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Perfekt – wir schicken Ihnen eine schriftliche Bestätigung per E-Mail mit allen wichtigen Daten: Kundenname Jonas Schmitt, die alte Marktlokation 5 6 4 1 2 9 6 2 7 5 1, die Messlokation D E 2 5 1 3 5 4 2 7 8 4 9 8 0 8 4 1 2 4 1 1 8 2 4 4 9 3 5 3 4 8 7, die Marktpartner-ID 9 9 5 7 8 7 1 3 3 1 5 0 9 und die Zählernummer 1 E S Y 9 0 0 0 0 1 0 0 0 1.",
+      "ts": 110.6,
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": "mail_zusagen"
+    }
+  ],
+  "meta": {
+    "showcase": true,
+    "from_core": true,
+    "dauer_sekunden": 119,
+    "vnb": "Bayern Werknetz GmbH",
+    "malo": "50312478901",
+    "marktpartner_id": "9957871331509",
+    "path": [
+      "IVR_MENU",
+      "BEGRUESSUNG",
+      "KI_OFFENLEGUNG",
+      "ANLIEGEN_NENNEN",
+      "IDENT_VERIFIKATION",
+      "RECHTSGRUNDLAGE",
+      "BESTAETIGUNG_ERFRAGEN",
+      "MAIL_ZUSAGE"
+    ]
+  }
+}

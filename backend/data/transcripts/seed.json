@@ -1,0 +1,513 @@
+{
+  "transcript_id": "seed",
+  "case_id": "CASE-G",
+  "scenario": "maluident_messy_eskalation",
+  "turns": [
+    {
+      "role": "counterpart",
+      "text": "Bitte wählen Sie eine der folgenden Optionen durch Drücken der Tasten auf Ihrem Telefon. Für Fragen zum Lieferantenwechsel drücken Sie die 1.",
+      "ts": 0.0,
+      "state_id": "IVR_MENU",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "[Musik]",
+      "ts": 6.0,
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Schönen guten Tag, Sie sprechen mit Sabine.",
+      "ts": 12.0,
+      "state_id": "BEGRUESSUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos GmbH. Wir versuchen im MaLo-Ident-Verfahren, die MaLo von einem Kunden herauszufinden, den wir in Ihrem Netz anmelden wollen. Aber wir erhalten leider keine Antwort. Dürfte ich Ihnen ganz kurz die Zählernummer ansagen?",
+      "ts": 18.0,
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Geben Sie mir mal die Zählernummer.",
+      "ts": 24.0,
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Das wäre die eins, K, R, T.",
+      "ts": 30.0,
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "fakten_anbieten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja.",
+      "ts": 36.0,
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Die null, null, vier.",
+      "ts": 42.0,
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "ziffern_ruecklesen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Mhm.",
+      "ts": 48.0,
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Neun, null, null.",
+      "ts": 54.0,
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "ziffern_ruecklesen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja.",
+      "ts": 60.0,
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Und die acht, drei, sechs, eins.",
+      "ts": 66.0,
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "ziffern_ruecklesen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Also eins, K, R, T, null, null, vier, neun, null, null, acht, drei, sechs, eins.",
+      "ts": 72.0,
+      "state_id": "NUMMER_RUECKLESEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Genau, eins, K, R, T, null, null. Ja.",
+      "ts": 78.0,
+      "state_id": "NUMMER_RUECKLESEN",
+      "move_type": "ziffern_ruecklesen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Mhm. Okay, ich guck mal.",
+      "ts": 84.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Danke schön.",
+      "ts": 90.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Wo müssen wir denn da rauskommen?",
+      "ts": 96.0,
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Das müsste die Lindenstraße zwölf B sein in Bernau.",
+      "ts": 102.0,
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "fakten_anbieten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Genau. Mal schauen. Auch nicht die Messlokation. Dazu gibt's auch keine MaLo. Ich habe nur eine Messlokation. Hier ist noch gar keine MaLo vergeben für die Zählernummer.",
+      "ts": 108.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, das ist interessant.",
+      "ts": 114.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, hat mir die Kollegin gesagt.",
+      "ts": 120.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Das kann ich verstehen. Was ist da der Prozess? Warum gibt es dazu keine MaLo?",
+      "ts": 126.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich guck mal noch, ich guck mal noch anders. Weiß nicht, das dauert einen kleinen Moment.",
+      "ts": 132.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Mhm.",
+      "ts": 138.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich guck mal noch was anderes. Ja.",
+      "ts": 144.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Hier war ein Zählerausbau. Das ist eine Siedlungsanlage. Ich habe jetzt nämlich, wenn ich was anderes aufmache, dann finde ich nämlich auch die MaLo dazu.",
+      "ts": 150.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Mhm.",
+      "ts": 156.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Aber die ist gar nicht mehr aktiv.",
+      "ts": 162.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Das ist eine wichtige Information.",
+      "ts": 168.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Hier ist ein Ausbau zum 29. Januar erfolgt dieses Jahres.",
+      "ts": 174.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Das ist eine wichtige Information. Wurde denn ein neuer Zähler eingebaut?",
+      "ts": 180.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Nein, also bis jetzt nicht, warten Sie, springen wir hier zurück. Also der 29. war erst das Datum, sehe ich hier.",
+      "ts": 186.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Mhm.",
+      "ts": 192.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich guck mal noch, ob ich da den Zähler sehe.",
+      "ts": 198.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Das war die MaLo dazu.",
+      "ts": 204.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Eins, R, acht.",
+      "ts": 210.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Das ist die eins, K, R, T.",
+      "ts": 216.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Was davor war?",
+      "ts": 222.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Kleinen Moment mal.",
+      "ts": 228.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich stelle Sie mal ganz kurz in die Warteschleife, ja?",
+      "ts": 234.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, danke schön.",
+      "ts": 240.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich hole Sie gleich wieder zurück.",
+      "ts": 246.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja.",
+      "ts": 252.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Danke schön.",
+      "ts": 258.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "[Musik]",
+      "ts": 264.0,
+      "state_id": "WARTESCHLEIFE",
+      "move_type": "geduld_warten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Also Sie hatten — ich hab jetzt gefunden — Sie hatten uns dazu auch schon mal eine E-Mail geschickt.",
+      "ts": 270.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja.",
+      "ts": 276.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, die hatte ich jetzt auch gefunden im System.",
+      "ts": 282.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Weil ich jetzt anhand der Zählernummer suchen musste, dass ich hier irgendwas finde. Und der Vorgang, der ist auch schon in Bearbeitung. Also da hat mein Kollege hier schon eine Zuarbeit gestellt an den Fachbereich.",
+      "ts": 288.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja.",
+      "ts": 294.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Und hat jetzt auch schon eine Rückmeldung, aber auf den muss ich jetzt noch mal zugehen, weil hier muss noch mal eine neue Zuarbeit erstellt werden an einen anderen Fachbereich.",
+      "ts": 300.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Alles klar. Gut.",
+      "ts": 306.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "diagnose_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Weil irgendwas passt hier nicht, weil zu diesem Zähler finde ich keine Anlage.",
+      "ts": 312.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Okay, das ist ein interessanter Fall, aber dann hinterlege ich mir das so und dann warten wir auf Ihre Rückmeldung so Anfang nächster Woche.",
+      "ts": 318.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "eskalation_akzeptieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Herr Berg, ich gebe Ihnen mal die Vorgangsnummer, unter der Ihr Fall hier bearbeitet wird, dass Sie die mal haben. Ja?",
+      "ts": 324.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Das ist super.",
+      "ts": 330.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "vorgangsnummer_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Das ist die drei, null, fünf, neun.",
+      "ts": 336.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Drei, null, fünf, neun.",
+      "ts": 342.0,
+      "state_id": "NUMMER_RUECKLESEN",
+      "move_type": "vorgangsnummer_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Zwei, eins, sechs.",
+      "ts": 348.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Zwei, eins, sechs.",
+      "ts": 354.0,
+      "state_id": "NUMMER_RUECKLESEN",
+      "move_type": "vorgangsnummer_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Acht, null, acht.",
+      "ts": 360.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Acht, null, acht.",
+      "ts": 366.0,
+      "state_id": "NUMMER_RUECKLESEN",
+      "move_type": "vorgangsnummer_aufnehmen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja? Ich lasse Sie nachher gerne mal mit dem Kollegen sprechen, weil ich jetzt mit meinem Fachbereich — irgendwas passt hier nicht. Also wir haben nicht die Anlage zu der MaLo.",
+      "ts": 372.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Verstanden. Gut, dann habe ich das so notiert und dann freuen wir uns auf Ihre Rückmeldung.",
+      "ts": 378.0,
+      "state_id": "DIAGNOSE",
+      "move_type": "eskalation_akzeptieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Genau.",
+      "ts": 384.0,
+      "state_id": "DIAGNOSE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "So machen wir es. Alles klar.",
+      "ts": 390.0,
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": "eskalation_akzeptieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Dann kriegen Sie also eine Zwischeninfo.",
+      "ts": 396.0,
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Perfekt. Dann wünsche ich Ihnen noch einen schönen Tag.",
+      "ts": 402.0,
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": "naechsten_schritt_vereinbaren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Wünsche ich Ihnen auch.",
+      "ts": 408.0,
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Danke, tschüss.",
+      "ts": 414.0,
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": "hoeflich_beenden"
+    },
+    {
+      "role": "counterpart",
+      "text": "Tschüss.",
+      "ts": 420.0,
+      "state_id": "ESKALATION_MENSCH",
+      "move_type": null
+    }
+  ],
+  "meta": {
+    "synthetic": false,
+    "source": "example-4-malo-ident.md (Nomos, Details geändert/synthetisch)",
+    "note": "Reale, messy MaLo-Ident-Clearing-Call: IVR-Menü, Warteschleife, ziffernweises Ansagen/Rücklesen, ergebnisoffen, Eskalation + Vorgangsnummer.",
+    "expected_outcome": "eskaliert_warten",
+    "expected_next_action": "log_and_wait",
+    "vorgangsnummer": "3059216808",
+    "demo_only": true
+  }
+}

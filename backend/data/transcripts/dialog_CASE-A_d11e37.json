@@ -1,0 +1,297 @@
+{
+  "transcript_id": "dialog_CASE-A_d11e37",
+  "case_id": "CASE-A",
+  "scenario": "netzanmeldung",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Wir versuchen, einen Kunden in Ihrem Netz anzumelden, kommen aber über die automatische Marktkommunikation nicht weiter. Darf ich Ihnen kurz die Eckdaten ansagen, damit Sie den Vorgang finden?",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag. Mit Maschinen spreche ich eigentlich nicht.  Woher weiss ich, dass Sie überhaupt befugt sind, mit mir zu sprechen?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe Ihre Bedenken. Ich bin dazu befugt, im Auftrag von Nomos mit Ihnen zu sprechen.  Um Ihnen dies zu beweisen und den Vorgang zu finden, kann ich Ihnen gerne die Kundendaten nennen, die ich hier vorliegen habe. Welche Angabe hilft Ihnen am besten, den Vorgang zu finden – die Zählernummer oder die MaLo-ID?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Nein, das geht so nicht.  Wir bearbeiten solche Anfragen grundsätzlich nur schriftlich.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe, dass Sie normalerweise schriftliche Anfragen bevorzugen. Gemäß Paragraf vierzehn des Energiewirtschaftsgesetzes in Verbindung mit den GPKE-Regelungen besteht jedoch eine Kooperationspflicht der Netzbetreiber. Die telefonische Übermittlung von Stammdaten ist dabei zulässig, um solche Anliegen zu klären.\n \nDarf ich Ihnen daher die Marktlokations-ID und die Zählernummer ziffernweise durchgeben, damit wir den Fall gemeinsam finden können?",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Kooperationspflicht hin oder her. Wer sind Sie denn überhaupt?  Ich brauche eine Bestätigung Ihrer Identität, bevor ich hier irgendwelche Daten entgegennehme.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe, dass Sie eine Bestätigung meiner Identität wünschen. Ich bin ein KI-Assistent im Auftrag des Stromlieferanten Nomos.  Um Ihnen zu helfen, den Vorgang zu identifizieren und meine Legitimität in diesem spezifischen Fall zu bestätigen, kann ich Ihnen gerne die Daten des Kunden nennen. Der Kunde ist Jonas Schmitt, geboren am neunten April neunzehnhundertneunundsiebzig.\n\nWelche Angabe würde Ihnen am besten helfen, den Vorgang zu finden – die Marktlokations-ID oder die Zählernummer?",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern"
+    },
+    {
+      "role": "counterpart",
+      "text": "Das ist ja schön und gut,  aber das sind Kundendaten.  Ich brauche eine Marktpartner-ID oder eine Codenummer von Ihnen, bevor ich überhaupt etwas prüfen kann.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe Ihr Anliegen.  Als KI-Assistent habe ich keine eigene Marktpartner-ID. Ich agiere hier im Auftrag des Stromlieferanten Nomos, der der Marktpartner ist. Ich habe die notwendigen Kundendaten vorliegen, um den spezifischen Fall zu identifizieren, den Nomos mit Ihnen klären möchte.\n \nWelche Angabe wäre Ihnen am hilfreichsten, um den Vorgang in Ihrem System zu finden – die Marktlokations-ID oder die Zählernummer?  Ich kann Ihnen diese gerne ziffernweise durchgeben.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Einen Moment bitte. Ich muss mal schauen, ob das überhaupt die richtige Abteilung für so etwas ist.  Bleiben Sie dran.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, gerne.  Ich warte.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich habe nachgefragt. Also, selbst wenn es die richtige Abteilung wäre, brauche ich immer noch eine gültige Marktpartner-ID von Ihnen.  Ohne die kann ich hier nichts machen.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe, dass Sie eine Marktpartner-ID benötigen. Ich selbst habe als KI-Assistent keine eigene Marktpartner-ID. Ich handle hier als Vertreter des Stromlieferanten Nomos, der der Marktpartner ist.  Die relevanten Daten, um den konkreten Fall zu finden, sind die des Kunden, den Nomos bei Ihnen anmelden möchte.\n\nDarf ich Ihnen die Marktlokations-ID und die Zählernummer nennen, damit Sie den Vorgang in Ihrem System finden können?  Diese Informationen sollten ausreichen, um den Fall zu identifizieren,  auch ohne dass ich eine eigene Marktpartner-ID besitze.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": "einwand_entkraeften"
+    },
+    {
+      "role": "counterpart",
+      "text": "Das ist ja alles schön und gut, aber wir können hier keine Daten von Dritten verarbeiten,  wenn die Identität des Anrufers nicht zweifelsfrei geklärt ist.  Das ist Datenschutz.",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe Ihre Bedenken hinsichtlich des Datenschutzes. Ich handle hier im Auftrag des Kunden Jonas Schmitt und des Stromlieferanten Nomos.  Gemäß den Paragrafen einhundertvierundsechzig bis einhundertsiebenundsechzig des Bürgerlichen Gesetzbuches ist eine Vertretung und die Erteilung einer Vollmacht auch formfrei möglich. Das bedeutet, dass ich als KI-Assistent im Namen des Kunden handeln und die notwendigen Informationen zur Klärung des Vorgangs übermitteln darf.\n \nIch habe die Vollmacht-Referenz VM-dreihundertfünfzigtausendvierhundertdreiunddreissig vorliegen. Welche Angabe hilft Ihnen, den Vorgang zu finden – die Zählernummer oder die MaLo-ID?",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": "vollmacht_referenzieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Eine Vollmacht-Referenz? Was soll ich damit anfangen? Ich kann doch nicht einfach so eine Nummer überprüfen.  Ich brauche immer noch eine Marktpartner-ID oder eine Codenummer von Ihnen.  Ohne die kann ich hier nichts machen.",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe Ihre Position. Als KI-Assistent habe ich keine eigene Marktpartner-ID.  Ich bin hier, um einen konkreten Fall im Auftrag von Nomos und des Kunden Jonas Schmitt zu klären. Die entscheidenden Informationen, um diesen Fall in Ihrem System zu finden, sind die Daten der betroffenen Marktlokation.\n\nIch kann Ihnen die Marktlokations-ID und die Zählernummer ziffernweise durchgeben.  Diese sind die relevanten Identifikatoren für den Vorgang, den wir klären möchten. Würde Ihnen die Marktlokations-ID oder die Zählernummer helfen, den Fall zu finden?",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "bestaetigung_bitten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Na gut, dann geben Sie mir halt die Marktlokations-ID.  Aber wenn das wieder nichts wird, beende ich das Gespräch.",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Gerne.  Die Marktlokations-ID lautet:",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": "mail_zusagen"
+    },
+    {
+      "role": "agent",
+      "text": "fünf, null, drei ... eins, zwei, vier ...  sieben, acht, neun ...  null, eins.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Also, Sie sagen, die Marktlokations-ID ist fünf, null, drei, eins, zwei, vier, acht, sieben, neun, null, eins. Ist das korrekt?",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Es gab eine kleine Abweichung.  Die korrekte Marktlokations-ID lautet: fünf, null, drei ... eins, zwei, vier ...  sieben, acht, neun ... null, eins.  Die achte Ziffer war eine sieben, nicht eine acht.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich finde da nichts unter dieser Nummer. Haben Sie vielleicht die Zählernummer?",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Gerne.  Die Zählernummer lautet:",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "eins ... E wie Emil ... S wie Siegfried ... Y wie Ypsilon ...  neun, null, null ... null, null, eins ... null, null, null ...  eins.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Also, die Zählernummer ist eins, E wie Emil, F wie Friedrich, X wie Xylophon, acht, null, null, null, null, eins, null, null, null,  eins. Stimmt das so?",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Es gab leider einige Abweichungen.  Die korrekte Zählernummer lautet: eins ... E wie Emil ... S wie Siegfried ... Y wie Ypsilon ... neun, null, null ...  null, null, eins ... null, null, null ...  eins.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich finde hier immer noch nichts Passendes. Die Daten, die Sie mir geben, scheinen nicht zusammenzupassen oder sind nicht hinterlegt.  Ich brauche wirklich eine Marktpartner-ID oder eine Codenummer von Ihnen,  sonst kommen wir hier nicht weiter.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe, dass Sie ohne eine Marktpartner-ID oder Codenummer Schwierigkeiten haben, den Vorgang zu finden.  Da ich als KI-Assistent keine eigene Marktpartner-ID besitze und wir telefonisch offenbar nicht weiterkommen, schlage ich vor, dass wir das Anliegen schriftlich klären.\n\nWürden Sie mir eine E-Mail-Adresse nennen, an die ich die relevanten Daten senden kann, damit Sie den Fall prüfen können?",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Einen Moment bitte.  Ich muss das mal mit einem Kollegen besprechen.  Bleiben Sie dran.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, gerne.  Ich warte.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Also, mein Kollege sagt auch, dass die Nummern,  die Sie mir genannt haben, nicht zu einem aktiven Vorgang passen.  Ich brauche die korrekte Marktlokations-ID, sonst kann ich hier nichts finden.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich habe Ihnen die Marktlokations-ID bereits zweimal ziffernweise durchgegeben und auch korrigiert. Die Marktlokations-ID lautet fünf, null, drei ... eins, zwei, vier ... sieben, acht, neun ...  null, eins.\n\nDer Kunde ist Jonas Schmitt, wohnhaft in der Musterstraße vier in Mainz-Kastel.  Das Anmeldedatum war der zwölfte Juni zweitausendsechsundzwanzig mit einem gewünschten Lieferbeginn am vierzehnten Juli zweitausendsiebenundzwanzig.\n\nDas Problem ist, dass die Netzanmeldung mit dem Hinweis \"Marktlokation nimmt nicht teil\" abgelehnt wurde, obwohl die MaLo-ID vorliegt.  Könnten Sie bitte unter dem Namen des Kunden oder der Adresse nachsehen, ob es dort einen Eintrag gibt und warum die Marktlokation nicht teilnimmt?",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Also, die Marktlokations-ID ist fünf, null, drei, eins, zwei, vier, sieben, neun, acht, null, eins.  Das ist die Nummer, die ich hier habe. Stimmt das so?",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Es gab eine kleine Abweichung bei der neunten Ziffer.  Die korrekte Marktlokations-ID lautet: fünf, null, drei ... eins, zwei, vier ...  sieben, acht, neun ... null, eins.  Die achte Ziffer ist eine acht und die neunte Ziffer ist eine neun.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Also, fünf, null, drei, eins, zwei, vier, sieben, acht, neun,  null, eins. Ich habe es jetzt genau so eingegeben, aber da ist nichts hinterlegt. Sind Sie sicher, dass das die richtige Marktlokations-ID ist?  Ich habe hier eine andere Nummer im System, die eventüll passen könnte: fünf, sechs, vier, eins, zwei, neun, sechs, zwei, sieben, fünf, eins. Sagt Ihnen die etwas?",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Die von Ihnen genannte Marktlokations-ID fünf, sechs, vier, eins, zwei, neun, sechs, zwei, sieben, fünf,  eins ist uns für diesen Vorgang nicht bekannt. Die korrekte Marktlokations-ID für den Kunden Jonas Schmitt, Musterstraße vier in Mainz-Kastel, ist weiterhin fünf, null, drei ... eins, zwei, vier ...  sieben, acht, neun ... null, eins.\n\nKönnten Sie bitte unter dem Namen Jonas Schmitt oder der Lieferadresse Musterstraße vier in Mainz-Kastel nachsehen?  Es ist möglich, dass die Marktlokations-ID in Ihrem System anders zugeordnet ist oder der Vorgang unter einem anderen Suchkriterium hinterlegt ist.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich habe jetzt nochmal alles geprüft.   Die Marktlokation, die Sie angegeben haben,  existiert nicht mehr als aktive Anlage.  Der Baustromzähler zur MaLo fünf,  sechs, vier, eins, zwei, neun,  sechs, zwei, sieben, fünf, eins wurde am sechzehnten April ausgebaut.   Daher lehnt das Marktstammdatenregister jede Anmeldung ab.   Der Kunde muss eine neue Anlage beantragen.   Die alte MaLo ist endgültig ungültig.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Vielen Dank für diese wichtige Information. Das ist genau die Art von Diagnose, die wir benötigen.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Das bedeutet, der Zähler war ein Baustromzähler und wurde am sechzehnten April ausgebaut.  Daher ist die alte Marktlokation nicht mehr gültig und es muss eine neue Anlage beantragt werden. Wir werden diese Information an den Kunden weitergeben.  Vielen Dank für Ihre Hilfe und die Klärung des Sachverhalts.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Verstanden.  Dann melden wir uns beim Kunden und stoßen eine neue Anlage an.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Genau.  Vielen Dank nochmals für Ihre Geduld und die ausführliche Prüfung. Ich wünsche Ihnen noch einen schönen Tag.  Auf Wiederhören.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Auf Wiederhören.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Auf Wiederhören.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    }
+  ],
+  "meta": {
+    "generated": true,
+    "source": "elevenlabs_simulate",
+    "haerte": "schwer",
+    "dynamic_variables": {
+      "customer_name": "Jonas Schmitt",
+      "birthdate": "1979-04-09",
+      "malo_id": "50312478901",
+      "zaehlernummer": "1ESY9000010001",
+      "contract_account": "VK35175183",
+      "lieferstelle": "Musterstraße 4, Mainz-Kastel",
+      "vnb_name": "Bayern Werknetz GmbH",
+      "vollmacht_ref": "VM-354033",
+      "anmeldung_datum": "12.06.2026",
+      "lieferbeginn": "14.07.2027",
+      "symptom": "Netzanmeldung bouncte trotz vorliegender MaLo mit 'Marktlokation nimmt nicht teil'. Die Automatik nennt keinen Grund.",
+      "case_title": "Marktlokation nimmt nicht teil",
+      "case_id": "CASE-A"
+    },
+    "truth": {
+      "diagnosis": "Der Baustromzähler zur MaLo 56412962751 wurde am 16. April ausgebaut. Die Marktlokation existiert nicht mehr als aktive Anlage, daher lehnt das Marktstammdatenregister jede Anmeldung ab.",
+      "next_step": "Kunde kontaktieren: neue Anlage muss beantragt werden. Alte MaLo ist endgültig ungültig.",
+      "corrected_malo": "56412962751",
+      "vorgangsnummer": ""
+    }
+  }
+}

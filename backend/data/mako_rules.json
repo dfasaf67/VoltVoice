@@ -1,0 +1,165 @@
+{
+  "rules": [
+    {
+      "id": "MK01",
+      "symptom_keys": [
+        "marktlokation nimmt nicht teil",
+        "nimmt nicht teil",
+        "anmeldung abgelehnt",
+        "bounced",
+        "baustromzaehler",
+        "zaehler ausgebaut"
+      ],
+      "symptom": "Netzanmeldung wird mit 'Marktlokation nimmt nicht teil' abgelehnt.",
+      "hypotheses": [
+        "Der Zähler hinter der MaLo war ein Baustromzähler und wurde bereits ausgebaut.",
+        "Die Marktlokation ist deshalb 'tot' (nicht mehr aktiv).",
+        "Für den Anschluss muss eine komplett neue Anlage angelegt werden."
+      ],
+      "likely_diagnosis": "Baustromzähler ausgebaut → alte MaLo ist tot → es braucht eine neue Anlage.",
+      "next_steps": [
+        "Erfragen, ob hinter der MaLo ein Baustromzähler stand und wann er ausgebaut wurde.",
+        "Klären, dass auf die alte MaLo nichts mehr angemeldet werden kann.",
+        "Zurück zum Kunden: neue Anlage / neuen Anschluss anstoßen."
+      ],
+      "talking_points": [
+        "Wir haben die MaLo von Ihnen bekommen, aber die Anmeldung wird mit 'Marktlokation nimmt nicht teil' abgelehnt — können Sie sehen, woran das liegt?",
+        "Verstanden: Der Zähler war ein Baustromzähler und ist seit dem {datum} ausgebaut. Dann ist die alte MaLo tot.",
+        "Dann melden wir uns beim Kunden und stoßen eine neue Anlage an. Vielen Dank!"
+      ],
+      "next_action": "email_customer"
+    },
+    {
+      "id": "MK02",
+      "symptom_keys": [
+        "aperak",
+        "keine anmeldebestaetigung",
+        "frist verstrichen",
+        "frist abgelaufen",
+        "still",
+        "keine antwort",
+        "liegt unbearbeitet",
+        "nachfassen"
+      ],
+      "symptom": "APERAK erhalten, aber keine Anmeldebestätigung; Frist verstrichen.",
+      "hypotheses": [
+        "Die Anmeldung ist angekommen und korrekt, wurde aber schlicht noch nicht weiterbearbeitet.",
+        "Der Vorgang liegt unbearbeitet im System des Netzbetreibers.",
+        "Es muss von unserer Seite nichts neu gesendet werden."
+      ],
+      "likely_diagnosis": "Anmeldung liegt unbearbeitet beim NB → wird jetzt in Bearbeitung genommen, Vorgangsnummer notieren.",
+      "next_steps": [
+        "Bestätigen lassen, dass die Anmeldung angekommen und korrekt ist.",
+        "Klären, dass nichts neu gesendet werden muss.",
+        "Vorgangsnummer entgegennehmen und ziffernweise zurücklesen."
+      ],
+      "talking_points": [
+        "Wir haben am {datum} die Netzanmeldung geschickt, Eingangsbestätigung erhalten, aber seitdem keine Anmeldebestätigung — die Frist ist abgelaufen.",
+        "Heißt das, von unserer Seite muss nichts neu geschickt werden?",
+        "Dürfte ich die Vorgangsnummer haben? Ich lese kurz zurück, um sicherzugehen."
+      ],
+      "next_action": "log_and_wait"
+    },
+    {
+      "id": "MK03",
+      "symptom_keys": [
+        "malo passt nicht",
+        "keine eindeutige malo",
+        "falsche malo",
+        "mehrere lieferstellen",
+        "adresse nicht eindeutig",
+        "malo-ident",
+        "maluident"
+      ],
+      "symptom": "Vorliegende MaLo passt nicht zur Adresse / keine eindeutige MaLo.",
+      "hypotheses": [
+        "Das Gebäude hat mehrere Lieferstellen, daher ist die Adresse allein nicht eindeutig.",
+        "Die Zählernummer des Kunden disambiguiert die korrekte Marktlokation."
+      ],
+      "likely_diagnosis": "Zählernummer disambiguiert → korrekte MaLo wird genannt und zurückgelesen.",
+      "next_steps": [
+        "Die Zählernummer des Kunden ziffernweise ansagen.",
+        "Die korrekte MaLo entgegennehmen und ziffernweise zurücklesen.",
+        "Netzanmeldung gegen die korrigierte MaLo neu senden."
+      ],
+      "talking_points": [
+        "Die Adresse allein ist nicht eindeutig, das Haus hat mehrere Lieferstellen. Ich habe aber die Zählernummer: ich sage sie Ziffer für Ziffer an.",
+        "Darf ich die korrekte MaLo kurz zurücklesen, um sicherzugehen?",
+        "Wunderbar, dann melden wir den Kunden mit dieser Marktlokation neu an."
+      ],
+      "next_action": "write_malo"
+    },
+    {
+      "id": "MK04",
+      "symptom_keys": [
+        "zaehler ausgebaut",
+        "ausbau",
+        "kein zaehler",
+        "zaehlerausbau"
+      ],
+      "symptom": "Der Zähler hinter dem Anschluss ist ausgebaut.",
+      "hypotheses": [
+        "Wenn der Zähler hinter der MaLo ausgebaut ist, ist diese MaLo effektiv tot.",
+        "Es wurde (noch) kein neuer Zähler eingebaut."
+      ],
+      "likely_diagnosis": "Zähler ausgebaut → MaLo tot → neue Anlage / Klärung beim Kunden nötig.",
+      "next_steps": [
+        "Ausbaudatum erfragen.",
+        "Klären, ob ein neuer Zähler eingebaut wurde.",
+        "Falls nein: zurück zum Kunden, neue Anlage anstoßen."
+      ],
+      "talking_points": [
+        "Der Zähler ist ausgebaut — seit wann? Wurde schon ein neuer eingebaut?",
+        "Das ist eine wichtige Information. Dann klären wir das mit dem Kunden."
+      ],
+      "next_action": "email_customer"
+    },
+    {
+      "id": "MK05",
+      "symptom_keys": [
+        "siedlungsanlage",
+        "keine malo zum zaehler",
+        "keine malo",
+        "nur messlokation",
+        "zuarbeit",
+        "fachbereich",
+        "ergebnisoffen",
+        "rueckmeldung"
+      ],
+      "symptom": "Siedlungsanlage / keine eindeutige MaLo zum Zähler auffindbar.",
+      "hypotheses": [
+        "Es liegt nur eine Messlokation, aber keine vergebene MaLo zur Zählernummer vor.",
+        "Es handelt sich um eine Siedlungsanlage; der Fall ist komplex.",
+        "Der Vorgang läuft bereits intern (Zuarbeit an einen Fachbereich); ein weiterer Fachbereich muss einbezogen werden."
+      ],
+      "likely_diagnosis": "Komplexer Klärfall (Siedlungsanlage, keine MaLo zum Zähler) → intern eskaliert, ergebnisoffen, Vorgangsnummer notieren und auf Rückmeldung warten.",
+      "next_steps": [
+        "Geduldig durch Suche und Warteschleife begleiten, nicht über den Clerk reden.",
+        "Vorgangsnummer ziffernweise entgegennehmen und zurücklesen.",
+        "Zugesagte Rückmeldung (z.B. Anfang nächster Woche) protokollieren und abwarten.",
+        "Keinen sauberen Abschluss / keine MaLo vortäuschen, die man nicht erhalten hat."
+      ],
+      "talking_points": [
+        "Das ist ein interessanter Fall, ich nehme mir das so auf. Lassen Sie sich ruhig Zeit beim Nachschauen.",
+        "Dürfte ich die Vorgangsnummer haben, unter der der Fall bearbeitet wird? Ich lese sie kurz zurück.",
+        "Verstanden, dann warten wir auf Ihre Rückmeldung Anfang nächster Woche. Vielen Dank!"
+      ],
+      "next_action": "log_and_wait"
+    }
+  ],
+  "glossary": {
+    "MaLo": "Marktlokation / MaLo-ID: die offizielle 11-stellige Kennung des Lieferpunkts. Das ist die 'Fallnummer', die man am Telefon vorliest.",
+    "Marktlokation": "Der Lieferpunkt, an dem Strom geliefert wird, eindeutig über die 11-stellige MaLo-ID identifiziert.",
+    "Zähler": "Der physische Zähler (die Metallbox an der Wand). Hat eine Seriennummer (Zählernummer) in anderem Format als die MaLo. Kann getauscht oder ausgebaut werden.",
+    "Lieferstelle": "Die Lieferadresse, an die der Strom geht. Der Sachbearbeiter findet damit den Fall.",
+    "Netzanmeldung": "Die Anmeldung, die der Lieferant an den Netzbetreiber schickt, um die Belieferung des Kunden zu starten. Das ist das, was klemmt.",
+    "Lieferantenwechsel": "Der Kunde wechselt den Stromlieferanten (zu Nomos). Im Telefonmenü meist die richtige Option.",
+    "Marktlokation nimmt nicht teil": "'Diese Marktlokation nimmt nicht teil' — die Netzanmeldung wurde abgelehnt. Grund herausfinden.",
+    "APERAK": "Die automatische Empfangs-/Ablehnungsquittung. Ein APERAK ohne Anmeldebestätigung heißt: die Bearbeitung stockt.",
+    "Baustromzähler": "Ein temporärer Baustellen-Zähler. Wird nach Fertigstellung ausgebaut — dann braucht der Anschluss eine komplett neue Einrichtung.",
+    "Zähler ausgebaut": "'Zähler ausgebaut' — wenn der Zähler hinter der MaLo ausgebaut ist, ist diese MaLo effektiv tot.",
+    "neue Anlage": "Eine neue Installation/ein neuer Anschluss muss angelegt werden. Oft der eigentliche nächste Schritt.",
+    "Klärfall": "Ein Klärfall: zur manuellen Bearbeitung markiert (nicht mehr automatisiert).",
+    "Vorgangsnummer": "Eine Ticket-/Referenznummer. Schön zu bekommen, aber nicht immer der eigentliche Erfolg — der ist Diagnose + nächster Schritt."
+  }
+}

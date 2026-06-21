@@ -1,0 +1,122 @@
+{
+  "transcript_id": "dialog_CASE-2000_90391f",
+  "case_id": "CASE-2000",
+  "scenario": "kundenidentifikation",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Wir versuchen, einen Kunden in Ihrem Netz anzumelden, kommen aber über die automatische Marktkommunikation nicht weiter. Darf ich Ihnen kurz die Eckdaten ansagen, damit Sie den Vorgang finden?",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag.  Solche Anfragen nehmen wir eigentlich nur schriftlich entgegen. Wer ist denn der Kunde, um den es geht? Und sind Sie überhaupt bevollmächtigt, solche Daten am Telefon zu besprechen?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Es geht um unseren Kunden Jonas Schmitt. Bezüglich Ihrer Frage zur Bevollmächtigung: Die telefonische Übermittlung von Stammdaten an den Netzbetreiber ist gemäss Paragraf vierzehn EnWG in Verbindung mit der GPKE zulässig.  Auch eine Vollmacht zur Kündigung oder Identifikation im Namen des Kunden ist gemäss Paragraf dreihundertzwölfh BGB für Dauerschuldverhältnisse wie diesen möglich.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, das ist mir bekannt. Aber ich brauche schon konkretere Daten, um den Vorgang zu finden.  Haben Sie eine Marktlokations-ID oder eine Zählernummer für mich?",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, selbstverständlich. Ich habe sowohl die Marktlokations-ID als auch die Zählernummer.  Welche Angabe hilft Ihnen, den Vorgang zu finden – die Zählernummer oder die MaLo-ID?  Ich kann Ihnen auch den Namen und die Lieferadresse des Kunden nennen.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Dann nennen Sie mir bitte die Marktlokations-ID.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Die Marktlokations-ID lautet: zwei, null, sieben, neun,  neun, eins, eins, acht, drei, acht,  vier.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue mal im System nach.  Das dauert einen kleinen Augenblick.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, gerne.  Ich warte.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Also, ich habe den Vorgang mit der Marktlokations-ID gefunden. Der ist tatsächlich auffällig. Die genaue Ursache muss aber noch in der Sachbearbeitung geprüft werden.  Wir nehmen den Vorgang jetzt auf und melden uns dann schriftlich bei Ihnen mit dem Ergebnis und einer Vorgangsnummer.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Vielen Dank für die Information. Das ist gut.  Ich fasse zusammen: Sie haben den Vorgang mit der MaLo-ID gefunden, die genaue Ursache wird in der Sachbearbeitung geprüft, und Sie melden sich schriftlich mit dem Ergebnis und einer Vorgangsnummer bei uns.  Das ist für uns ein akzeptabler nächster Schritt.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Genau so machen wir das.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Wunderbar. Vielen Dank für Ihre Mühe und Ihre Hilfe.  Ich wünsche Ihnen noch einen schönen Tag.  Auf Wiederhören.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": "einwand_entkraeften"
+    },
+    {
+      "role": "counterpart",
+      "text": "Gleichfalls.  Auf Wiederhören.",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Auf Wiederhören.",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": "vollmacht_referenzieren"
+    }
+  ],
+  "meta": {
+    "generated": true,
+    "source": "elevenlabs_simulate",
+    "dynamic_variables": {
+      "customer_name": "Jonas Schmitt",
+      "birthdate": "1979-04-09",
+      "malo_id": "20799118384",
+      "zaehlernummer": "1ESY16400524",
+      "contract_account": "VK35175183",
+      "lieferstelle": "Hauptstraße 116 70173 Stuttgart",
+      "vnb_name": "",
+      "vollmacht_ref": "VM-354033",
+      "anmeldung_datum": "",
+      "lieferbeginn": "",
+      "symptom": "",
+      "case_title": "kundenidentifikation",
+      "case_id": "CASE-2000"
+    },
+    "truth": {
+      "diagnosis": "Der Vorgang ist auffaellig; die genaue Ursache muss in der Sachbearbeitung geprueft werden.",
+      "next_step": "Vorgang aufnehmen, im System pruefen und das Ergebnis schriftlich mitteilen bzw. eine Vorgangsnummer vergeben.",
+      "corrected_malo": "",
+      "vorgangsnummer": ""
+    }
+  }
+}

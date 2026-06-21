@@ -1,0 +1,92 @@
+{
+  "transcript_id": "altlieferant_kooperativ_1",
+  "case_id": null,
+  "scenario": "altlieferant_kooperativ",
+  "turns": [
+    {
+      "role": "counterpart",
+      "text": "Willkommen bei der Rheinland Netz AG. Für Fragen zum Lieferantenwechsel drücken Sie die 2.",
+      "state_id": "IVR_MENU",
+      "move_type": null,
+      "ts": 0.0
+    },
+    {
+      "role": "agent",
+      "text": "[drückt die Taste 2 auf dem Tastenfeld]",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken",
+      "ts": 6.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag, Sie sprechen mit Sandra Jerke.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null,
+      "ts": 13.0
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Es geht um einen Lieferantenwechsel. Unser Kunde möchte zu uns wechseln, ich möchte die Marktlokation kurz bestätigen lassen.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen",
+      "ts": 19.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Verstehe, welche Daten haben Sie?",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null,
+      "ts": 26.0
+    },
+    {
+      "role": "agent",
+      "text": "Die Lieferstelle ist Musterweg 28a in Leipzig-Plagwitz, die Zählernummer eins, E, S, Y, drei, vier, neun, acht, vier, eins, null, drei, fünf, sieben.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "fakten_anbieten",
+      "ts": 32.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment... ja, Adresse und Zähler stimmen, ich habe die Marktlokation.",
+      "state_id": "DIAGNOSE",
+      "move_type": null,
+      "ts": 39.0
+    },
+    {
+      "role": "agent",
+      "text": "Wunderbar. Können Sie mir den Wechsel zum nächsten Monatsersten bestätigen?",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "bestaetigung_bitten",
+      "ts": 45.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, das bestätige ich. Ich schicke Ihnen die Bestätigung auch per Mail.",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": null,
+      "ts": 52.0
+    },
+    {
+      "role": "agent",
+      "text": "Herzlichen Dank, schönen Tag noch, Tschüss!",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": "mail_zusagen",
+      "ts": 58.5
+    },
+    {
+      "role": "counterpart",
+      "text": "Tschüss.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null,
+      "ts": 65.0
+    }
+  ],
+  "meta": {
+    "synthetic": true,
+    "derived_from": "nomos-recordings",
+    "expected_outcome": "bestaetigt",
+    "expected_next_action": "none",
+    "generator": "template",
+    "demo_only": true
+  }
+}

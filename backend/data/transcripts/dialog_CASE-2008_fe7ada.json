@@ -1,0 +1,140 @@
+{
+  "transcript_id": "dialog_CASE-2008_fe7ada",
+  "case_id": "CASE-2008",
+  "scenario": "kundenidentifikation",
+  "turns": [
+    {
+      "role": "system",
+      "phase": "dialing",
+      "text": "Verbindung wird aufgebaut … es klingelt am anderen Ende …"
+    },
+    {
+      "role": "system",
+      "phase": "menu",
+      "text": "Willkommen bei dem Netzbetreiber. Für Marktpartner-Anliegen bleiben Sie bitte dran — Sie werden mit der nächsten freien Sachbearbeitung verbunden."
+    },
+    {
+      "role": "system",
+      "phase": "connect",
+      "text": "Sie werden jetzt verbunden …"
+    },
+    {
+      "role": "agent",
+      "text": "Ich drücke jetzt die Taste für Lieferantenwechsel, um Sie zu einem Sachbearbeiter weiterzuleiten.",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Netzbetreiber-Marktkommunikation, guten Tag. Worum geht es denn?",
+      "state_id": "IVR_MENU",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, ich rufe im Auftrag unseres Kunden David Schneider an – es geht um einen Lieferantenwechsel und ich benötige Ihre Unterstützung bei der Klärung einiger Daten.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, moment – Sie sind ja ein automatisiertes System, nicht wahr? Bevor wir weitermachen: Darf ich das Gespräch protokollieren und dokumentieren?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, das ist völlig in Ordnung – ich bin tatsächlich ein KI-gestützter Sachbearbeiter im Auftrag unseres Kunden, und selbstverständlich können Sie das Gespräch dokumentieren.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Von mir aus, fahren Sie fort. Aber vorher brauch ich natürlich die Kundendaten – Lieferantenwechsel nehmen wir nur schriftlich entgegen, das ist eigentlich Standard.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Verstanden – unser Kunde möchte zu einem neuen Lieferanten wechseln, und im Zuge dessen sind einige Daten unklar geworden, die ich gerne mit Ihnen klären möchte, damit der Wechsel reibungslos ablaufen kann.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, ja, aber ich brauche erst mal die Marktlokation oder die Zählernummer von Ihrem Kunden – sonst kann ich im System gar nichts nachschauen.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Gerne – der Kundenname ist David Schneider, und ich nenne Ihnen jetzt die Marktlokation Ziffer für Ziffer: 6, 5, 7, 4, 4, 4, 3, 1, 3, 5, 1.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue mal im System nach... sechzig … fünf … sieben … vier … vier … vier … drei … eins … drei … fünf … eins, habe ich das richtig?",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, das stimmt – nach den Standardvorgaben der Bundesnetzagentur muss für einen wirksamen Lieferantenwechsel eine schriftliche Vollmacht in Textform vorliegen und die Lieferstelle eindeutig identifiziert sein, das ist die Rechtsgrundlage dafür.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, ja, die Marktlokation hab ich gefunden – aber jetzt brauch ich von Ihnen erst mal eine schriftliche Vollmacht von Ihrem Kunden, bevor ich hier irgendwas weiterleiten kann.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Verstanden – ich werde die schriftliche Vollmacht von Herrn Schneider unverzüglich einreichen, und Sie prüfen dann im System durch und teilen uns die Vorgangsnummer schriftlich mit, richtig?",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "bestaetigung_bitten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, genau – sobald die Vollmacht hier ankommt, schaue ich mir das durch und gebe Ihnen eine Vorgangsnummer, die können Sie dann weiterverfolgen.",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Sehr gerne – ich schicke Ihnen die schriftliche Vollmacht von Herrn Schneider per E-Mail zu, zusammen mit einer Zusammenfassung der besprochenen Daten und der Marktlokation.",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": "mail_zusagen"
+    }
+  ],
+  "meta": {
+    "generated": true,
+    "source": "core_engine",
+    "haerte": "mittel",
+    "dynamic_variables": {
+      "customer_name": "David Schneider",
+      "birthdate": "1960-06-18",
+      "malo_id": "65744431351",
+      "zaehlernummer": "1ESY52047116",
+      "contract_account": "VK19956046",
+      "lieferstelle": "Am Mühlbach 62b 04109 Leipzig",
+      "vnb_name": "",
+      "vollmacht_ref": "VM-472126",
+      "anmeldung_datum": "",
+      "lieferbeginn": "",
+      "symptom": "",
+      "case_title": "kundenidentifikation",
+      "case_id": "CASE-2008",
+      "melo_id": "DE8233749894134352408240084271094",
+      "marktpartner_id": "9826916697848"
+    },
+    "truth": {
+      "diagnosis": "Der Vorgang ist auffällig; die genaue Ursache muss in der Sachbearbeitung geprüft werden.",
+      "next_step": "Vorgang aufnehmen, im System prüfen und das Ergebnis schriftlich mitteilen bzw. eine Vorgangsnummer vergeben.",
+      "corrected_malo": "",
+      "vorgangsnummer": ""
+    }
+  }
+}

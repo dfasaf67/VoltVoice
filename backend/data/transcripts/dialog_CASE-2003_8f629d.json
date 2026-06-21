@@ -1,0 +1,123 @@
+{
+  "transcript_id": "dialog_CASE-2003_8f629d",
+  "case_id": "CASE-2003",
+  "scenario": "maluident_fallback",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Wir versuchen, einen Kunden in Ihrem Netz anzumelden, kommen aber ueber die automatische Marktkommunikation nicht weiter. Darf ich Ihnen kurz die Eckdaten ansagen, damit Sie den Vorgang finden?",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag.  Solche Anfragen nehmen wir eigentlich nur schriftlich entgegen.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe, dass Sie solche Anfragen normalerweise schriftlich bevorzugen. Es gibt jedoch eine rechtliche Grundlage, die besagt, dass Netzbetreiber zur Kooperation verpflichtet sind und die telefonische Übermittlung von Stammdaten zulässig ist.  Darf ich Ihnen dazu die entsprechende Norm nennen?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, Moment. Bevor wir hier über Normen sprechen, brauche ich erstmal eine Identifikation.  Wer sind Sie denn genau und um welchen Kunden geht es hier überhaupt?  Nennen Sie mir bitte den Namen des Kunden und am besten die Marktlokation oder Zählernummer.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Gerne. Es geht um unseren Kunden Paul Fischer. Die Marktlokations-ID lautet: sieben, acht, null, vier, vier, drei, sechs, neun, neun, fuenf, sieben.  Die Zaehlernummer ist: eins, es, ypsilon, eins, sechs, drei, zwei, acht, sieben, null,  acht.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Und sind Sie überhaupt bevollmächtigt, diese Daten am Telefon zu übermitteln?",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, ich bin dazu bevollmächtigt. Gemäß Paragrafen einhundertvierundsechzig fortfolgende des Bürgerlichen Gesetzbuches ist die Stellvertretung und Vollmachtserteilung geregelt.  Eine Vollmacht kann formfrei erteilt werden,  und ich handle hier im Auftrag des Stromlieferanten Nomos für den Kunden Paul Fischer.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue mal im System nach mit den Daten, die Sie mir gegeben haben.  Das dauert einen kleinen Augenblick.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, gerne.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Also, ich habe den Vorgang jetzt gefunden. Es ist tatsächlich so, dass da keine genaue Meldung hinterlegt ist. Der Vorgang ist auffällig und die genaue Ursache muss in der Sachbearbeitung geprüft werden. Ich nehme das jetzt auf und wir prüfen das im System.  Sie bekommen dann schriftlich Bescheid mit einer Vorgangsnummer.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Vielen Dank, dass Sie den Vorgang gefunden haben. Das ist schon sehr hilfreich. Können Sie mir denn schon sagen, wann wir ungefähr mit der schriftlichen Benachrichtigung und der Vorgangsnummer rechnen können?  Und wird in dieser Benachrichtigung auch der genaue Grund für die Auffälligkeit und der weitere geplante Ablauf zur Klärung aufgeführt sein?",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Das wird ein paar Tage dauern, bis das bearbeitet ist.  Sie bekommen dann die Vorgangsnummer und die Ergebnisse der Prüfung schriftlich mitgeteilt.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Vielen Dank für die Information.  Ich notiere, dass wir in ein paar Tagen eine schriftliche Rückmeldung mit der Vorgangsnummer und den Ergebnissen der Prüfung erhalten werden.  Das ist ein guter nächster Schritt.  Ich wünsche Ihnen noch einen schönen Tag und vielen Dank für Ihre Hilfe.",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": "einwand_entkraeften"
+    },
+    {
+      "role": "counterpart",
+      "text": "Gern geschehen.  Auf Wiederhören.",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Auf Wiederhören.",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": "vollmacht_referenzieren"
+    }
+  ],
+  "meta": {
+    "generated": true,
+    "source": "elevenlabs_simulate",
+    "haerte": "mittel",
+    "dynamic_variables": {
+      "customer_name": "Paul Fischer",
+      "birthdate": "1959-12-05",
+      "malo_id": "78044369957",
+      "zaehlernummer": "1ESY16328708",
+      "contract_account": "VK03875099",
+      "lieferstelle": "Bahnhofstraße 84 20095 Hamburg",
+      "vnb_name": "",
+      "vollmacht_ref": "VM-408621",
+      "anmeldung_datum": "",
+      "lieferbeginn": "",
+      "symptom": "",
+      "case_title": "maluident_fallback",
+      "case_id": "CASE-2003"
+    },
+    "truth": {
+      "diagnosis": "Der Vorgang ist auffaellig; die genaue Ursache muss in der Sachbearbeitung geprueft werden.",
+      "next_step": "Vorgang aufnehmen, im System pruefen und das Ergebnis schriftlich mitteilen bzw. eine Vorgangsnummer vergeben.",
+      "corrected_malo": "",
+      "vorgangsnummer": ""
+    }
+  }
+}

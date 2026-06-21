@@ -1,0 +1,591 @@
+{
+  "nodes": [
+    {
+      "id": "IVR_MENU",
+      "label": "IVR-Menü (Taste drücken)",
+      "type": "entry",
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "ABSCHLUSS_ERFOLG",
+      "label": "Abschluss (Erfolg)",
+      "type": "terminal",
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "ESKALATION_MENSCH",
+      "label": "Eskalation Mensch",
+      "type": "terminal",
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "MUSTER_EINWAND_ZUSTAENDIGKEIT",
+      "label": "Nicht zuständig",
+      "tooltip": "Einwand: zustaendigkeit",
+      "type": "muster",
+      "kind": "einwand",
+      "einwand_typ": "zustaendigkeit",
+      "move": "MaLo und Fehlercode transparent ansagen, um technische Klärung zu provozieren",
+      "support": 19,
+      "outcome_dist": {
+        "korrigiert": 8,
+        "eskaliert": 5,
+        "offen": 4,
+        "bestaetigt": 1,
+        "bestätigt": 1
+      },
+      "lifecycle": "alive",
+      "origin": "induced",
+      "examples": [
+        {
+          "transcript_id": "bounced_marktlokation_0",
+          "snippet": "Der Zähler dazu ist laut meinem System am 16. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden.",
+          "was_wirkte": "Klare Schilderung des Ablehnungsgrunds durch den Agenten ermöglichte der Gegenseite, sofort die Ursache zu identifizieren",
+          "outcome": "korrigiert"
+        },
+        {
+          "transcript_id": "bounced_marktlokation_1",
+          "snippet": "Aber der Zähler dazu ist laut meinem System am 27. April ausgebaut worden. Das war nämlich ein Baustromzähler. Da muss eine komplett neue Anlage angelegt werden, auf die alte MaLo können Sie nichts mehr anmelden.",
+          "was_wirkte": "Präzise Durchgabe der MaLo ermöglichte der Gegenseite, sofort den technischen Hintergrund (ausgebauter Baustromzähler) zu erkennen.",
+          "outcome": "korrigiert"
+        }
+      ]
+    },
+    {
+      "id": "MUSTER_EINWAND_VOLLMACHT",
+      "label": "Vollmacht verlangt",
+      "tooltip": "Einwand: vollmacht",
+      "type": "muster",
+      "kind": "einwand",
+      "einwand_typ": "vollmacht",
+      "move": "Vollmacht proaktiv in Textform mit Referenz anbieten und sofortigen Versand zusagen",
+      "support": 10,
+      "outcome_dist": {
+        "offen": 6,
+        "bestaetigt": 2,
+        "bestätigt": 2
+      },
+      "lifecycle": "alive",
+      "origin": "induced",
+      "examples": [
+        {
+          "transcript_id": "altlieferant_vollmacht_0",
+          "snippet": "Nach § 174 BGB müsste ich sie sonst zurückweisen. Reichen Sie die Urkunde nach.",
+          "was_wirkte": "Juristisch korrekte Formbezeichnung (§ 126b BGB Textform) und konkrete Referenznummer reduzierten Prüfaufwand; sofortiges Senden signalisierte Kooperationsbereitschaft.",
+          "outcome": "offen"
+        },
+        {
+          "transcript_id": "dialog_CASE-2000_18ef46",
+          "snippet": "Haben Sie denn eine schriftliche Vollmacht von Herrn Schmitt, dass Sie in seinem Namen anrufen dürfen? — Ja, selbstverständlich — ich habe die schriftliche Vollmacht vorliegen, die Referenznummer lautet: null-null-null-eins-zwei-drei-vier-fünf.",
+          "was_wirkte": "Sofortige Nennung der Vollmacht-Referenznummer und der Marktlokation auf Nachfrage — kein Zögern, keine Ausflüchte.",
+          "outcome": "bestaetigt"
+        }
+      ]
+    },
+    {
+      "id": "MUSTER_EINWAND_IDENTITAET_UNKLAR",
+      "label": "Identität unklar",
+      "tooltip": "Einwand: identitaet_unklar",
+      "type": "muster",
+      "kind": "einwand",
+      "einwand_typ": "identitaet_unklar",
+      "move": "Zählernummer als alternative Identifikation anbieten, wenn Adresse nicht eindeutig ist",
+      "support": 7,
+      "outcome_dist": {
+        "korrigiert": 7
+      },
+      "lifecycle": "alive",
+      "origin": "induced",
+      "examples": [
+        {
+          "transcript_id": "wrong_malo_0",
+          "snippet": "Das Haus hat mehrere Lieferstellen, deshalb ist die Adresse allein nicht eindeutig. Ich habe aber die Zählernummer des Kunden: eins, E, S, Y, drei, null, neun, fünf, acht, acht, fünf, fünf, zwei, fünf.",
+          "was_wirkte": "Zählernummer als eindeutigen Beleg parallel zur Adresse liefern, damit die Gegenseite die richtige Marktlokation finden kann.",
+          "outcome": "korrigiert"
+        },
+        {
+          "transcript_id": "wrong_malo_1",
+          "snippet": "Darf ich kurz zurücklesen: sechs, drei, vier, acht, eins, sechs, neun, eins, sechs, null, zwei? — Genau, die ist richtig.",
+          "was_wirkte": "Die Zählernummer ermöglichte eine eindeutige Zuordnung, obwohl die Adresse allein mehrdeutig war",
+          "outcome": "korrigiert"
+        }
+      ]
+    },
+    {
+      "id": "MUSTER_SIT_NETZANMELDUNG_WURDE",
+      "label": "Netzanmeldung wurde…",
+      "tooltip": "Netzanmeldung wurde eingereicht und bestätigt, blieb aber unbearbeitet liegen – Frist bereits abgelaufen.",
+      "type": "muster",
+      "kind": "situation",
+      "einwand_typ": "keiner",
+      "move": "MaLo und Lieferadresse proaktiv nennen, bevor nachgefragt wird",
+      "support": 5,
+      "outcome_dist": {
+        "bestaetigt": 3,
+        "bestätigt": 2
+      },
+      "lifecycle": "alive",
+      "origin": "induced",
+      "examples": [
+        {
+          "transcript_id": "silent_aperak_1",
+          "snippet": "Die ist nur leider noch nicht weiterbearbeitet worden, die liegt hier einfach noch. Ich nehme sie jetzt direkt in die Bearbeitung.",
+          "was_wirkte": "Vollständige Vorbereitung (MaLo, Adresse, Fristbezug) ermöglichte der Gegenseite sofortiges Finden und Direkt-Weiterbearbeitung ohne Rückfragen.",
+          "outcome": "bestaetigt"
+        },
+        {
+          "transcript_id": "silent_aperak_2",
+          "snippet": "Ja, ich sehe die Anmeldung, die ist bei uns angekommen und ist auch in Ordnung. Die ist nur leider noch nicht weiterbearbeitet worden, die liegt hier einfach noch.",
+          "was_wirkte": "Proaktives Anbieten der MaLo und Lieferantenadresse ermöglichte sofortige Identifikation; der Verweis auf Eingangsbestätigung und Fristablauf erzeugte leichten Druck ohne Konfrontation.",
+          "outcome": "bestätigt"
+        }
+      ]
+    },
+    {
+      "id": "MUSTER_SIT_KI_AGENT_RUFT_NETZBETREIBER_AN",
+      "label": "KI-Agent ruft Netzbetreiber an",
+      "tooltip": "KI-Agent ruft Netzbetreiber an, um Lieferantenwechsel für Kunden zu bestätigen, und hat kooperativen Gesprächspartner",
+      "type": "muster",
+      "kind": "situation",
+      "einwand_typ": "keiner",
+      "move": "Zählernummer und Adresse proaktiv und vollständig nennen, bevor der Gegenseite Rückfragen einfallen",
+      "support": 3,
+      "outcome_dist": {
+        "bestaetigt": 1,
+        "bestätigt": 2
+      },
+      "lifecycle": "alive",
+      "origin": "induced",
+      "examples": [
+        {
+          "transcript_id": "altlieferant_kooperativ_0",
+          "snippet": "Moment... ja, Adresse und Zähler stimmen, ich habe die Marktlokation.",
+          "was_wirkte": "Vollständige und korrekte Daten (Adresse + Zählernummer) in einem Satz liefern – kein Nachfragen nötig",
+          "outcome": "bestaetigt"
+        },
+        {
+          "transcript_id": "altlieferant_kooperativ_2",
+          "snippet": "Die Lieferstelle ist Musterstraße 4 in Hamburg-Altona, die Zählernummer eins, E, S, Y, drei, sieben, neun, vier, acht, eins, neun, vier, eins, fünf.",
+          "was_wirkte": "Vollständige Datenlieferung ohne Nachfragen ermöglichte schnelle Bestätigung",
+          "outcome": "bestätigt"
+        }
+      ]
+    },
+    {
+      "id": "MUSTER_EINWAND_NUR_SCHRIFTLICH",
+      "label": "Nur schriftlich",
+      "tooltip": "Einwand: nur_schriftlich",
+      "type": "muster",
+      "kind": "einwand",
+      "einwand_typ": "nur_schriftlich",
+      "move": "Juristische Grundlage zitieren, um Schriftform-Einwand zu überwinden",
+      "support": 4,
+      "outcome_dist": {
+        "bestaetigt": 2,
+        "bestätigt": 2
+      },
+      "lifecycle": "alive",
+      "origin": "induced",
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2000_90391f",
+          "snippet": "Die telefonische Übermittlung von Stammdaten an den Netzbetreiber ist gemäss Paragraf vierzehn EnWG in Verbindung mit der GPKE zulässig.",
+          "was_wirkte": "Konkrete Rechtsbelege (§14 EnWG, GPKE, §312b BGB) legitimierten telefonische Datenübermittlung, gefolgt von sofortiger MaLo-ID-Bereitstellung",
+          "outcome": "bestaetigt"
+        },
+        {
+          "transcript_id": "dialog_CASE-2003_8f629d",
+          "snippet": "Gemäß Paragrafen einhundertvierundsechzig fortfolgende des Bürgerlichen Gesetzbuches ist die Stellvertretung und Vollmachtserteilung geregelt. Eine Vollmacht kann formfrei erteilt werden.",
+          "was_wirkte": "Rechtliche Grundlage (BGB §164 ff.) für formlose Stellvertretung benennen – das entkräftete das Schriftformerfordernis und legitimierte die telefonische Datenübermittlung.",
+          "outcome": "bestaetigt"
+        }
+      ]
+    },
+    {
+      "id": "MUSTER_MOVE_FREE_TRANSPARENTE_KI_DEKLARATION",
+      "label": "Transparente KI-Deklaration…",
+      "tooltip": "Move: Transparente KI-Deklaration und vollständige Kundenidentifikation in einem Zug",
+      "type": "muster",
+      "kind": "move",
+      "einwand_typ": "keiner",
+      "move": "Transparente KI-Deklaration und vollständige Kundenidentifikation in einem Zug",
+      "support": 1,
+      "outcome_dist": {
+        "bestaetigt": 1
+      },
+      "lifecycle": "alive",
+      "origin": "induced",
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-2000_5baf9f",
+          "snippet": "Da ist tatsächlich etwas Auffälliges hinterlegt, das muss ich mir genauer anschauen. Ich nehme den Vorgang auf und melde mich schriftlich mit einer Vorgangsnummer.",
+          "was_wirkte": "Proaktive Transparenz über die KI-Natur gepaart mit sofortiger, lückenloser Marktlokationsangabe schaffte Vertrauen und ließ keine Raum für Rückfragen zur Legitimation.",
+          "outcome": "bestaetigt"
+        }
+      ]
+    },
+    {
+      "id": "MUSTER_MOVE_FREE_KORRIGIERTE_MARKTLOKATIONS_ID",
+      "label": "Korrigierte Marktlokations-ID…",
+      "tooltip": "Move: Korrigierte Marktlokations-ID aktiv zurücklesen und bestätigen lassen",
+      "type": "muster",
+      "kind": "move",
+      "einwand_typ": "keiner",
+      "move": "Korrigierte Marktlokations-ID aktiv zurücklesen und bestätigen lassen",
+      "support": 1,
+      "outcome_dist": {
+        "korrigiert": 1
+      },
+      "lifecycle": "alive",
+      "origin": "induced",
+      "examples": [
+        {
+          "transcript_id": "dialog_CASE-A_f6db70",
+          "snippet": "Moment, die Marktlokation 50312478901 ist mir für diesen Fall nicht bekannt. Die korrekte Marktlokation lautet 56412962751.",
+          "was_wirkte": "Professionelles Rücklesen der korrigierten ID demonstrierte Sorgfalt und ermöglichte reibungslose Weiterverfolgung",
+          "outcome": "korrigiert"
+        }
+      ]
+    },
+    {
+      "id": "MUSTER_MOVE_FREE_DIREKTE_PROBLEMBENENNUNG_MIT",
+      "label": "Direkte Problembenennung mit…",
+      "tooltip": "Move: Direkte Problembenennung mit Fachbegriff (MaLo) ohne Umschweife",
+      "type": "muster",
+      "kind": "move",
+      "einwand_typ": "keiner",
+      "move": "Direkte Problembenennung mit Fachbegriff (MaLo) ohne Umschweife",
+      "support": 1,
+      "outcome_dist": {
+        "offen": 1
+      },
+      "lifecycle": "alive",
+      "origin": "induced",
+      "examples": [
+        {
+          "transcript_id": "live_live_9aa03cc91781980126054",
+          "snippet": "Eine hängende Netzanmeldung, die MaLo passt nicht.",
+          "was_wirkte": "Sofortige Eingrenzung des Problems auf eine konkrete Marktlokation statt vager Anfrage",
+          "outcome": "offen"
+        }
+      ]
+    },
+    {
+      "id": "MUSTER_MOVE_FREE_UNTERBRECHUNG_ENTSCHULDIGEN",
+      "label": "Unterbrechung entschuldigen",
+      "tooltip": "Move: Unterbrechung entschuldigen, Gesprächsführung anpassen und dann Daten langsam wiederholen",
+      "type": "muster",
+      "kind": "move",
+      "einwand_typ": "keiner",
+      "move": "Unterbrechung entschuldigen, Gesprächsführung anpassen und dann Daten langsam wiederholen",
+      "support": 1,
+      "outcome_dist": {
+        "offen": 1
+      },
+      "lifecycle": "alive",
+      "origin": "induced",
+      "examples": [
+        {
+          "transcript_id": "live_live_faba61ac1781999155750",
+          "snippet": "Es tut mir leid, wenn ich Sie unterbrochen habe. Das war nicht meine Absicht. Ich werde darauf achten, Sie in Zukunft nicht mehr zu unterbrechen.",
+          "was_wirkte": "Entschuldigung ohne Ausrede, Versprechen zur Besserung und sofortige Wiederholung der Marktlokations-ID in gewünschtem Tempo",
+          "outcome": "offen"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "EIVR_MENU_MUSTER_EINWAND_ZUSTAENDIGKEIT",
+      "source": "IVR_MENU",
+      "target": "MUSTER_EINWAND_ZUSTAENDIGKEIT",
+      "type": "move",
+      "move_type": "MaLo und Fehlercode transparent ansagen, um technische Klärung zu provozieren",
+      "label": "MaLo Und Fehlercode Transparent Ansagen, Um Technische Klärung Zu Provozieren",
+      "alpha": 10.0,
+      "beta": 6.0,
+      "support": 19,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EMUSTER_EINWAND_ZUSTAENDIGKEIT_ABSCHLUSS_",
+      "source": "MUSTER_EINWAND_ZUSTAENDIGKEIT",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "MaLo und Fehlercode transparent ansagen, um technische Klärung zu provozieren",
+      "label": "Knackpunkt",
+      "alpha": 10.0,
+      "beta": 6.0,
+      "support": 19,
+      "knackpunkt": true,
+      "risk_ratio": 0.26,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EIVR_MENU_MUSTER_EINWAND_VOLLMACHT",
+      "source": "IVR_MENU",
+      "target": "MUSTER_EINWAND_VOLLMACHT",
+      "type": "move",
+      "move_type": "Vollmacht proaktiv in Textform mit Referenz anbieten und sofortigen Versand zusagen",
+      "label": "Vollmacht Proaktiv In Textform Mit Referenz Anbieten Und Sofortigen Versand Zusagen",
+      "alpha": 3.0,
+      "beta": 2.0,
+      "support": 10,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EMUSTER_EINWAND_VOLLMACHT_ABSCHLUSS_ERFOL",
+      "source": "MUSTER_EINWAND_VOLLMACHT",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "Vollmacht proaktiv in Textform mit Referenz anbieten und sofortigen Versand zusagen",
+      "label": "Vollmacht Proaktiv In Textform Mit Referenz Anbieten Und Sofortigen Versand Zusagen",
+      "alpha": 3.0,
+      "beta": 2.0,
+      "support": 10,
+      "knackpunkt": false,
+      "risk_ratio": 0.0,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EIVR_MENU_MUSTER_EINWAND_IDENTITAET_UNKLA",
+      "source": "IVR_MENU",
+      "target": "MUSTER_EINWAND_IDENTITAET_UNKLAR",
+      "type": "move",
+      "move_type": "Zählernummer als alternative Identifikation anbieten, wenn Adresse nicht eindeutig ist",
+      "label": "Zählernummer Als Alternative Identifikation Anbieten, Wenn Adresse Nicht Eindeutig Ist",
+      "alpha": 8.0,
+      "beta": 2.0,
+      "support": 7,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EMUSTER_EINWAND_IDENTITAET_UNKLAR_ABSCHLU",
+      "source": "MUSTER_EINWAND_IDENTITAET_UNKLAR",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "Zählernummer als alternative Identifikation anbieten, wenn Adresse nicht eindeutig ist",
+      "label": "Zählernummer Als Alternative Identifikation Anbieten, Wenn Adresse Nicht Eindeutig Ist",
+      "alpha": 8.0,
+      "beta": 2.0,
+      "support": 7,
+      "knackpunkt": false,
+      "risk_ratio": 0.0,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EIVR_MENU_MUSTER_SIT_NETZANMELDUNG_WURDE",
+      "source": "IVR_MENU",
+      "target": "MUSTER_SIT_NETZANMELDUNG_WURDE",
+      "type": "move",
+      "move_type": "MaLo und Lieferadresse proaktiv nennen, bevor nachgefragt wird",
+      "label": "MaLo Und Lieferadresse Proaktiv Nennen, Bevor Nachgefragt Wird",
+      "alpha": 4.0,
+      "beta": 2.0,
+      "support": 5,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EMUSTER_SIT_NETZANMELDUNG_WURDE_ABSCHLUSS",
+      "source": "MUSTER_SIT_NETZANMELDUNG_WURDE",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "MaLo und Lieferadresse proaktiv nennen, bevor nachgefragt wird",
+      "label": "MaLo Und Lieferadresse Proaktiv Nennen, Bevor Nachgefragt Wird",
+      "alpha": 4.0,
+      "beta": 2.0,
+      "support": 5,
+      "knackpunkt": false,
+      "risk_ratio": 0.0,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EIVR_MENU_MUSTER_SIT_KI_AGENT_RUFT_NETZBE",
+      "source": "IVR_MENU",
+      "target": "MUSTER_SIT_KI_AGENT_RUFT_NETZBETREIBER_AN",
+      "type": "move",
+      "move_type": "Zählernummer und Adresse proaktiv und vollständig nennen, bevor der Gegenseite Rückfragen einfallen",
+      "label": "Zählernummer Und Adresse Proaktiv Und Vollständig Nennen, Bevor Der Gegenseite Rückfragen Einfallen",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "support": 3,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EMUSTER_SIT_KI_AGENT_RUFT_NETZBETREIBER_A",
+      "source": "MUSTER_SIT_KI_AGENT_RUFT_NETZBETREIBER_AN",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "Zählernummer und Adresse proaktiv und vollständig nennen, bevor der Gegenseite Rückfragen einfallen",
+      "label": "Zählernummer Und Adresse Proaktiv Und Vollständig Nennen, Bevor Der Gegenseite Rückfragen Einfallen",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "support": 3,
+      "knackpunkt": false,
+      "risk_ratio": 0.0,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EIVR_MENU_MUSTER_EINWAND_NUR_SCHRIFTLICH",
+      "source": "IVR_MENU",
+      "target": "MUSTER_EINWAND_NUR_SCHRIFTLICH",
+      "type": "move",
+      "move_type": "Juristische Grundlage zitieren, um Schriftform-Einwand zu überwinden",
+      "label": "Juristische Grundlage Zitieren, Um Schriftform-Einwand Zu Überwinden",
+      "alpha": 3.0,
+      "beta": 2.0,
+      "support": 4,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EMUSTER_EINWAND_NUR_SCHRIFTLICH_ABSCHLUSS",
+      "source": "MUSTER_EINWAND_NUR_SCHRIFTLICH",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "Juristische Grundlage zitieren, um Schriftform-Einwand zu überwinden",
+      "label": "Juristische Grundlage Zitieren, Um Schriftform-Einwand Zu Überwinden",
+      "alpha": 3.0,
+      "beta": 2.0,
+      "support": 4,
+      "knackpunkt": false,
+      "risk_ratio": 0.0,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EIVR_MENU_MUSTER_MOVE_FREE_TRANSPARENTE_K",
+      "source": "IVR_MENU",
+      "target": "MUSTER_MOVE_FREE_TRANSPARENTE_KI_DEKLARATION",
+      "type": "move",
+      "move_type": "Transparente KI-Deklaration und vollständige Kundenidentifikation in einem Zug",
+      "label": "Transparente KI-Deklaration Und Vollständige Kundenidentifikation In Einem Zug",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "support": 1,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EMUSTER_MOVE_FREE_TRANSPARENTE_KI_DEKLARA",
+      "source": "MUSTER_MOVE_FREE_TRANSPARENTE_KI_DEKLARATION",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "Transparente KI-Deklaration und vollständige Kundenidentifikation in einem Zug",
+      "label": "Transparente KI-Deklaration Und Vollständige Kundenidentifikation In Einem Zug",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "support": 1,
+      "knackpunkt": false,
+      "risk_ratio": 0.0,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EIVR_MENU_MUSTER_MOVE_FREE_KORRIGIERTE_MA",
+      "source": "IVR_MENU",
+      "target": "MUSTER_MOVE_FREE_KORRIGIERTE_MARKTLOKATIONS_ID",
+      "type": "move",
+      "move_type": "Korrigierte Marktlokations-ID aktiv zurücklesen und bestätigen lassen",
+      "label": "Korrigierte Marktlokations-ID Aktiv Zurücklesen Und Bestätigen Lassen",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "support": 1,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EMUSTER_MOVE_FREE_KORRIGIERTE_MARKTLOKATI",
+      "source": "MUSTER_MOVE_FREE_KORRIGIERTE_MARKTLOKATIONS_ID",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "Korrigierte Marktlokations-ID aktiv zurücklesen und bestätigen lassen",
+      "label": "Korrigierte Marktlokations-ID Aktiv Zurücklesen Und Bestätigen Lassen",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "support": 1,
+      "knackpunkt": false,
+      "risk_ratio": 0.0,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EIVR_MENU_MUSTER_MOVE_FREE_DIREKTE_PROBLE",
+      "source": "IVR_MENU",
+      "target": "MUSTER_MOVE_FREE_DIREKTE_PROBLEMBENENNUNG_MIT",
+      "type": "move",
+      "move_type": "Direkte Problembenennung mit Fachbegriff (MaLo) ohne Umschweife",
+      "label": "Direkte Problembenennung Mit Fachbegriff (MaLo) Ohne Umschweife",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "support": 1,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EMUSTER_MOVE_FREE_DIREKTE_PROBLEMBENENNUN",
+      "source": "MUSTER_MOVE_FREE_DIREKTE_PROBLEMBENENNUNG_MIT",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "Direkte Problembenennung mit Fachbegriff (MaLo) ohne Umschweife",
+      "label": "Direkte Problembenennung Mit Fachbegriff (MaLo) Ohne Umschweife",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "support": 1,
+      "knackpunkt": false,
+      "risk_ratio": 0.0,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EIVR_MENU_MUSTER_MOVE_FREE_UNTERBRECHUNG_",
+      "source": "IVR_MENU",
+      "target": "MUSTER_MOVE_FREE_UNTERBRECHUNG_ENTSCHULDIGEN",
+      "type": "move",
+      "move_type": "Unterbrechung entschuldigen, Gesprächsführung anpassen und dann Daten langsam wiederholen",
+      "label": "Unterbrechung Entschuldigen, Gesprächsführung Anpassen Und Dann Daten Langsam Wiederholen",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "support": 1,
+      "lifecycle": "alive",
+      "origin": "induced"
+    },
+    {
+      "id": "EMUSTER_MOVE_FREE_UNTERBRECHUNG_ENTSCHULD",
+      "source": "MUSTER_MOVE_FREE_UNTERBRECHUNG_ENTSCHULDIGEN",
+      "target": "ABSCHLUSS_ERFOLG",
+      "type": "move",
+      "move_type": "Unterbrechung entschuldigen, Gesprächsführung anpassen und dann Daten langsam wiederholen",
+      "label": "Unterbrechung Entschuldigen, Gesprächsführung Anpassen Und Dann Daten Langsam Wiederholen",
+      "alpha": 2.0,
+      "beta": 2.0,
+      "support": 1,
+      "knackpunkt": false,
+      "risk_ratio": 0.0,
+      "lifecycle": "alive",
+      "origin": "induced"
+    }
+  ],
+  "meta": {
+    "kind": "induced",
+    "note": "Induzierter Lern-Gesamtgraph — aus den geminten Mustern gewachsen. Getrennt vom funktionalen Basis-Strategie-Graphen (engine.conversation_engine bleibt graph-getrieben).",
+    "cluster_count": 16,
+    "item_count": 52,
+    "knackpunkt_count": 5,
+    "node_count": 13,
+    "edge_count": 20
+  }
+}

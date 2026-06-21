@@ -1,0 +1,31 @@
+# Secrets — NIEMALS committen
+.env
+*.local.md
+# Build / Deps
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+# Referenz-Klon/-Material (nicht aktueller Pfad)
+_reference/
+reference/
+# Laufzeit-Artefakte
+backend/data/propagations/
+backend/data/tts_cache/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Interne Doku/Planung NICHT veröffentlichen (Backlog, Blockbuster-Infra, Extract-Herkunft,
+# Pitch, Shotlists …) — VoltVoice steht allein; nur die fertigen Demo-Videos bleiben im Repo.
+docs/*
+!docs/video/
+docs/video/genai/
+docs/video/keyframes/
+docs/video/raw/
+docs/video/e2e_raw/
+*.safetensors
+# Hinweis: die FERTIGEN Demo-Videos (docs/video/*.mp4 + frontend/public/*.mp4, alle <100 MB)
+# kommen bewusst MIT ins Repo und werden im README eingebettet.

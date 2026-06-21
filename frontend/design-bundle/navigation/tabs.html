@@ -1,0 +1,20 @@
+<!-- @dsCard group="Navigation" name="Tab Bar" -->
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<style>
+  :root{--bg:#070a10;--ink:#e9edf5;--accent:#4aa3ff}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif;padding:34px}
+  .tabs{display:flex;gap:7px}
+  .tab{border:1px solid transparent;border-radius:11px;padding:9px 17px;font-size:14px;font-weight:600;opacity:.6;cursor:pointer}
+  .tab:hover{opacity:.95;background:rgba(255,255,255,.05)}
+  .tab.active{opacity:1;background:color-mix(in oklab,var(--accent) 18%,transparent);border-color:color-mix(in oklab,var(--accent) 45%,transparent);box-shadow:0 6px 18px -10px var(--accent)}
+  .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.16em;opacity:.45;margin-bottom:14px}
+</style></head><body>
+  <div class="lbl">Primäre Navigation</div>
+  <div class="tabs">
+    <div class="tab active">Fälle</div>
+    <div class="tab">Live-Call</div>
+    <div class="tab">Strategie-Graph</div>
+    <div class="tab">Lernen</div>
+    <div class="tab">Quellen &amp; Recht</div>
+  </div>
+</body></html>

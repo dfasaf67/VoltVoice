@@ -1,0 +1,171 @@
+{
+  "transcript_id": "dialog_CASE-A_77d7f8",
+  "case_id": "CASE-A",
+  "scenario": "netzanmeldung",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "Guten Tag, hier spricht ein KI-Assistent im Auftrag des Stromlieferanten Nomos. Wir versuchen, einen Kunden in Ihrem Netz anzumelden, kommen aber über die automatische Marktkommunikation nicht weiter. Darf ich Ihnen kurz die Eckdaten ansagen, damit Sie den Vorgang finden?",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag.  Solche Anfragen nehmen wir eigentlich nur schriftlich entgegen.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe, dass Sie solche Anfragen normalerweise schriftlich bevorzugen.  Da wir aber telefonisch bei Ihnen gelandet sind, möchte ich versuchen, Ihnen die nötigen Informationen direkt zu geben. Welche Angabe würde Ihnen am besten helfen, den Vorgang zu finden? Wäre das die Zählernummer oder die Marktlokations-ID?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ich brauche eine Marktlokations-ID.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Gerne.  Die Marktlokations-ID lautet:",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "... Und die wäre?",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Die Marktlokations-ID lautet: fünf, null, drei...  eins, zwei, vier... sieben, acht, neun...  null, eins.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue mal im System nach...  Mit dieser Marktlokations-ID finde ich leider nichts. Haben Sie vielleicht den Namen des Kunden oder eine Zählernummer?",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Vielen Dank für Ihre Mühe.  Wenn die Marktlokations-ID nicht ausreicht, kann ich Ihnen gerne den Namen des Kunden und die Zählernummer nennen. Der Kunde heisst Jonas Schmitt. Würden Sie es damit noch einmal versuchen?",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Also gut, nennen Sie mir die Zählernummer.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Gerne.  Die Zählernummer lautet: eins, E, S, Y... neun, null, null...  null, null, eins...  null, null, null, eins.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue noch einmal.  Mit der Zählernummer finde ich auch nichts. Sind Sie überhaupt bevollmächtigt, diese Daten abzufragen?",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich bin selbstverständlich bevollmächtigt, diese Daten abzufragen. Ich rufe im Auftrag des Stromlieferanten Nomos an, der eine Vollmacht des Kunden Jonas Schmitt hat.  Die Referenznummer der Vollmacht lautet VM-354033. Hilft Ihnen diese Information weiter, um den Vorgang zu finden?",
+      "state_id": "EINWAND_BEHANDLUNG",
+      "move_type": "einwand_entkraeften"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue mal, ob ich mit der Vollmacht etwas finde.\n \nIch habe Ihre Angaben geprüft, aber unter diesen Daten finde ich keine offene Anmeldung, die mit 'Marktlokation nimmt nicht teil' abgelehnt wurde. Sind Sie sicher, dass Sie die richtige Marktlokations-ID haben?  Die, die ich hier sehe, ist eine andere.",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Darf ich Sie bitten, mir die Marktlokations-ID, die Sie sehen, ziffernweise durchzugeben?  Dann kann ich sie mit meinen Daten abgleichen.",
+      "state_id": "VOLLMACHT_NACHWEIS",
+      "move_type": "vollmacht_referenzieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Die korrekte Marktlokations-ID lautet: fünf, sechs, vier, eins, zwei, neun, sechs, zwei, sieben,  fünf, eins.",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Vielen Dank.  Ich lese kurz zurück, um sicherzustellen, dass ich alles richtig verstanden habe.  Sie sagten: fünf, sechs, vier... eins, zwei, neun... sechs, zwei, sieben... fünf, eins. Ist das korrekt?",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "bestaetigung_bitten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, das ist korrekt.",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Vielen Dank für die Korrektur. Es scheint, als hätten wir hier eine Abweichung in den Daten. Mit dieser neuen Marktlokations-ID, fünf, sechs, vier... eins, zwei, neun...  sechs, zwei, sieben... fünf, eins, sollte es nun möglich sein, den Vorgang zu finden.  Unser Anliegen ist, dass die Netzanmeldung mit dem Hinweis \"Marktlokation nimmt nicht teil\" abgelehnt wurde, obwohl eine Marktlokation vorliegt. Können Sie damit den Grund für die Ablehnung herausfinden?",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": "mail_zusagen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment, ich schaue mal im System nach...\n\nAh, jetzt sehe ich es. Der Zähler, der zu dieser Marktlokation gehört, war ein Baustromzähler. Der wurde am 16. April ausgebaut.  Deswegen existiert die Marktlokation nicht mehr als aktive Anlage. Das Marktstammdatenregister lehnt daher jede Anmeldung ab.\n\nSie müssen eine neue Anlage beantragen.  Die alte Marktlokation ist endgültig ungültig.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Vielen Dank für diese ausführliche Erklärung.  Das ist genau die Information, die wir benötigt haben.  Es ist also klar, dass der Zähler ein Baustromzähler war, am sechzehnten April ausgebaut wurde und die Marktlokation daher nicht mehr aktiv ist.  Wir werden nun zurück zum Kunden gehen und eine neue Anlage beantragen. Ich bedanke mich vielmals für Ihre Hilfe und Ihre Geduld.  Schönen Tag noch und auf Wiederhören.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "counterpart",
+      "text": "Gern geschehen.  Auf Wiederhören.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Auf Wiederhören.",
+      "state_id": "ABSCHLUSS_ERFOLG",
+      "move_type": null
+    }
+  ],
+  "meta": {
+    "generated": true,
+    "source": "elevenlabs_simulate",
+    "haerte": "mittel",
+    "dynamic_variables": {
+      "customer_name": "Jonas Schmitt",
+      "birthdate": "1979-04-09",
+      "malo_id": "50312478901",
+      "zaehlernummer": "1ESY9000010001",
+      "contract_account": "VK35175183",
+      "lieferstelle": "Musterstraße 4, Mainz-Kastel",
+      "vnb_name": "Bayern Werknetz GmbH",
+      "vollmacht_ref": "VM-354033",
+      "anmeldung_datum": "12.06.2026",
+      "lieferbeginn": "14.07.2027",
+      "symptom": "Netzanmeldung bouncte trotz vorliegender MaLo mit 'Marktlokation nimmt nicht teil'. Die Automatik nennt keinen Grund.",
+      "case_title": "Marktlokation nimmt nicht teil",
+      "case_id": "CASE-A"
+    },
+    "truth": {
+      "diagnosis": "Der Baustromzähler zur MaLo 56412962751 wurde am 16. April ausgebaut. Die Marktlokation existiert nicht mehr als aktive Anlage, daher lehnt das Marktstammdatenregister jede Anmeldung ab.",
+      "next_step": "Kunde kontaktieren: neue Anlage muss beantragt werden. Alte MaLo ist endgültig ungültig.",
+      "corrected_malo": "56412962751",
+      "vorgangsnummer": ""
+    }
+  }
+}

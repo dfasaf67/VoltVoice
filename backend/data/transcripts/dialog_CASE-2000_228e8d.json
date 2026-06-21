@@ -1,0 +1,140 @@
+{
+  "transcript_id": "dialog_CASE-2000_228e8d",
+  "case_id": "CASE-2000",
+  "scenario": "kundenidentifikation",
+  "turns": [
+    {
+      "role": "system",
+      "phase": "dialing",
+      "text": "Verbindung wird aufgebaut … es klingelt am anderen Ende …"
+    },
+    {
+      "role": "system",
+      "phase": "menu",
+      "text": "Willkommen bei dem Netzbetreiber. Für Marktpartner-Anliegen bleiben Sie bitte dran — Sie werden mit der nächsten freien Sachbearbeitung verbunden."
+    },
+    {
+      "role": "system",
+      "phase": "connect",
+      "text": "Sie werden jetzt verbunden …"
+    },
+    {
+      "role": "agent",
+      "text": "Ich wähle jetzt die Taste für einen Sachbearbeiter zum Lieferantenwechsel.",
+      "state_id": "IVR_MENU",
+      "move_type": "taste_druecken"
+    },
+    {
+      "role": "counterpart",
+      "text": "Guten Tag, hier ist die Netzbetreiber-Marktkommunikation. Worum geht es denn?",
+      "state_id": "IVR_MENU",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Guten Tag, ich rufe im Auftrag meines Kunden Jonas Schmitt an – es geht um einen Lieferantenwechsel und ich hätte gerne ein paar Informationen zu seiner Lieferstelle.",
+      "state_id": "BEGRUESSUNG",
+      "move_type": "begruessen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Okay, dann brauche ich von Ihnen zur Identifikation erstmal den Namen des Kunden und die Marktlokation oder Zählernummer — haben Sie das parat?",
+      "state_id": "BEGRUESSUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich muss Sie darauf hinweisen, dass ich ein KI-gestützter Sachbearbeiter im Auftrag des Kunden bin – der Kunde Jonas Schmitt hat mich bevollmächtigt, diese Anfrage für ihn zu stellen.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": "offenlegen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ah, okay, verstanden — dann brauche ich trotzdem die Marktlokation oder Zählernummer von Herrn Schmitt, damit ich den Fall hier aufmachen kann.",
+      "state_id": "KI_OFFENLEGUNG",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, gerne – die Marktlokation ist 9 0 0 0 0 0 0 0 0 1 2 3 4 5 6 7, und der Grund des Anrufs ist, dass Herr Schmitt seinen Energielieferanten wechseln möchte und wir dafür Ihre Unterstützung benötigen.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": "anliegen_schildern"
+    },
+    {
+      "role": "counterpart",
+      "text": "Moment — bevor wir weitermachen, muss ich Sie noch was fragen: Darf ich dieses Gespräch protokollieren oder aufzeichnen? Dann haben Sie nachher einen sauberen Nachweis über die Klärung.",
+      "state_id": "ANLIEGEN_NENNEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ja, sehr gerne – dann notiere ich hier zur Verifikation die Stammdaten: Kundenname Jonas Schmitt, Marktlokation zwei null sieben neun neun eins eins acht drei acht vier, Messlokation D E zwei fünf eins drei fünf vier zwei sieben acht vier neun acht null acht vier eins zwei vier eins eins acht zwei vier vier neun drei fünf drei vier acht sieben.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": "stammdaten_nennen"
+    },
+    {
+      "role": "counterpart",
+      "text": "Von mir aus, fahren Sie fort — aber bitte verstehen Sie, dass ich Kundendaten nur mit dem Kunden selbst besprechen kann, nicht mit einem KI-System.",
+      "state_id": "IDENT_VERIFIKATION",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Ich verstehe Ihre Bedenken – allerdings bin ich mit einer schriftlichen Vollmacht des Kunden bevollmächtigt, und nach den Regelungen zur Identifikation und Triangulation in der Energiewirtschaft ist eine solche textformgebundene Vollmacht mit klarer Kundenidentifikation ausreichend für die Einleitung eines Lieferantenwechsels.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": "norm_zitieren"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja, aber da müssen Sie mir die Original-Vollmacht dann schriftlich einreichen — telefonisch kann ich das so nicht verarbeiten.",
+      "state_id": "RECHTSGRUNDLAGE",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Verstanden – dann reiche ich die Vollmacht schriftlich ein, und Sie nehmen den Vorgang auf und prüfen das im System, richtig?",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": "bestaetigung_bitten"
+    },
+    {
+      "role": "counterpart",
+      "text": "Ja genau, schreiben Sie die Vollmacht an unsere Adresse, dann schaue ich mir das an und gebe Ihnen eine Vorgangsnummer für die Nachverfolgung.",
+      "state_id": "BESTAETIGUNG_ERFRAGEN",
+      "move_type": null
+    },
+    {
+      "role": "agent",
+      "text": "Sehr gerne – ich sende Ihnen dann eine schriftliche Bestätigung per E-Mail mit der Marktlokation 2 0 7 9 9 1 1 8 3 8 4, der Messlokation D E 2 5 1 3 5 4 2 7 8 4 9 8 0 8 4 1 2 4 1 1 8 2 4 4 9 3 5 3 4 8 7 und den Unterlagen zum Lieferantenwechsel für Herr Schmitt.",
+      "state_id": "MAIL_ZUSAGE",
+      "move_type": "mail_zusagen"
+    }
+  ],
+  "meta": {
+    "generated": true,
+    "source": "core_engine",
+    "haerte": "leicht",
+    "dynamic_variables": {
+      "customer_name": "Jonas Schmitt",
+      "birthdate": "1979-04-09",
+      "malo_id": "20799118384",
+      "zaehlernummer": "1ESY16400524",
+      "contract_account": "VK35175183",
+      "lieferstelle": "Hauptstraße 116 70173 Stuttgart",
+      "vnb_name": "",
+      "vollmacht_ref": "VM-354033",
+      "anmeldung_datum": "",
+      "lieferbeginn": "",
+      "symptom": "",
+      "case_title": "kundenidentifikation",
+      "case_id": "CASE-2000",
+      "melo_id": "DE2513542784980841241182449353487",
+      "marktpartner_id": "9841928327648"
+    },
+    "truth": {
+      "diagnosis": "Der Vorgang ist auffällig; die genaue Ursache muss in der Sachbearbeitung geprüft werden.",
+      "next_step": "Vorgang aufnehmen, im System prüfen und das Ergebnis schriftlich mitteilen bzw. eine Vorgangsnummer vergeben.",
+      "corrected_malo": "",
+      "vorgangsnummer": ""
+    }
+  }
+}

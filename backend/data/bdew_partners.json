@@ -1,0 +1,100 @@
+[
+  {
+    "bdew_code": "9804332181960",
+    "name": "Stadtwerke München Energie GmbH",
+    "role": "LF",
+    "phone": "0133890838",
+    "email": "marktkommunikation@stadtwerke.de"
+  },
+  {
+    "bdew_code": "9937940265423",
+    "name": "EnBW Energie Baden-Württemberg AG",
+    "role": "LF",
+    "phone": "01161559407",
+    "email": "marktkommunikation@enbw.de"
+  },
+  {
+    "bdew_code": "9861849593103",
+    "name": "E.ON Energie Deutschland GmbH",
+    "role": "LF",
+    "phone": "01316475255",
+    "email": "marktkommunikation@eon.de"
+  },
+  {
+    "bdew_code": "9841928327648",
+    "name": "Vattenfall Europe Sales GmbH",
+    "role": "LF",
+    "phone": "0503056413",
+    "email": "marktkommunikation@vattenfall.de"
+  },
+  {
+    "bdew_code": "9937672423884",
+    "name": "RheinEnergie AG",
+    "role": "LF",
+    "phone": "09653287101",
+    "email": "marktkommunikation@rheinenergie.de"
+  },
+  {
+    "bdew_code": "9826916697848",
+    "name": "LichtBlick SE",
+    "role": "LF",
+    "phone": "0184514627",
+    "email": "marktkommunikation@lichtblick.de"
+  },
+  {
+    "bdew_code": "9848281489325",
+    "name": "Naturstrom AG",
+    "role": "LF",
+    "phone": "0880957015",
+    "email": "marktkommunikation@naturstrom.de"
+  },
+  {
+    "bdew_code": "9930391171822",
+    "name": "Yello Strom GmbH",
+    "role": "LF",
+    "phone": "08248963834",
+    "email": "marktkommunikation@yello.de"
+  },
+  {
+    "bdew_code": "9957871331509",
+    "name": "Bayernwerk Netz GmbH",
+    "role": "NB",
+    "phone": "0930103105",
+    "email": "netzservice@bayernwerk.de"
+  },
+  {
+    "bdew_code": "9883473829973",
+    "name": "Netze BW GmbH",
+    "role": "NB",
+    "phone": "06311656670",
+    "email": "netzservice@netze.de"
+  },
+  {
+    "bdew_code": "9806513338726",
+    "name": "Stromnetz Hamburg GmbH",
+    "role": "NB",
+    "phone": "0473178108",
+    "email": "netzservice@stromnetz.de"
+  },
+  {
+    "bdew_code": "9813267736026",
+    "name": "Westnetz GmbH",
+    "role": "NB",
+    "phone": "0647468723",
+    "email": "netzservice@westnetz.de"
+  },
+  {
+    "bdew_code": "9930980500978",
+    "name": "Mainova Netzdienste GmbH",
+    "role": "NB",
+    "phone": "0081219136",
+    "email": "netzservice@mainova.de"
+  },
+  {
+    "bdew_code": "9893990916998",
+    "name": "SWM Infrastruktur GmbH",
+    "role": "NB",
+    "phone": "04353462475",
+    "email": "netzservice@swm.de"
+  }
+]

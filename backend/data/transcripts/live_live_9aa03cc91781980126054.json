@@ -1,0 +1,23 @@
+{
+  "transcript_id": "live_live_9aa03cc91781980126054",
+  "scenario": "live",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "Hier ein KI-Assistent im Auftrag von Nomos."
+    },
+    {
+      "role": "counterpart",
+      "text": "Worum geht es?"
+    },
+    {
+      "role": "agent",
+      "text": "Eine hängende Netzanmeldung, die MaLo passt nicht."
+    }
+  ],
+  "meta": {
+    "source": "live_call",
+    "live": true,
+    "captured_ts": 1781980126.0547373
+  }
+}
